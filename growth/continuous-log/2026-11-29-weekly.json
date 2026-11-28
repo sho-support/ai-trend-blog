@@ -1,0 +1,100 @@
+{
+  "date_jst": "2026-11-29",
+  "run": "sunday_weekly_review",
+  "source_ref": "29eca72ea9e0fe25781ed409b53431e78ca42f13",
+  "week": "2026-11-23/2026-11-29",
+  "executed_today": [
+    "Read standing acquisition instructions, Pinterest manifest, Buffer history and recent receipts/logs.",
+    "Verified latest commerce feed run 46170894821 succeeded; exact Hitotoe API record verified 2026-11-29, expires 2026-11-30T01:31:12.648322+09:00, reference price 1650 yen.",
+    "Removed temporary Nov27 merchant snapshot from live workflow; fresh API remains source of offers. No stale expiry renewed.",
+    "Changed Hitotoe live QA to require either complete fresh photo/4-row guide/2 guide purchase links or explicit noindex unavailable page with no stale purchase buttons and no overflow.",
+    "Retained current fixed source ref; no old main template deployed."
+  ],
+  "deployment": {
+    "commit": "d4b38689e95f96d3cc9c075de9ba4c5ee8ee2273",
+    "run": 46200005347,
+    "status": "success",
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/46200005347",
+    "checks": [
+      "YAML parse and 4 inline JS syntax checks",
+      "Existing Python promotion/rating checks",
+      "7 viewport category layouts",
+      "Unit-price shipping/coupon/equality/zero/invalid input and gift quantity boundaries",
+      "Public HTTP200/canonical/product photo/purchase links at 320/390/1440",
+      "Rendered PC/mobile photos and overflow"
+    ]
+  },
+  "weekly_distribution": {
+    "verified_receipts": 3,
+    "product_photo_posts": 2,
+    "tool_diagram_posts": 1,
+    "posts": [
+      {
+        "date": "2026-11-24",
+        "type": "tool_diagram",
+        "url": "https://twitter.com/monoyori_sale/status/2124996006253044056",
+        "receipt": "growth/gift-planner-launch-20261124-receipt.json"
+      },
+      {
+        "date": "2026-11-26",
+        "type": "authorized_product_photo",
+        "product": "Hitotoe Cute Selection",
+        "url": "https://twitter.com/monoyori_sale/status/2125727168806183172",
+        "receipt": "growth/hitotoe-photo-launch-20261126-receipt.json"
+      },
+      {
+        "date": "2026-11-28",
+        "type": "authorized_product_photo",
+        "product": "Logicool G335",
+        "url": "https://twitter.com/monoyori_sale/status/2126450774813065339",
+        "receipt": "growth/g335-photo-launch-20261128-receipt.json"
+      }
+    ],
+    "verification": "All 3 receipts status sent, externalLink and image MIME. No new live Buffer API query today; saved history dated Nov23 is older than these receipts and not used to authorize any send.",
+    "sent_today": 0,
+    "reason": "Sunday measurement/improvement day; no send attempted."
+  },
+  "weekly_improvements": [
+    "Hitotoe box quantities and purchase guide refreshed",
+    "OZA SODA expired sale removed, 24/48 total-cost comparison and sourced review refreshed",
+    "Merchant-click item identity fixed",
+    "Editorial product URL fallback added"
+  ],
+  "metrics": {
+    "search_clicks": {
+      "value": null,
+      "status": "not_obtained"
+    },
+    "visits": {
+      "value": null,
+      "status": "not_obtained"
+    },
+    "merchant_clicks": {
+      "value": null,
+      "status": "not_obtained"
+    },
+    "confirmed_commission": {
+      "value": null,
+      "status": "not_obtained"
+    },
+    "comparison": "No numeric week-over-week comparison possible. Unknown is not zero. QA checks are not acquisition.",
+    "blocker": "Existing GSC Wizard returned payment_required subscription_required. No paid subscription or repeated login request."
+  },
+  "pinterest": {
+    "status": "not_published",
+    "last_verified_connection_record": "2026-11-23",
+    "verified_pinterest_channels": 0,
+    "request_repeated": false
+  },
+  "limitations": [
+    "No evidence of real traffic increase, merchant-click receipts or confirmed revenue.",
+    "Current shell public fetch returned HTTP403; used successful isolated live Actions checks for publication proof.",
+    "Pinterest account/board not verified; do not use Metricool brand ID as Buffer channel."
+  ],
+  "next_actions": [
+    "Monday: substantive purchase article/update with two primary sources and specific product photos; seasonal facts only when verified.",
+    "Tuesday: prioritize eligible concrete product with authorized photo, direct purchase link and UTM; recheck Buffer history/receipts immediately before one send.",
+    "Keep current product API freshness and unavailable page handling; obtain actual metrics through an already available no-cost authorized reporting route if it becomes accessible."
+  ],
+  "confidence_percent": 99
+}
