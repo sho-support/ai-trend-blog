@@ -1,0 +1,77 @@
+{
+  "date_jst": "2026-11-30",
+  "run": "morning_editorial_improvement",
+  "source_ref": "2102df800aa0278917b62a0f57a680ddc3030785",
+  "inherited": "growth/continuous-log/2026-11-29-evening.json",
+  "action": "Substantially improved existing Yokumoku gift article; new article count today 0.",
+  "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+  "changes": [
+    "Rechecked brand official 25/40-piece composition and prices on Nov30; updated comparison table verification date.",
+    "Added exact 25-piece breakdown 4/8/4/3/6 and distinction between enough total pieces and enough Cigars for everyone; compared 40-piece Cigar count6.",
+    "Updated seasonal packaging section: brand official and Rakuten official store both exclude Christmas wrapping paper; distinguish listed Christmas seal from wrapping and do not guarantee availability.",
+    "Replaced old Nov17/15 review summary with Nov29/27 posts; explicitly distinguish recipient response from purchaser expectation.",
+    "Kept source-specific shipping and bag conditions; no unverified shipping deadline or fabricated tasting."
+  ],
+  "sources": [
+    {
+      "url": "https://yokumoku.co.jp/products/1010011309110",
+      "type": "brand_primary",
+      "checked": "2026-11-30"
+    },
+    {
+      "url": "https://yokumoku.co.jp/products/1010011309100",
+      "type": "brand_primary",
+      "checked": "2026-11-30"
+    },
+    {
+      "url": "https://item.rakuten.co.jp/yokumoku/1010011309010/",
+      "type": "official_merchant_primary_and_purchaser_posts",
+      "checked": "2026-11-30"
+    }
+  ],
+  "verification": {
+    "local_python_checks": 8,
+    "additional_checks": [
+      "25/40 composition sums",
+      "108.00/91.80 unit calculations",
+      "review expectation distinction",
+      "updated date"
+    ],
+    "deployment_run": 46320737065,
+    "deployment_status": "success",
+    "workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/46320737065",
+    "public_checks": "Passed HTTP200/canonical/photos/purchase offer and refreshed text on PC/mobile; calculator boundary suite passed.",
+    "current_feed": {
+      "run": 46291530788,
+      "status": "success",
+      "updated": "2026-11-30T02:47:17.138312+09:00",
+      "yokumoku_price_yen": 3672,
+      "expires_at": "2026-12-01T01:47:17.138312+09:00"
+    }
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Monday editorial day; no send attempted.",
+    "latest_checked_receipt": "growth/g335-photo-launch-20261128-receipt.json",
+    "status": "sent",
+    "external_link": "https://twitter.com/monoyori_sale/status/2126450774813065339",
+    "image_mime": "image/jpeg",
+    "live_buffer_history_queried": false
+  },
+  "pinterest": {
+    "manifest_read": true,
+    "verified_destination": false,
+    "sent": false,
+    "connection_request_repeated": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained",
+    "note": "No sales or traffic-growth assertion. Inherited reporting access restriction; no repeated auth/payment query."
+  },
+  "next_action": "Next distribution day select concrete product with documented SNS photo rights and direct affiliate purchase route. Reconcile live Buffer history/receipts for 24h/day/14d limits before sending. Do not substitute generic diagram for product photo.",
+  "confidence_percent": 99
+}
