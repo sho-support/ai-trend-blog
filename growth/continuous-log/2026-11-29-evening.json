@@ -1,0 +1,71 @@
+{
+  "date_jst": "2026-11-29",
+  "checked_at_jst": "2026-11-29T20:05:00+09:00",
+  "run": "evening_continuity_check",
+  "source_ref": "29eca72ea9e0fe25781ed409b53431e78ca42f13",
+  "inherited_weekly_log": "growth/continuous-log/2026-11-29-weekly.json",
+  "checks": {
+    "feed": {
+      "run": 46213953458,
+      "status": "success",
+      "updated_at": "2026-11-29T11:03:05.736353+09:00",
+      "items": 1169,
+      "hitotoe": {
+        "verified": "2026-11-29",
+        "expires_at": "2026-11-30T10:03:05.736353+09:00",
+        "reference_price_yen": 1650
+      },
+      "g335": {
+        "verified": "2026-11-29",
+        "expires_at": "2026-11-30T10:03:05.736353+09:00",
+        "reference_price_yen": 7400
+      }
+    },
+    "live": {
+      "run": 46217296888,
+      "status": "success",
+      "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/46217296888",
+      "passed": [
+        "Fresh-feed merge without temporary manual snapshot",
+        "Unit-price input boundaries",
+        "Public HTTP/canonical and purchase-guide photos/links",
+        "PC/mobile rendered layout"
+      ]
+    },
+    "internal_links": {
+      "run": 46239700687,
+      "status": "success"
+    },
+    "search_notification": {
+      "run": 46214178609,
+      "status": "success",
+      "not_indexing_proof": true
+    }
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Sunday; weekly report and improvement already completed this morning.",
+    "latest_receipt": "growth/g335-photo-launch-20261128-receipt.json",
+    "receipt_status": "sent",
+    "external_link": "https://twitter.com/monoyori_sale/status/2126450774813065339",
+    "image_mime": "image/jpeg",
+    "buffer_live_history_queried": false,
+    "mutation_attempted": false,
+    "pinterest": "No verified connected Pinterest channel/board. Historical Nov23 record only; no repeated connection request."
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained",
+    "note": "Morning payment-required result inherited; no repeated blocked query, subscription or auth request. No numerical growth claim."
+  },
+  "changes_this_run": "No additional source/deployment mutation needed after morning fix and subsequent successful scheduled deployment. Recorded fresh continuity evidence.",
+  "next_action": "Monday editorial run: research at least two primary sources for seasonal food/gift or useful household purchase guide, prioritize specific product photos and early merchant purchase route. Keep new article maximum one per day.",
+  "sources": [
+    "https://github.com/sho-support/ai-trend-blog/actions/runs/46213953458",
+    "https://github.com/sho-support/sho-support.github.io/actions/runs/46217296888"
+  ],
+  "confidence_percent": 99
+}
