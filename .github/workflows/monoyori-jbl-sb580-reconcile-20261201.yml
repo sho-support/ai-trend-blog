@@ -1,0 +1,29 @@
+name: Reconcile SB580 uncertain attempt without sending
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/monoyori-jbl-sb580-reconcile-20261201.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monoyori-reviewed-story-launch
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Read Buffer history only
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python portal-tools/reconcile_jbl_sb580_20261201.py
+      - name: Preserve reconciliation
+        if: always()
+        run: bash .github/scripts/safe-commit-push.sh 'Record read-only SB580 reconciliation without retry'
