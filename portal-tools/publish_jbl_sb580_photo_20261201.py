@@ -54,8 +54,11 @@ def main():
     (ROOT/'growth/jbl-sb580-photo-20261201-history.json').write_text(json.dumps(save_history,indent=2)+'\n')
     save({'campaign_id':r['campaign_id'],'outcome':'attempt_started','started_at':now.isoformat()})
     subprocess.run(['bash','.github/scripts/safe-commit-push.sh','Claim JBL SB580 real product-photo campaign before sending'],cwd=ROOT,check=True)
-    post=call('mutation($input:CreatePostInput!) { createPost(input:$input) { ... on PostActionSuccess { post { '+FIELDS+' } } ... on MutationError { message } } }',{'input':{'text':r['text'],'channelId':CHANNEL_ID,'schedulingType':'automatic','mode':'shareNow','aiAssisted':True,'assets':[{'image':{'url':r['image_url'],'metadata':{'altText':r['image_alt_text']}}}],'needsApproval':False}}).get('createPost',{}).get('post')
-    if not post or post.get('channelId')!=CHANNEL_ID:raise SystemExit('Creation uncertain; never resend')
+    result=call('mutation($input:CreatePostInput!) { createPost(input:$input) { ... on PostActionSuccess { post { '+FIELDS+' } } ... on MutationError { message } } }',{'input':{'text':r['text'],'channelId':CHANNEL_ID,'schedulingType':'automatic','mode':'shareNow','aiAssisted':True,'assets':[{'image':{'url':r['image_url'],'metadata':{'altText':r['image_alt_text']}}}],'needsApproval':False}}).get('createPost',{})
+    post=result.get('post')
+    if not post or post.get('channelId')!=CHANNEL_ID:
+        save({'campaign_id':r['campaign_id'],'outcome':'creation_unconfirmed','started_at':now.isoformat(),'error_message':str(result.get('message','No post in API response'))[:500],'no_resend':True})
+        raise SystemExit('Creation uncertain; never resend')
     save({'campaign_id':r['campaign_id'],'outcome':'accepted','post':post})
     for _ in range(6):
         if post.get('status')=='sent' and post.get('externalLink') and any(str(a.get('mimeType','')).startswith('image/') for a in post.get('assets',[])):break
