@@ -1,5 +1,5 @@
 """One-shot JBL SB580 product-photo campaign; fail closed and persist claim before send."""
-import json,os,time,subprocess
+import json,os,time,subprocess,re
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
 from zoneinfo import ZoneInfo
@@ -24,6 +24,9 @@ def main():
     if r['article_url']!=expected or r['channel_id']!=CHANNEL_ID or not r['text'].startswith('[PR]'):raise SystemExit('Unexpected campaign')
     if r['image_source']!='rakuten_affiliate_item_link_builder' or r['image_authorized'] is not True or r['image_url']!='https://thumbnail.image.rakuten.co.jp/@0_mall/jblstore/cabinet/08084253/sb-580/sb-580_wb.jpg?_ex=400x400':raise SystemExit('Unexpected image')
     if r['affiliate_url']!='https://a.r10.to/hXmYE8' or r['affiliate_url'] not in r['text'] or expected not in r['text']:raise SystemExit('Missing verified sales or article path')
+    normalized=re.sub(r'https?://\\S+','x'*23,r['text'])
+    weighted=sum(1 if ord(c)<=0x10ff or 0x2000<=ord(c)<=0x200d or 0x2010<=ord(c)<=0x201f or 0x2032<=ord(c)<=0x2037 else 2 for c in normalized)
+    if weighted>280:raise SystemExit('Text exceeds conservative X weighted limit before API call')
     now=datetime.now(timezone.utc)
     if now<datetime.fromisoformat(r['not_before']):
         print('Prepared only; campaign not_before has not arrived');return
