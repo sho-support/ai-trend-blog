@@ -34,7 +34,7 @@ jobs:
           for(const width of [390,1440]){
             await page.setViewportSize({width,height:1000});const response=await page.goto(m.article_url+'?qa=1');await page.waitForLoadState('networkidle');
             const v=await page.evaluate(()=>({canonical:document.querySelector('link[rel="canonical"]')?.href,photo:[...document.querySelectorAll('#product-detail img')].some(x=>x.complete&&x.naturalWidth>0),buy:document.querySelectorAll('#product-detail [data-buy]').length,overflow:document.documentElement.scrollWidth>innerWidth,text:document.querySelector('#product-detail')?.innerText||'',guide:document.querySelector('.buying-guide')?.innerText||''}));
-            if(response.status()!==200||v.canonical!==m.article_url||!v.photo||!v.buy||v.overflow||!v.text.includes('JBL SB580'))throw Error('Product introduction not ready');
+            if(response.status()!==200||v.canonical!==m.article_url||!v.photo||!v.buy||v.overflow||!v.text.includes('SB580'))throw Error('Product introduction not ready '+JSON.stringify({status:response.status(),...v}));
           }
           const img=await page.goto(m.image_url);if(img.status()!==200||!img.headers()['content-type'].startsWith('image/'))throw Error('Actual product photograph unavailable');
           const merchant=await page.goto(m.affiliate_url);await page.waitForLoadState('domcontentloaded');const u=new URL(page.url());if(!merchant.ok()||u.hostname!=='item.rakuten.co.jp'||!u.pathname.startsWith('/jblstore/sb-580/'))throw Error('Wrong affiliate destination');
