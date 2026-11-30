@@ -1,0 +1,28 @@
+{
+  "campaign_id": "monoyori_jbl_sb580_photo_20261201",
+  "status": "prepared_not_sent",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-jblstore-10000189",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/jblstore/cabinet/08084253/sb-580/sb-580_wb.jpg?_ex=400x400",
+  "image_alt_text": "JBL Cinema SB580のサウンドバーと独立したサブウーファー。販売店提供の商品写真。",
+  "affiliate_url": "https://a.r10.to/hXmYE8",
+  "not_before": "2026-11-30T22:00:00+00:00",
+  "expires_at": "2026-12-01T14:59:59+00:00",
+  "text": "[PR] 映画のセリフと低音を、テレビの音からもう一歩。\nJBL Cinema SB580は独立サブウーファー付きの3.1ch。テレビ周りとウーファーの置き場所を確保できる人向け。\n※販売店は12月中旬入荷と案内。注文時に納期を確認。\n楽天の価格・納期↓\nhttps://a.r10.to/hXmYE8\n写真・購入条件↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-jblstore-10000189?utm_source=x&utm_medium=social&utm_campaign=jbl_sb580_photo_20261201",
+  "rights_evidence": "growth/product-social-links.json: exact SB580 link-builder image obtained Nov5 for monoyori X. No API-image permission inference.",
+  "sources_checked_20261130": [
+    "https://item.rakuten.co.jp/jblstore/sb-580/",
+    "https://jp.jbl.com/SB580.html"
+  ],
+  "send_requires": [
+    "Fresh Buffer history plus all receipts; <=1/day, >24h, same URL >=14 days with new substance",
+    "Recheck order availability and mid-December arrival display; stop/revise if changed",
+    "Public landing HTTP200/canonical/photo/purchase route and PC/mobile",
+    "Confirm affiliate redirect matches exact SB580 with separate subwoofer, not SB580 ALL-IN-ONE",
+    "Inspect actual photo and obtain HTTP200 image before send",
+    "Use unique dedicated script/workflow and receipt; persist attempt_started before mutation; no unconditional resend; verify sent/externalLink/image"
+  ],
+  "price_note": "No stale Nov5 price or unverified sale claim in copy. Nov30 feed reference29500 is not a guaranteed future price."
+}
