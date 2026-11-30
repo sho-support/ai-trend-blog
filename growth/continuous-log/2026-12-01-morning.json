@@ -1,0 +1,50 @@
+{
+  "date_jst": "2026-12-01",
+  "run": "morning_distribution_attempt_and_reconciliation",
+  "source_ref": "2102df800aa0278917b62a0f57a680ddc3030785",
+  "inherited": "growth/continuous-log/2026-11-30-evening.json",
+  "campaign": "growth/jbl-sb580-photo-launch-20261201.json",
+  "receipt": "growth/jbl-sb580-photo-launch-20261201-receipt.json",
+  "execution": {
+    "feed_run": 46527664682,
+    "feed_status": "success",
+    "live_run": 46533215339,
+    "live_status": "success",
+    "preflight_run": 46533462137,
+    "preflight_failure": "Overstrict name check used JBL SB580 while actual product title Cinema SB580; send step skipped, no mutation.",
+    "corrected_send_run": 46533671946,
+    "preflight_result": "Passed HTTP200/canonical/photo/purchase route at390/1440, exact affiliate redirect to jblstore/sb-580, merchant title mid-December arrival, image HTTP200. Actual photo visually inspected: soundbar, separate subwoofer, remote.",
+    "buffer_history": "Fresh complete history checked and latest prior receipt reconciled before attempt; daily/24h/14d guards passed.",
+    "attempt_claim": "Persisted to GitHub before API mutation at 2026-11-30T23:08:19.087228+00:00",
+    "mutation_outcome": "Response contained no confirmed post; sender stopped. Do not claim sent.",
+    "reconciliation_run": 46533967443,
+    "reconciliation_result": "Read-only sent and all-status histories complete,12 records each, no campaign match at2026-11-30T23:09:24.593136+00:00. Existing attempt receipt retained; no resend."
+  },
+  "improvements": [
+    "Corrected exact product-name preflight without bypassing other public checks.",
+    "Added conservative X weighted-length check before claim/API call; prepared copy measured288, over280. This is a possible rejection cause, not a confirmed API error because original response message was not saved.",
+    "Added sanitized mutation-error persistence for future failures.",
+    "Syntax-checked final Python script; no new workflow mutation after uncertain attempt."
+  ],
+  "distribution": {
+    "confirmed_sent_today": 0,
+    "attempts_this_run": 1,
+    "retries_after_uncertain_creation": 0,
+    "no_resend": true
+  },
+  "sources": [
+    "https://item.rakuten.co.jp/jblstore/sb-580/",
+    "https://github.com/sho-support/ai-trend-blog/actions/runs/46533671946",
+    "https://github.com/sho-support/ai-trend-blog/blob/main/growth/jbl-sb580-photo-20261201-reconciliation.json"
+  ],
+  "pinterest": "Manifest read; no verified channel/board; not posted and no repeated request.",
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained"
+  },
+  "next_action": "Evening: read-only reconcile uncertain attempt again; do not treat morning failure as day-wide limit. Do not send while unresolved. For any later eligible campaign, keep copy<=280 weighted characters, preserve actual photo and mid-December arrival condition, retain original receipt and recheck Buffer history.",
+  "confidence_percent": 99
+}
