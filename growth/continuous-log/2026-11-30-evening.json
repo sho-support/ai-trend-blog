@@ -1,0 +1,70 @@
+{
+  "date_jst": "2026-11-30",
+  "run": "evening_continuity_and_campaign_preparation",
+  "source_ref": "2102df800aa0278917b62a0f57a680ddc3030785",
+  "inherited": "growth/continuous-log/2026-11-30-morning.json",
+  "checks": {
+    "feed": {
+      "run": 46342556368,
+      "status": "success",
+      "updated_at": "2026-11-30T11:42:50.508834+09:00",
+      "expires_at": "2026-12-01T10:42:50.508834+09:00",
+      "yokumoku_reference_price_yen": 3672,
+      "jbl_sb580_reference_price_yen": 29500
+    },
+    "live": {
+      "run": 46344930815,
+      "status": "success",
+      "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/46344930815",
+      "passed": [
+        "Unit-price calculator boundaries",
+        "HTTP200/canonical/current article text and purchase links",
+        "Rendered photos and PC/mobile overflow"
+      ]
+    }
+  },
+  "executed": [
+    "Read standing acquisition instructions, Pinterest manifest and morning publication log.",
+    "Confirmed subsequent feed refresh/live deployment retained refreshed Yokumoku article.",
+    "Rechecked OZA merchant: current text lists plain/lemon/grapefruit/lime/plum, while saved authorized photo filename is peach48; current photo-to-offer match not verified, so not selected for automatic next send.",
+    "Researched JBL SB580 from manufacturer and Rakuten official store; distinguish separate-subwoofer model from SB580 ALL-IN-ONE.",
+    "Saved unique prepared campaign growth/jbl-sb580-photo-launch-20261201.json with documented link-builder photo, direct affiliate link, UTM landing, and explicit mid-December arrival caveat. No price/sale promise."
+  ],
+  "campaign": {
+    "path": "growth/jbl-sb580-photo-launch-20261201.json",
+    "status": "prepared_not_sent",
+    "merchant_condition": "Rakuten official title says December mid-month arrival; manufacturer standalone shop shows sold out. Different routes must not be conflated.",
+    "requires": "Fresh merchant ordering/arrival check, exact redirect/photo inspection, public landing PC/mobile, Buffer live-history and all receipts reconciliation before any send; attempt_started persisted first."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Monday content day; substantive article improvement completed morning.",
+    "latest_checked_receipt": "growth/g335-photo-launch-20261128-receipt.json",
+    "last_sent": "2026-11-27T22:59:07.140Z",
+    "status": "sent",
+    "image_mime": "image/jpeg",
+    "external_link": "https://twitter.com/monoyori_sale/status/2126450774813065339",
+    "buffer_live_history_queried": false
+  },
+  "pinterest": {
+    "manifest_read": true,
+    "verified_destination": false,
+    "sent": false,
+    "repeated_request": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained"
+  },
+  "sources": [
+    "https://item.rakuten.co.jp/jblstore/sb-580/",
+    "https://jp.jbl.com/SB580.html",
+    "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
+    "https://github.com/sho-support/sho-support.github.io/actions/runs/46344930815"
+  ],
+  "next_action": "Tuesday choose eligible saleable product, use prepared SB580 only if preorder conditions and exact landing/photo remain verified; no uncontrolled retry or generic diagram replacement.",
+  "confidence_percent": 99
+}
