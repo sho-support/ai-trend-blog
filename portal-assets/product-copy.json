@@ -364,12 +364,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-vifa-10000593": {
-    "name": "ノートパソコン 新品 Windows11搭載",
-    "headline": "ノートパソコン 新品 Windows11搭載",
-    "description": "",
-    "features": []
-  },
   "rakuten-krdirect-10000010": {
     "name": "14インチワイド液晶 フルHD ノートパソコン",
     "headline": "14インチワイド液晶 フルHD ノートパソコン",
@@ -421,6 +415,12 @@
   "rakuten-fujitsu-fmv-10001143": {
     "name": "ノートパソコン office付き 新品 おすすめ FMV",
     "headline": "ノートパソコン office付き 新品 おすすめ FMV",
+    "description": "",
+    "features": []
+  },
+  "rakuten-krdirect-10001358": {
+    "name": "Windows11 ノートパソコン office付き",
+    "headline": "Windows11 ノートパソコン office付き",
     "description": "",
     "features": []
   },
@@ -496,21 +496,15 @@
     "description": "",
     "features": []
   },
-  "rakuten-jism-14558396": {
-    "name": "JAPANNEXT ジャパンネクスト",
-    "headline": "JAPANNEXT ジャパンネクスト",
+  "rakuten-japannext-10000385": {
+    "name": "JAPANNEXT 27インチ IPS BLACKパネル搭載",
+    "headline": "JAPANNEXT 27インチ IPS BLACKパネル搭載",
     "description": "",
     "features": []
   },
-  "rakuten-jism-14557694": {
-    "name": "センチュリー CENTURY 液晶ディスプレイ(10.1型/IP…",
-    "headline": "センチュリー CENTURY 液晶ディスプレイ(10.1型/IP…",
-    "description": "",
-    "features": []
-  },
-  "rakuten-jism-14557552": {
-    "name": "Philips フィリップス 液晶ディスプレイ(23.8型/IP…",
-    "headline": "Philips フィリップス 液晶ディスプレイ(23.8型/IP…",
+  "rakuten-jism-14558780": {
+    "name": "EIZO エイゾー 液晶ディスプレイ(24.1型/IPS/WUX…",
+    "headline": "EIZO エイゾー 液晶ディスプレイ(24.1型/IPS/WUX…",
     "description": "",
     "features": []
   },
@@ -665,8 +659,8 @@
     "features": []
   },
   "rakuten-d-shop1one-10239877": {
-    "name": "バッファロー 無線LANルーター Wi-Fi6対応",
-    "headline": "バッファロー 無線LANルーター Wi-Fi6対応",
+    "name": "枚数限定クーポン＋ ！！12/1 バッファロー",
+    "headline": "枚数限定クーポン＋ ！！12/1 バッファロー",
     "description": "",
     "features": []
   },
@@ -1420,12 +1414,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-yozakura-10002061": {
-    "name": "洗濯機 5.5kg 縦型洗濯機 全自動洗濯機 一人暮らし",
-    "headline": "洗濯機 5.5kg 縦型洗濯機 全自動洗濯機 一人暮らし",
-    "description": "",
-    "features": []
-  },
   "rakuten-gbft-ltd-10027902": {
     "name": "東芝 全自動洗濯機 10kg 大容量 まとめ洗い",
     "headline": "東芝 全自動洗濯機 10kg 大容量 まとめ洗い",
@@ -1435,6 +1423,12 @@
   "rakuten-yamada-denki-10629825": {
     "name": "東芝 全自動洗濯機 洗濯：7.0kg 簡易乾燥",
     "headline": "東芝 全自動洗濯機 洗濯：7.0kg 簡易乾燥",
+    "description": "",
+    "features": []
+  },
+  "rakuten-u-denki-10029305": {
+    "name": "洗濯機 一人暮らし 4.5kg アイリスオーヤマ",
+    "headline": "洗濯機 一人暮らし 4.5kg アイリスオーヤマ",
     "description": "",
     "features": []
   },
@@ -1540,12 +1534,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-bonako-shop2-10000093": {
-    "name": "2026年進級版 掃除機 コードレス 85000pa 超吸引",
-    "headline": "2026年進級版 掃除機 コードレス 85000pa 超吸引",
-    "description": "",
-    "features": []
-  },
   "rakuten-superdeal-10002065": {
     "name": "日立 掃除機 コードレス スティッククリーナー ラクかる",
     "headline": "日立 掃除機 コードレス スティッククリーナー ラクかる",
@@ -1582,6 +1570,12 @@
     "description": "",
     "features": []
   },
+  "rakuten-tokumaru2020-10000008": {
+    "name": "掃除機 コードレス 60分連続稼働サイクロン 掃除機",
+    "headline": "掃除機 コードレス 60分連続稼働サイクロン 掃除機",
+    "description": "",
+    "features": []
+  },
   "rakuten-rcmdse-16999046": {
     "name": "電子レンジ 18L ターンテーブル式 ヘルツフリー 600W",
     "headline": "電子レンジ 18L ターンテーブル式 ヘルツフリー 600W",
@@ -1600,12 +1594,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-e-kurashi-10043685": {
-    "name": "電子レンジ 18L 23L フラット 大容量 全国対応",
-    "headline": "電子レンジ 18L 23L フラット 大容量 全国対応",
-    "description": "",
-    "features": []
-  },
   "rakuten-e-kurashi-10038524": {
     "name": "オーブンレンジ フラット 18L ヘルツフリー",
     "headline": "オーブンレンジ フラット 18L ヘルツフリー",
@@ -1619,8 +1607,8 @@
     "features": []
   },
   "rakuten-enetroom-10076973": {
-    "name": "電子レンジ アイリスオーヤマ 17L 単機能 ヘルツフリー",
-    "headline": "電子レンジ アイリスオーヤマ 17L 単機能 ヘルツフリー",
+    "name": "[最大1,000円OFFクーポン/くらしにプラス]",
+    "headline": "[最大1,000円OFFクーポン/くらしにプラス]",
     "description": "",
     "features": []
   },
@@ -1642,15 +1630,21 @@
     "description": "",
     "features": []
   },
-  "rakuten-a-price-10991003": {
-    "name": "電子レンジ 17L アイリスオーヤマ IMB-T178-W",
-    "headline": "電子レンジ 17L アイリスオーヤマ IMB-T178-W",
-    "description": "",
-    "features": []
-  },
   "rakuten-emedama-10983801": {
     "name": "シャープ 過熱水蒸気 オーブンレンジ RE-SS26B-W",
     "headline": "シャープ 過熱水蒸気 オーブンレンジ RE-SS26B-W",
+    "description": "",
+    "features": []
+  },
+  "rakuten-irisplaza-r-10105681": {
+    "name": "電子レンジ オーブンレンジ フラット アイリスオーヤマ",
+    "headline": "電子レンジ オーブンレンジ フラット アイリスオーヤマ",
+    "description": "",
+    "features": []
+  },
+  "rakuten-emedama-11164006": {
+    "name": "パナソニック 単機能レンジ Bistro NE-FB2D-W",
+    "headline": "パナソニック 単機能レンジ Bistro NE-FB2D-W",
     "description": "",
     "features": []
   },
@@ -1663,18 +1657,6 @@
   "rakuten-superdeal-10006989": {
     "name": "日立 炊飯器 日本製 5.5合 圧力IH 圧力スチーム",
     "headline": "日立 炊飯器 日本製 5.5合 圧力IH 圧力スチーム",
-    "description": "",
-    "features": []
-  },
-  "rakuten-tiger-online-10005110": {
-    "name": "炊きたて 日本製 IH 炊飯器 5.5合 1升",
-    "headline": "炊きたて 日本製 IH 炊飯器 5.5合 1升",
-    "description": "",
-    "features": []
-  },
-  "rakuten-tiger-online-10004608": {
-    "name": "炊飯器 3合 低温調理 パン焼き 遠赤黒特厚釜 マイコン",
-    "headline": "炊飯器 3合 低温調理 パン焼き 遠赤黒特厚釜 マイコン",
     "description": "",
     "features": []
   },
@@ -1723,6 +1705,18 @@
   "rakuten-emedama-11135578": {
     "name": "象印 NW-YA10-BA 圧力IH炊飯器 極め炊き",
     "headline": "象印 NW-YA10-BA 圧力IH炊飯器 極め炊き",
+    "description": "",
+    "features": []
+  },
+  "rakuten-emedama-10968014": {
+    "name": "シャープ ジャー炊飯器 KS-CF05B-W ホワイト系",
+    "headline": "シャープ ジャー炊飯器 KS-CF05B-W ホワイト系",
+    "description": "",
+    "features": []
+  },
+  "rakuten-superdeal-10007186": {
+    "name": "東芝 真空圧力IH 炊飯器 5.5合 炎匠炊き",
+    "headline": "東芝 真空圧力IH 炊飯器 5.5合 炎匠炊き",
     "description": "",
     "features": []
   },
@@ -1943,8 +1937,8 @@
     "features": []
   },
   "rakuten-d-shop1one-10241008": {
-    "name": "コダック カメラ デジタルカメラ 乾電池式 4倍光学ズーム",
-    "headline": "コダック カメラ デジタルカメラ 乾電池式 4倍光学ズーム",
+    "name": "枚数限定クーポン＋ ！！12/1 コダック カメラ",
+    "headline": "枚数限定クーポン＋ ！！12/1 コダック カメラ",
     "description": "",
     "features": []
   },
@@ -2110,51 +2104,51 @@
     "description": "",
     "features": []
   },
-  "rakuten-kaden-sakura-10136745": {
-    "name": "パナソニック LEICA DG VARIO-ELMARIT",
-    "headline": "パナソニック LEICA DG VARIO-ELMARIT",
+  "rakuten-auc-stkb-10002962": {
+    "name": "銘匠光学 TTArtisan 50mm f/2",
+    "headline": "銘匠光学 TTArtisan 50mm f/2",
     "description": "",
     "features": []
   },
-  "rakuten-emedama-10518265": {
-    "name": "銘匠光学 TTArtisan 11mm f/2.8",
-    "headline": "銘匠光学 TTArtisan 11mm f/2.8",
+  "rakuten-emedama-10860327": {
+    "name": "シグマ 56mm F1.4 DC DN",
+    "headline": "シグマ 56mm F1.4 DC DN",
     "description": "",
     "features": []
   },
-  "rakuten-emedama-11174985": {
-    "name": "銘匠光学 TTArtisan Tilt 35mm f/1.4",
-    "headline": "銘匠光学 TTArtisan Tilt 35mm f/1.4",
+  "rakuten-a-price-10983238": {
+    "name": "TTArtisan 50mm f/1.2C L(S)",
+    "headline": "TTArtisan 50mm f/1.2C L(S)",
     "description": "",
     "features": []
   },
-  "rakuten-masanios-10181878": {
-    "name": "パナソニック S-E2460[5年延長保証無料進呈]デジタル一眼…",
-    "headline": "パナソニック S-E2460[5年延長保証無料進呈]デジタル一眼…",
+  "rakuten-loupe-studio-11158231": {
+    "name": "LAOWA 4mm F2.8 Fisheye 交換レンズ",
+    "headline": "LAOWA 4mm F2.8 Fisheye 交換レンズ",
     "description": "",
     "features": []
   },
-  "rakuten-panasonic-store-10001797": {
+  "rakuten-emedama-10985395": {
+    "name": "シグマ 24-70mm F2.8 DG DN II Art",
+    "headline": "シグマ 24-70mm F2.8 DG DN II Art",
+    "description": "",
+    "features": []
+  },
+  "rakuten-auc-stkb-10003979": {
+    "name": "Thypoch Simera 50mm f/1.4",
+    "headline": "Thypoch Simera 50mm f/1.4",
+    "description": "",
+    "features": []
+  },
+  "rakuten-panasonic-store-10000717": {
     "name": "パナソニック デジタル一眼カメラ用交換レンズ ルミックス",
     "headline": "パナソニック デジタル一眼カメラ用交換レンズ ルミックス",
     "description": "",
     "features": []
   },
-  "rakuten-emedama-10602223": {
-    "name": "銘匠光学 TTArtisan 35mm f/1.4 C",
-    "headline": "銘匠光学 TTArtisan 35mm f/1.4 C",
-    "description": "",
-    "features": []
-  },
-  "rakuten-auc-stkb-10002426": {
-    "name": "中一光学 SPEEDMASTER 85mm F1.2 ニコン",
-    "headline": "中一光学 SPEEDMASTER 85mm F1.2 ニコン",
-    "description": "",
-    "features": []
-  },
-  "rakuten-auc-stkb-10002962": {
-    "name": "銘匠光学 TTArtisan 50mm f/2",
-    "headline": "銘匠光学 TTArtisan 50mm f/2",
+  "rakuten-vitopal-10001020": {
+    "name": "TTArtisan AF 40mm F2 単焦点レンズ",
+    "headline": "TTArtisan AF 40mm F2 単焦点レンズ",
     "description": "",
     "features": []
   },
@@ -2333,8 +2327,8 @@
     "features": []
   },
   "rakuten-azucena-10000288": {
-    "name": "タブレット 10インチ 10型 Wi-Fiモデル 動画に最適",
-    "headline": "タブレット 10インチ 10型 Wi-Fiモデル 動画に最適",
+    "name": "500円OFF タブレット 10インチ 10型",
+    "headline": "500円OFF タブレット 10インチ 10型",
     "description": "",
     "features": []
   },
@@ -2495,8 +2489,8 @@
     "features": []
   },
   "rakuten-d-shop1one-10242358": {
-    "name": "アンカー モバイルバッテリー USB-C 巻取り式",
-    "headline": "アンカー モバイルバッテリー USB-C 巻取り式",
+    "name": "枚数限定クーポン＋ ！！12/1 アンカー",
+    "headline": "枚数限定クーポン＋ ！！12/1 アンカー",
     "description": "",
     "features": []
   },
@@ -2711,8 +2705,8 @@
     "features": []
   },
   "rakuten-d-shop1one-10239731": {
-    "name": "ショックス イヤホン ワイヤレス Bluetooth",
-    "headline": "ショックス イヤホン ワイヤレス Bluetooth",
+    "name": "枚数限定クーポン＋ ！！12/1 ショックス イヤホン",
+    "headline": "枚数限定クーポン＋ ！！12/1 ショックス イヤホン",
     "description": "",
     "features": []
   },
@@ -3064,15 +3058,15 @@
     "description": "",
     "features": []
   },
-  "rakuten-brighte-onlineshop-10000038": {
-    "name": "ヘアアイロン ブライト Brighte 3D SILK",
-    "headline": "ヘアアイロン ブライト Brighte 3D SILK",
-    "description": "",
-    "features": []
-  },
   "rakuten-atomya-10001656": {
     "name": "正規販売店！シリアル番号あり！2025年仕様ラディアント（28m…",
     "headline": "正規販売店！シリアル番号あり！2025年仕様ラディアント（28m…",
+    "description": "",
+    "features": []
+  },
+  "rakuten-granbeautyon-line-10001994": {
+    "name": "絹女 KINUJO ストレートアイロン 選べる2タイプ",
+    "headline": "絹女 KINUJO ストレートアイロン 選べる2タイプ",
     "description": "",
     "features": []
   },
@@ -3166,12 +3160,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-ya-man-10002733": {
-    "name": "美顔器 ネイビー リフトアップ リフトケア スキンケア",
-    "headline": "美顔器 ネイビー リフトアップ リフトケア スキンケア",
-    "description": "",
-    "features": []
-  },
   "rakuten-yunth-10000130": {
     "name": "美顔器 Deep Boost ダーマペン発想",
     "headline": "美顔器 Deep Boost ダーマペン発想",
@@ -3217,6 +3205,12 @@
   "rakuten-tanakastore-10000301": {
     "name": "●激安半額クーポンで5590円!!● 美顔器 イオン導入器",
     "headline": "●激安半額クーポンで5590円!!● 美顔器 イオン導入器",
+    "description": "",
+    "features": []
+  },
+  "rakuten-lalogiquejapan-10000055": {
+    "name": "美顔器 韓国毛穴ケア 毛穴 ペンタショット ハリ ニキビ跡",
+    "headline": "美顔器 韓国毛穴ケア 毛穴 ペンタショット ハリ ニキビ跡",
     "description": "",
     "features": []
   },
@@ -3323,8 +3317,8 @@
     "features": []
   },
   "rakuten-tsurunishi-10000666": {
-    "name": "オルナオーガニック シャンプー＆トリートメント＆各 詰め替え",
-    "headline": "オルナオーガニック シャンプー＆トリートメント＆各 詰め替え",
+    "name": "半額で10800円→5400円！12/9 20:00",
+    "headline": "半額で10800円→5400円！12/9 20:00",
     "description": "",
     "features": []
   },
@@ -3341,8 +3335,8 @@
     "features": []
   },
   "rakuten-tsurunishi-10001031": {
-    "name": "オルナオーガニック スカルプ シャンプー トリートメント",
-    "headline": "オルナオーガニック スカルプ シャンプー トリートメント",
+    "name": "で8920円→4370円！12/9 20:00 ~12/9",
+    "headline": "で8920円→4370円！12/9 20:00 ~12/9",
     "description": "",
     "features": []
   },
@@ -3485,8 +3479,8 @@
     "features": []
   },
   "rakuten-jcrops-10000347": {
-    "name": "令和8年産 福島県産コシヒカリ 白米 5kg 10kg",
-    "headline": "令和8年産 福島県産コシヒカリ 白米 5kg 10kg",
+    "name": "12/1(火)23：59まで 令和8年産 福島県産コシヒカリ",
+    "headline": "12/1(火)23：59まで 令和8年産 福島県産コシヒカリ",
     "description": "",
     "features": []
   },
@@ -3934,12 +3928,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-rakuten24-11110774": {
-    "name": "アイシー・スパーク ICY SPARK from",
-    "headline": "アイシー・スパーク ICY SPARK from",
-    "description": "",
-    "features": []
-  },
   "rakuten-soukaidrink-10000912": {
     "name": "クリスタルガイザー 水( 500ml×48本入) [水",
     "headline": "クリスタルガイザー 水( 500ml×48本入) [水",
@@ -3955,6 +3943,12 @@
   "rakuten-soukaidrink-10007435": {
     "name": "い・ろ・は・す 天然水 PET ラベルレス(560ml*48本セ…",
     "headline": "い・ろ・は・す 天然水 PET ラベルレス(560ml*48本セ…",
+    "description": "",
+    "features": []
+  },
+  "rakuten-rakutenoriginal-daily-10000001": {
+    "name": "炭酸水 500ml×24本 [プレーン ソーダ ラベルレス",
+    "headline": "炭酸水 500ml×24本 [プレーン ソーダ ラベルレス",
     "description": "",
     "features": []
   },
@@ -4597,12 +4591,6 @@
   "rakuten-soushokukei-10230494": {
     "name": "ヤマサ スマートウォッチ CQ-23-Y(B) ブラック",
     "headline": "ヤマサ スマートウォッチ CQ-23-Y(B) ブラック",
-    "description": "",
-    "features": []
-  },
-  "rakuten-hanamaru-shouten-10032195": {
-    "name": "Galaxy Watch FE 40mm",
-    "headline": "Galaxy Watch FE 40mm",
     "description": "",
     "features": []
   },
@@ -5842,12 +5830,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-asamu-10000547": {
-    "name": "財布 レディース イタリアンレザー マチ付き レディース財布",
-    "headline": "財布 レディース イタリアンレザー マチ付き レディース財布",
-    "description": "",
-    "features": []
-  },
   "rakuten-cavatina-10035639": {
     "name": "ブルガリ 財布 メンズ 長財布 BVLGARI 財布",
     "headline": "ブルガリ 財布 メンズ 長財布 BVLGARI 財布",
@@ -5893,6 +5875,12 @@
   "rakuten-rareleak-10004456": {
     "name": "ミニ財布 本革 財布 お札折らない お札が折れない",
     "headline": "ミニ財布 本革 財布 お札折らない お札が折れない",
+    "description": "",
+    "features": []
+  },
+  "rakuten-grav-online-10000001": {
+    "name": "長財布 レディース 本革 財布 大容量 革 薄い 薄型長財布",
+    "headline": "長財布 レディース 本革 財布 大容量 革 薄い 薄型長財布",
     "description": "",
     "features": []
   },
@@ -6077,8 +6065,8 @@
     "features": []
   },
   "rakuten-futontown-10006072": {
-    "name": "2点以上で10％引クーポン [〜30日9:59迄] 羽毛布団",
-    "headline": "2点以上で10％引クーポン [〜30日9:59迄] 羽毛布団",
+    "name": "羽毛布団 西川 シングル あったか大増量1.3kg",
+    "headline": "羽毛布団 西川 シングル あったか大増量1.3kg",
     "description": "",
     "features": []
   },
@@ -6400,12 +6388,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-e-kurashi-10042345": {
-    "name": "クリネックス 詰め合わせ ギフトセット ティッシュペーパー",
-    "headline": "クリネックス 詰め合わせ ギフトセット ティッシュペーパー",
-    "description": "",
-    "features": []
-  },
   "rakuten-corelex-10000077": {
     "name": "セレブ ギフト ティッシュ トイレットペーパー セット",
     "headline": "セレブ ギフト ティッシュ トイレットペーパー セット",
@@ -6436,6 +6418,12 @@
     "description": "",
     "features": []
   },
+  "rakuten-lescosty-10000148": {
+    "name": "カークランド バスティッシュ 30ロール×1袋 30ロール",
+    "headline": "カークランド バスティッシュ 30ロール×1袋 30ロール",
+    "description": "",
+    "features": []
+  },
   "rakuten-kaihyaku-10007077": {
     "name": "アズマ公式 玄関タイルブラシスポンジF水切り付",
     "headline": "アズマ公式 玄関タイルブラシスポンジF水切り付",
@@ -6461,8 +6449,8 @@
     "features": []
   },
   "rakuten-enetroom-10046934": {
-    "name": "回転モップ ブルー KMO-450 モップ 清掃 清掃用品",
-    "headline": "回転モップ ブルー KMO-450 モップ 清掃 清掃用品",
+    "name": "[最大1,000円OFFクーポン/くらしにプラス]",
+    "headline": "[最大1,000円OFFクーポン/くらしにプラス]",
     "description": "",
     "features": []
   },
@@ -7186,12 +7174,6 @@
     "description": "",
     "features": []
   },
-  "rakuten-anker-10002336": {
-    "name": "Anker Solix C1000 Gen 2",
-    "headline": "Anker Solix C1000 Gen 2",
-    "description": "",
-    "features": []
-  },
   "rakuten-jackery-japan-10000221": {
     "name": "Jackery ポータブル電源 1500 New",
     "headline": "Jackery ポータブル電源 1500 New",
@@ -7225,6 +7207,12 @@
   "rakuten-ecoflow-10000012": {
     "name": "EcoFlow ポータブル電源 ソーラーパネル セット",
     "headline": "EcoFlow ポータブル電源 ソーラーパネル セット",
+    "description": "",
+    "features": []
+  },
+  "rakuten-jackery-japan-10000185": {
+    "name": "Jackery Solar Generator 2000",
+    "headline": "Jackery Solar Generator 2000",
     "description": "",
     "features": []
   }
