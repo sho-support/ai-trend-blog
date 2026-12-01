@@ -1,0 +1,82 @@
+{
+  "date_jst": "2026-12-02",
+  "run": "morning_new_editorial_article",
+  "inherited": "growth/continuous-log/2026-12-01-evening.json",
+  "source_ref": "3da6c9f393d81c51cabe4897983486ad3b17257d",
+  "article": {
+    "new_articles_today": 1,
+    "slug": "tfal-aprecia-lock-08l-how-to-choose",
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+    "product": "T-fal Aprecia Lock0.8L KO6401JP family",
+    "content": [
+      "December warm-drink use case without unverified weather claims",
+      "0.8L=4x200mL; 3x300mL exceeds0.8L, compare1.2L",
+      "770g+800mL water approximately1570g vs900g+1200mL approximately2100g; calculation, not measured",
+      "140mL approximately1min only at water/room23C; no misleading full-kettle or winter-time promise",
+      "No temperature control/keep-warm; lock is not leak-proof and reduced steam is not zero steam",
+      "Nov20 and Nov16 merchant purchaser posts summarized, checked Dec2; no fabricated negative review or frequency claim",
+      "Exact merchant photo and early affiliate purchase route; color/shipping/delivery conditions",
+      "Related kettle shelf, gift article and unit-price tool"
+    ],
+    "sources": [
+      "https://www.t-fal.co.jp/kettle/products/aprecia-lock-7211419314/",
+      "https://www.t-fal.co.jp/kettle/products/justine-lock-7211419308/",
+      "https://item.rakuten.co.jp/bellevie-harima/t-fal-349/",
+      "https://www.t-fal.co.jp/consumer-services/instructions-for-use/"
+    ],
+    "source_checked": "2026-12-02"
+  },
+  "repairs": [
+    "Added fresh exact-item API lookup for editorial kettle; old prices/expiry never renewed from local snapshot.",
+    "Mutable main raw URL returned stale feed in current environment; live workflow now resolves current main SHA with git ls-remote and downloads immutable feed URL.",
+    "Restored local source checkout from GitHub after workspace pruning."
+  ],
+  "verification": {
+    "local_python_tests": 8,
+    "workflow_yaml_and_js_syntax": "passed",
+    "feed_run": 46765266776,
+    "feed_status": "success",
+    "feed_commit": "6f4009afd32d9d5115ad409400c51e3168ab6931",
+    "feed_updated": "2026-12-02T07:58:54.982907+09:00",
+    "kettle_price_yen": 3806,
+    "kettle_expiry": "2026-12-03T06:58:54.982907+09:00",
+    "initial_article_publication_run": 46765802843,
+    "initial_status": "success",
+    "final_live_run": 46765981222,
+    "final_live_status": "success",
+    "final_live_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/46765981222",
+    "passed": [
+      "HTTP200 and canonical",
+      "Actual kettle photo loaded",
+      "One early purchase offer and one product card",
+      "Kettle calculations, source review dates and boiling-condition text",
+      "320/390/1440 layout without horizontal overflow",
+      "Existing category/review layouts, calculator boundaries and live article regressions"
+    ]
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Wednesday editorial day. Latest Dec1 20:06 JST product-photo receipt also inside24h at this run.",
+    "latest_receipt": "growth/jbl-sb580-photo-recovery-20261201-receipt.json",
+    "latest_status": "sent",
+    "latest_image_mime": "image/jpeg",
+    "latest_external_link": "https://twitter.com/monoyori_sale/status/2127720942692405383",
+    "live_buffer_history_queried": false
+  },
+  "pinterest": {
+    "manifest_read": true,
+    "verified_destination": false,
+    "sent": false,
+    "connection_request_repeated": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained",
+    "note": "QA/publication is not acquisition or revenue evidence."
+  },
+  "next_action": "No second new article today. Next distribution run prioritize a product with confirmed SNS photo rights; kettle API photo permission is site-only evidence, not SNS authorization. Fresh Buffer history/receipt checks and weighted copy<=280 required.",
+  "confidence_percent": 99
+}
