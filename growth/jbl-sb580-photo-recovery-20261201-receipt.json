@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_jbl_sb580_photo_20261201_recovery",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-01T11:06:14.195328+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b0eaa299c19d0c0667e3836",
+    "text": "[PR] 映画のセリフと低音を楽しみたい人へ。\nJBL Cinema SB580は独立サブウーファー付き3.1ch。設置場所とテレビの接続端子を確認。\n※販売店は12月中旬入荷と案内。納期は注文時に確認。\n楽天↓\nhttps://a.r10.to/hXmYE8\n写真・購入条件↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-jblstore-10000189?utm_source=x&utm_medium=social&utm_campaign=jbl_sb580_photo_20261201_recovery",
+    "status": "sent",
+    "dueAt": "2026-12-01T11:06:17.708Z",
+    "sentAt": "2026-12-01T11:06:18.807Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2127720942692405383",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
