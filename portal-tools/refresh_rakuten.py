@@ -55,7 +55,7 @@ def prefer_previous(objects, previous, kind):
     def rank(pair):
         index, value = pair
         code = str(item_object(value).get('itemCode') or '')
-        if kind == 'snacks' and code == 'friend-gift:10011115':
+        if (kind, code) in {('snacks', 'friend-gift:10011115'), ('electric-kettles', 'bellevie-harima:10168345')}:
             return (-1, index)
         ident = 'rakuten-' + code.replace(':', '-')
         return (0, order[ident]) if code and ident in order else (1, index)
@@ -145,20 +145,21 @@ def main():
                 )
             # Promoted landing pages must not disappear merely because keyword rankings change.
             # Fetch the exact item afresh; never renew a stale local offer.
-            if kind == 'snacks':
+            promoted_code = {'snacks':'friend-gift:10011115', 'electric-kettles':'bellevie-harima:10168345'}.get(kind)
+            if promoted_code:
                 time.sleep(1.1)
                 direct_params = {k:v for k,v in params.items() if k not in ('keyword','minPrice','genreId','NGKeyword')}
-                direct_params['itemCode'] = 'friend-gift:10011115'
+                direct_params['itemCode'] = promoted_code
                 direct_req = Request(ENDPOINT + '?' + urlencode(direct_params), headers=dict(req.headers))
                 try:
                     with urlopen(direct_req, timeout=15) as direct_response:
                         direct_payload = json.load(direct_response)
                     direct_objects = direct_payload.get('items', direct_payload.get('Items', []))
                     if isinstance(direct_objects, list):
-                        verified = [v for v in direct_objects if item_object(v).get('itemCode') == 'friend-gift:10011115']
+                        verified = [v for v in direct_objects if item_object(v).get('itemCode') == promoted_code]
                         objects = verified + objects
                 except (OSError, ValueError, TypeError, AttributeError):
-                    print('Promoted gift API lookup unavailable; no stale offer renewed', file=sys.stderr)
+                    print('Promoted product API lookup unavailable; no stale offer renewed', file=sys.stderr)
             kept = 0
             for v in prefer_previous(objects, previous, kind):
                 item = item_object(v)
