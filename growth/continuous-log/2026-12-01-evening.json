@@ -1,0 +1,68 @@
+{
+  "date_jst": "2026-12-01",
+  "run": "evening_conditional_distribution_recovery",
+  "source_ref": "2102df800aa0278917b62a0f57a680ddc3030785",
+  "inherited": "growth/continuous-log/2026-12-01-morning.json",
+  "executed": [
+    "Read standing instructions, Pinterest manifest, original attempt receipt and latest logs.",
+    "Rechecked merchant mid-December arrival condition; no current-price or sale claim.",
+    "Shortened X copy to246 weighted characters; corrected overescaped URL regex and tested syntax/URL normalization.",
+    "Preserved original manifest and attempt receipt; created separate recovery manifest and one-shot receipt.",
+    "Conditioned recovery on original unchanged attempt with no post ID, age>=10h, earlier clean complete reconciliation and a new complete all-status/sent history query immediately before mutation.",
+    "Confirmed fresh history12 sent/all records, no original campaign match, latest prior sent Nov28 07:59 JST; daily/24h/14d checks passed.",
+    "Passed live PC/mobile HTTP200/canonical/photo/buy button/overflow checks, exact affiliate redirect and merchant arrival title before send.",
+    "Persisted recovery attempt_started to GitHub before one API mutation; confirmed sent/externalLink/image."
+  ],
+  "campaign": "growth/jbl-sb580-photo-recovery-20261201.json",
+  "receipt": "growth/jbl-sb580-photo-recovery-20261201-receipt.json",
+  "publication": {
+    "status": "sent",
+    "sent_at": "2026-12-01T11:06:18.807Z",
+    "external_link": "https://twitter.com/monoyori_sale/status/2127720942692405383",
+    "image_mime": "image/jpeg",
+    "workflow": 46633009296,
+    "workflow_status": "success",
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/46633009296"
+  },
+  "original_attempt": {
+    "preserved": true,
+    "path": "growth/jbl-sb580-photo-launch-20261201-receipt.json",
+    "outcome": "attempt_started",
+    "reason_for_failure": "Not confirmed; text288 weighted was a possible validation issue. Do not claim exact rejection reason."
+  },
+  "checks": {
+    "feed": {
+      "id": 46527664682,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "latest_verified_live_run": 46533215339,
+    "live_status": "success",
+    "calculator": "Boundary suite passed latest verified live workflow; no calculator code change this run."
+  },
+  "distribution": {
+    "confirmed_sent_today": 1,
+    "additional_send_prohibited_today": true
+  },
+  "pinterest": {
+    "manifest_read": true,
+    "verified_destination": false,
+    "sent": false,
+    "connection_request_repeated": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained",
+    "note": "Publication proof is not sales or traffic proof."
+  },
+  "sources": [
+    "https://twitter.com/monoyori_sale/status/2127720942692405383",
+    "https://item.rakuten.co.jp/jblstore/sb-580/",
+    "https://github.com/sho-support/ai-trend-blog/actions/runs/46633009296"
+  ],
+  "next_action": "Wednesday: quality food/gift or useful-household purchase article with two primary sources; no further Dec1 post. Future sends keep conservative weighted-length guard, fresh all-status reconciliation, preserved receipts and single mutation.",
+  "confidence_percent": 99
+}
