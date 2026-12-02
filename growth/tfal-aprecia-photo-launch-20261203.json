@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_tfal_aprecia_photo_20261203",
-  "status": "prepared_not_sent",
+  "status": "published",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
   "channel_id": "6aec855be29c69a1716f545b",
   "image_source": "rakuten_affiliate_item_link_builder",
@@ -20,5 +20,7 @@
     "persist attempt_started receipt before mutation; never unconditional resend",
     "verify status sent, externalLink and image asset"
   ],
-  "weighted_length_conservative": 273
+  "weighted_length_conservative": 273,
+  "receipt": "growth/tfal-aprecia-photo-launch-20261203-receipt.json",
+  "external_link": "https://twitter.com/monoyori_sale/status/2128264965454782707"
 }
