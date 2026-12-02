@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_tfal_aprecia_photo_20261203",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-02T23:07:56.529527+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b10a4d231d76fbe66a8b5a1",
+    "text": "[PR] お茶のたび、飲む分だけ沸かしたい人へ。\nティファール アプレシア ロック0.8Lは、フタを外して給水・手入れができるケトル。200mLなら容量上4杯分です。\n※保温なし。色ごとの在庫・価格を確認。\n楽天市場↓\nhttps://a.r10.to/hRwaSh\n1.2Lとの容量・重さの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose?utm_source=x&utm_medium=social&utm_campaign=tfal_aprecia_photo_20261203",
+    "status": "sent",
+    "dueAt": "2026-12-02T23:08:02.613Z",
+    "sentAt": "2026-12-02T23:08:03.938Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2128264965454782707",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
