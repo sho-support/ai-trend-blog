@@ -1,0 +1,71 @@
+{
+  "date_jst": "2026-12-03",
+  "run": "morning_product_photo_distribution",
+  "inherited": "growth/continuous-log/2026-12-02-evening.json",
+  "instructions_and_pinterest_read": true,
+  "source_ref": "3da6c9f393d81c51cabe4897983486ad3b17257d",
+  "source_pin_unchanged": true,
+  "new_articles_this_run": 0,
+  "work_completed": [
+    "Published the previously unintroduced0.8L kettle buying guide to X using its exact Rakuten affiliate link-builder product photo.",
+    "Text targets people who boil only a drink at a time, explains removable lid and200mLx4 capacity, discloses no keep-warm and color-specific availability/pricing.",
+    "Included [PR], direct Rakuten affiliate purchase route and UTM buying-guide URL; no fabricated use, discounts or uniform color price."
+  ],
+  "distribution": {
+    "campaign_id": "monoyori_tfal_aprecia_photo_20261203",
+    "status": "sent",
+    "sent_at": "2026-12-02T23:08:03.938Z",
+    "sent_at_jst": "2026-12-03T08:08:03.938+09:00",
+    "post_url": "https://twitter.com/monoyori_sale/status/2128264965454782707",
+    "image_mime": "image/jpeg",
+    "receipt": "growth/tfal-aprecia-photo-launch-20261203-receipt.json",
+    "history": "growth/tfal-aprecia-photo-20261203-history.json",
+    "history_complete": true,
+    "latest_receipt_reconciled": true,
+    "previous_sent_at": "2026-12-01T11:06:18.807Z",
+    "prior_sent_count": 13,
+    "attempt_started_committed_before_mutation": true,
+    "create_post_calls": 1,
+    "no_unconditional_retry": true,
+    "daily_limit_reached": true
+  },
+  "verification": {
+    "workflow_run": 46991538633,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/46991538633",
+    "status": "success",
+    "passed": [
+      "Public article HTTP200 and exact canonical at390/1440 widths",
+      "Product photo loaded, early affiliate purchase offer and no horizontal overflow",
+      "Capacity/weight text present",
+      "Unit calculator default55.00yen, shipping flips preference, zeroquantity rejection and reset48count",
+      "Affiliate short URL reaches exact merchant HTTP200",
+      "Sage-green color exists without restock/sold-out indication; selected color/destination terms left to merchant",
+      "SNS product image HTTP200 and image MIME",
+      "Buffer sent/externalLink/image confirmed"
+    ],
+    "initial_preflight_run": 46991254314,
+    "initial_preflight_issue": "Merchant goto waited for all third-party assets and timed out. Send step skipped; no Buffer mutation. Changed merchant check to DOMContentLoaded, then verified actual product/color; same once-only campaign remained unattempted before passing checks."
+  },
+  "feed": {
+    "last_successful_update_run": 46828117588,
+    "updated_at": "2026-12-02T15:53:01.364739+09:00",
+    "expires_at": "2026-12-03T14:53:01.364739+09:00",
+    "status": "fresh at this run"
+  },
+  "pinterest": {
+    "connection_check": "growth/tfal-aprecia-20261203-connections.json",
+    "actual_channel_count": 2,
+    "actual_pinterest_count": 0,
+    "posted": false,
+    "connection_request_repeated": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained; posting and QA not counted as traffic or revenue"
+  },
+  "next_action": "No further X send today. Evening recheck feed/live workflows and links, preserve sent receipt. Friday prioritize substantive seasonal food/gift buying guidance with verified sources; do not use unlicensed SNS pictures.",
+  "confidence_percent": 99
+}
