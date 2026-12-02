@@ -1,0 +1,24 @@
+{
+  "campaign_id": "monoyori_tfal_aprecia_photo_20261203",
+  "status": "prepared_not_sent",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/0101/default/s1/t-fal-349_s0201.jpg?_ex=400x400",
+  "image_alt_text": "ティファール アプレシア ロック0.8L。白い本体と色違いの販売店提供写真。色によって在庫と価格が異なります。",
+  "affiliate_url": "https://a.r10.to/hRwaSh",
+  "not_before": "2026-12-02T15:00:00+00:00",
+  "expires_at": "2026-12-03T14:59:59+00:00",
+  "text": "[PR] お茶のたび、飲む分だけ沸かしたい人へ。\nティファール アプレシア ロック0.8Lは、フタを外して給水・手入れができるケトル。200mLなら容量上4杯分です。\n※保温なし。色ごとの在庫・価格を確認。\n楽天市場↓\nhttps://a.r10.to/hRwaSh\n1.2Lとの容量・重さの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose?utm_source=x&utm_medium=social&utm_campaign=tfal_aprecia_photo_20261203",
+  "rights_evidence": "growth/tfal-aprecia-photo-rights-20261202.json",
+  "publish_requires": [
+    "fresh complete Buffer history reconciled with latest sent receipt",
+    "no Monoyori post in prior24h and none in same JST day",
+    "article URL not sent during prior14days",
+    "fresh public article/photo/merchant availability verification",
+    "persist attempt_started receipt before mutation; never unconditional resend",
+    "verify status sent, externalLink and image asset"
+  ],
+  "weighted_length_conservative": 273
+}
