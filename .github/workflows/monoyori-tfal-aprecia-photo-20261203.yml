@@ -36,14 +36,14 @@ jobs:
             const v=await page.evaluate(()=>({canonical:document.querySelector('link[rel="canonical"]')?.href,photo:[...document.querySelectorAll('.story-cover img')].some(x=>x.complete&&x.naturalWidth>0),buy:document.querySelectorAll('.story-purchase [data-buy]').length,overflow:document.documentElement.scrollWidth>innerWidth,text:document.querySelector('.product-story')?.innerText||'',guide:document.querySelector('.buying-guide')?.innerText||''}));
             if(response.status()!==200||v.canonical!==m.article_url||!v.photo||!v.buy||v.overflow||!v.text.includes('1,570g'))throw Error('Product introduction not ready');
           }
-          await page.screenshot({path:'kettle-article-1440.png',fullPage:true});
+          await page.screenshot({path:'/tmp/kettle-article-1440.png',fullPage:true});
           await page.goto('https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?qa=1');
           if(!(await page.locator('#result-b').innerText()).includes('55.00'))throw Error('Unit cost default incorrect');
           await page.locator('#b-ship').fill('300');if(!(await page.locator('#unit-verdict').innerText()).includes('候補A'))throw Error('Shipping comparison incorrect');
           await page.locator('#b-count').fill('0');if(!(await page.locator('#unit-verdict').innerText()).includes('入力が揃う'))throw Error('Zero count accepted');
           await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForTimeout(100);
           if(await page.locator('#b-count').inputValue()!=='48')throw Error('Reset incorrect');
-          const merchant=await page.goto(m.affiliate_url);await page.waitForLoadState('domcontentloaded');
+          const merchant=await page.goto(m.affiliate_url,{waitUntil:'domcontentloaded',timeout:45000});await page.waitForLoadState('domcontentloaded');
           if(merchant.status()!==200||!page.url().startsWith('https://item.rakuten.co.jp/bellevie-harima/t-fal-349/'))throw Error('Wrong affiliate destination');
           await page.getByRole('button',{name:'セージグリーン',exact:false}).waitFor({timeout:30000});
           const stock=await page.getByRole('button',{name:'セージグリーン',exact:false}).innerText();
@@ -69,6 +69,6 @@ jobs:
         with:
           name: tfal-aprecia-photo-proof
           path: |
-            kettle-article-1440.png
+            /tmp/kettle-article-1440.png
             /tmp/story-proof.json
           retention-days: 7
