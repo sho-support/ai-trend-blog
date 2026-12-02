@@ -1,0 +1,55 @@
+{
+  "date_jst": "2026-12-02",
+  "run": "evening_distribution_preparation",
+  "checked_at_jst": "2026-12-02T20:07:00+09:00",
+  "inherited": "growth/continuous-log/2026-12-02-morning.json",
+  "source_ref": "3da6c9f393d81c51cabe4897983486ad3b17257d",
+  "new_articles_today": 1,
+  "new_articles_this_run": 0,
+  "work_completed": [
+    "Read standing instructions, Pinterest manifest, morning log and latest sent receipt.",
+    "Acquired actual kettle photo URL and direct affiliate short URL from existing authenticated Rakuten link-builder session.",
+    "Read official SNS image policy and documented exact asset provenance and merchant color conditions.",
+    "Saved unique Dec3 product-photo campaign with PR, direct Rakuten purchase link, UTM article URL and conservative weighted length273.",
+    "Verified live article photo loaded, early purchase offer1, product card1, canonical and no current-viewport horizontal overflow.",
+    "Exercised public unit calculator: default B55yen/A60yen; Bshipping300 -> A cheaper1.25yen; zeroquantity rejected. Native click reset restores initial48count and B55yen."
+  ],
+  "workflow_checks": {
+    "feed_run": 46828117588,
+    "feed_status": "success",
+    "feed_updated_at": "2026-12-02T15:53:01.364739+09:00",
+    "feed_items": 1164,
+    "kettle_fresh_price_yen": 3806,
+    "kettle_expiry": "2026-12-03T14:53:01.364739+09:00",
+    "live_run": 46833263801,
+    "live_status": "success",
+    "live_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/46833263801",
+    "live_pin_unchanged": true,
+    "pc_mobile_checks": "Existing successful deployment Chromium QA at320/390/1440; evening current browser viewport checked. No new deployment needed."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Wednesday editorial day, new article already published this morning. Prepared next Thursday campaign; no Buffer send attempted.",
+    "latest_sent": "2026-12-01T11:06:18.807Z",
+    "latest_external_link": "https://twitter.com/monoyori_sale/status/2127720942692405383",
+    "latest_receipt": "growth/jbl-sb580-photo-recovery-20261201-receipt.json",
+    "buffer_live_history_queried": false,
+    "next_manifest": "growth/tfal-aprecia-photo-launch-20261203.json",
+    "next_requires": "Fresh live Buffer/receipts/day/24h/14d reconciliation and attempt_started persistence before mutation; verify sent/externalLink/image.",
+    "pinterest": "No verified channel/board; no post, no repeated connection request."
+  },
+  "verification_limits": [
+    "Terminal HTTP fetch returned403 in this environment; no inference of public outage, since browser article loaded and latest deployment HTTP checks passed.",
+    "Playwright locator click on reset did not perform native reset in this browser surface; native AX click succeeded. No site defect established; no unnecessary code changes.",
+    "New draft is not a sent post. Photo authorization derives from actual affiliate link builder plus official policy, not API site image permission."
+  ],
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained; QA excluded"
+  },
+  "next_action": "Thursday: recheck availability/color conditions and feed, confirm full Buffer history and receipts; send prepared actual kettle-photo campaign once if all guards pass. Do not add another new article today.",
+  "confidence_percent": 99
+}
