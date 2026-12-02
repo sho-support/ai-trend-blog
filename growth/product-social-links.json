@@ -108,6 +108,29 @@
       "image_builder_item_id": "10000022",
       "image_dimensions": "400x400",
       "image_manipulated": false
+    },
+    {
+      "product_id": "rakuten-bellevie-harima-10168345",
+      "handle": "monoyori_sale",
+      "url": "https://a.r10.to/hRwaSh",
+      "provider": "rakuten",
+      "placement": "x",
+      "site_url": "https://x.com/monoyori_sale",
+      "retrieval_method": "rakuten_affiliate_link_builder",
+      "link_type": "short_url",
+      "price_navi": false,
+      "checked_at": "2026-12-02",
+      "destination_url": "https://item.rakuten.co.jp/bellevie-harima/t-fal-349/",
+      "redirect_verified": true,
+      "redirect_checked_url": "https://item.rakuten.co.jp/bellevie-harima/t-fal-349/?scid=af_pc_etc&sc2id=af_101_0_0",
+      "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/0101/default/s1/t-fal-349_s0201.jpg?_ex=400x400",
+      "image_authorized": true,
+      "image_source": "rakuten_affiliate_link_builder",
+      "image_builder_item_id": "10168345",
+      "image_dimensions": "400x400",
+      "image_manipulated": false,
+      "rights_evidence": "growth/tfal-aprecia-photo-rights-20261202.json",
+      "review_note": "White photo is illustrative of the color family; white/ivory restock state. Do not pair white photo with an unconditional3806yen claim. Check chosen color and delivery before sending."
     }
   ],
   "note": "HARIOはA8の掲載先003・X用リンク。G335とJBLは楽天の商品リンク作成画面の短縮URL・白背景写真を使用。JBL以降の対象リンクではモノよりX用の計測IDを設定する。"
