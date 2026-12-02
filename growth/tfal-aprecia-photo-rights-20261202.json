@@ -1,0 +1,27 @@
+{
+  "checked_at_jst": "2026-12-02T20:16:00+09:00",
+  "product_id": "rakuten-bellevie-harima-10168345",
+  "builder_url": "https://affiliate.rakuten.co.jp/link/pc/item?type=item&me_id=1215297&item_id=10168345&l-id=af_header_cta_link",
+  "policy_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/?l-id=af_footer_tips_03",
+  "policy_observed": "Rakuten Ichiba link-builder images may be downloaded and posted with affiliate links identifying Rakuten destination; no cropping or overlay text/decoration on image.",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/0101/default/s1/t-fal-349_s0201.jpg?_ex=400x400",
+  "image_loaded": true,
+  "visually_checked": true,
+  "image_manipulated": false,
+  "affiliate_url": "https://a.r10.to/hRwaSh",
+  "redirect_verified": true,
+  "redirect_url": "https://item.rakuten.co.jp/bellevie-harima/t-fal-349/?scid=af_pc_etc&sc2id=af_101_0_0",
+  "merchant_conditions": {
+    "price_range_yen": [
+      3806,
+      3980
+    ],
+    "sage_green_yen": 3806,
+    "black_yen": 3980,
+    "white": "restock notification",
+    "ivory": "restock notification",
+    "wrapping": "product selection explicitly says no wrapping/noshi/message card; generic shop footer does not override this",
+    "delivery": "select color and destination to confirm"
+  },
+  "note": "Exact asset obtained from authenticated link builder, not inferred from API image rights. Prepared for next allowed distribution day; no X publication or Buffer mutation in this run."
+}
