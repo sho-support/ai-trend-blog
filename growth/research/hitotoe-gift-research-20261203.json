@@ -1,0 +1,24 @@
+{
+  "checked_date_jst": "2026-12-03",
+  "status": "research_only_not_published",
+  "candidate": "Hitotoe Cute Selection: cakes vs cookies for year-end sharing",
+  "sources": [
+    "https://www.nakajimataishodo.jp/product/csb/",
+    "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb",
+    "https://www.nakajimataishodo-shop.jp/c/price3000/csb-30",
+    "https://item.rakuten.co.jp/friend-gift/10011115/"
+  ],
+  "verified_direction": [
+    "Manufacturer describes stick cakes plus small cookies, sold year-round; not a Christmas limited product.",
+    "11piece merchant assortment includes5cakes and6cookies.23piece includes7cakes and16cookies.26piece includes12cakes and14cookies; total count is not the number of equal-size cakes.",
+    "Manufacturer lists nuts including walnut/almond among allergens; use exact SKU labeling before making suitability claims.",
+    "Official shop and Rakuten seller have different shipping thresholds. Do not transfer official shop shipping/expiry conditions to Rakuten merchant."
+  ],
+  "publication_gates": [
+    "Recheck exact assortment, current merchant price/stock/shipping, purchaser reviews and review dates on publication day.",
+    "Specific actual product photo, useful cake-vs-cookie distinction and quantity table; avoid thin duplicate of existing product-detail guide.",
+    "Check Christmas delivery/packaging only if actual seller confirms; do not invent deadline or gift suitability.",
+    "Existing Hitotoe photo postNov26 still inside14day window onDec5; do not use new article to disguise repeat product distribution."
+  ],
+  "new_article_this_run": false
+}
