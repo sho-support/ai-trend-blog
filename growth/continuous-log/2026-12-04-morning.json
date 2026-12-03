@@ -1,0 +1,124 @@
+{
+  "date_jst": "2026-12-04",
+  "run": "morning_food_gift_editorial",
+  "inherited": "growth/continuous-log/2026-12-03-evening.json",
+  "instructions_and_pinterest_read": true,
+  "previous_live_source_ref": "3da6c9f393d81c51cabe4897983486ad3b17257d",
+  "source_ref": "200dc1a15d34a7c06ab35bbcca1377d0d1f7fc08",
+  "source_branch": "improve/purchase-guides-event-photos-20261114",
+  "old_main_templates_not_used": true,
+  "article": {
+    "new_articles_today": 1,
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+    "title": "12人にケーキとクッキーを配るなら？ひととえ11・23・26・36個入りを比較",
+    "product_id": "rakuten-friend-gift-10011115",
+    "distinct_purchase_question": "Each of12people receives one cake and one small cookie, not two arbitrary pieces. Separately count the two types rather than treating total pieces as equal-size cakes.",
+    "quantities": [
+      {
+        "box": 11,
+        "cakes": 5,
+        "cookies": 6,
+        "boxes_needed": 3,
+        "total": 33,
+        "left": 9
+      },
+      {
+        "box": 23,
+        "cakes": 7,
+        "cookies": 16,
+        "boxes_needed": 2,
+        "total": 46,
+        "left": 22
+      },
+      {
+        "box": 26,
+        "cakes": 12,
+        "cookies": 14,
+        "boxes_needed": 1,
+        "total": 26,
+        "left": 2
+      },
+      {
+        "box": 36,
+        "cakes": 16,
+        "cookies": 20,
+        "boxes_needed": 1,
+        "total": 36,
+        "left": 12
+      }
+    ],
+    "price_handling": "Early article offer deliberately asks reader to select box size, rather than labelling shared merchant reference price as26piece price. Standard catalogue reference stays identified as sales-page information.",
+    "reviews": "Official manufacturer shop36piece reviews dated2026-11-05 positive appearance/taste and2026-08-28 appearance-positive/taste ordinary, paraphrased and explicitly identified by SKU/source; checkedDec4. No full-review frequency or fabricated use claims.",
+    "conditions": "Manufacturer shipping-time40days vs merchant manufacture120days are different start points and not transferred between merchants. Nuts and selected-box allergen labels, wrapping/delivery confirmation. No invented Christmas deadline.",
+    "photo": "Existing fresh authorized Rakuten API site photo; no new generated illustration and no implied SNS reuse permission.",
+    "sources_checked_date": "2026-12-04",
+    "sources": [
+      "https://www.nakajimataishodo.jp/product/csb/",
+      "https://www.nakajimataishodo-shop.jp/c/price3000/csb-30",
+      "https://item.rakuten.co.jp/friend-gift/10011115/"
+    ],
+    "related_links": [
+      "/products/tools/gift-quantity",
+      "/products/tools/unit-price",
+      "/products/stories/yokumoku-delices-gift",
+      "/products/items/rakuten-friend-gift-10011115"
+    ]
+  },
+  "verification": {
+    "local_python_tests": 8,
+    "additional_arithmetic_checks": "Four type-specific capacity/box-count/leftover examples, six unique articles, eight sections, three primary source links.",
+    "prepublication_rendering_passes": 10,
+    "widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "independent_reviewer": false,
+    "review_method": "Same assistant self-review with automated Chromium assertions; no independent-person claim.",
+    "live_run": 47224205103,
+    "status": "success",
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/47224205103",
+    "passed": [
+      "Fresh feed guard",
+      "Prepublication photo loaded, one early purchase offer, four correct table rows, one focused product card",
+      "Unambiguous box-price prompt, review dates/source, gift calculator and related article links",
+      "No horizontal viewport overflow in ten render passes",
+      "Public HTTP200 and canonical",
+      "Public actual photo/purchase/table checks at320/390/1440",
+      "Existing category layout/review/article regression checks",
+      "Unit-price arithmetic, input boundaries and gift quantity calculation",
+      "Rendered portal photos/mobile overflow"
+    ],
+    "search_notification": "Step success does not establish indexing."
+  },
+  "feed": {
+    "updated_at": "2026-12-03T20:31:28.191370+09:00",
+    "status": "Fresh on morning execution",
+    "hitotoe_price_yen": 1650,
+    "expiry": "2026-12-04T19:31:28.191370+09:00"
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Friday editorial day; latest ThuDec3 08:08 JST receipt retained. No extra campaign mutation.",
+    "latest_receipt": "growth/tfal-aprecia-photo-launch-20261203-receipt.json",
+    "latest_external_link": "https://twitter.com/monoyori_sale/status/2128264965454782707",
+    "live_buffer_history_queried": false,
+    "pinterest": "Last verifiedDec3 twochannels zeroPinterest; no verified board, no post and no repeated connection request."
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained; own checks are not traffic growth"
+  },
+  "next_action": "No second new article today. Evening recheck feed age before expiry and publication checks. Saturday prioritize a product/photo with documented rights and eligible fresh substantive angle; recheck Buffer/receipt limits before any send.",
+  "confidence_percent": 99
+}
