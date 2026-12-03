@@ -57,6 +57,24 @@ jobs:
         if: ${{ env.RAKUTEN_APP_ID != '' && env.RAKUTEN_ACCESS_KEY != '' }}
         run: python portal-tools/refresh_rakuten.py
 
+      - name: Require a genuinely fresh feed after API refresh
+        if: ${{ env.RAKUTEN_APP_ID != '' && env.RAKUTEN_ACCESS_KEY != '' }}
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from pathlib import Path
+          feed = json.loads(Path('portal-assets/rakuten-feed.json').read_text())
+          now = datetime.now(timezone.utc)
+          updated = datetime.fromisoformat(feed['updated_at'])
+          if not 0 <= (now - updated).total_seconds() <= 3600:
+              raise SystemExit('API refresh did not produce a fresh feed; refuse stale publication')
+          items = feed.get('items') or []
+          if not items or any(datetime.fromisoformat(x['expires_at']) <= now for x in items):
+              raise SystemExit('Refreshed feed contains expired or missing offers')
+          print('Fresh API feed verified; no local expiry extension')
+          PY
+
       - name: Track daily observed Rakuten prices
         if: ${{ env.RAKUTEN_APP_ID != '' && env.RAKUTEN_ACCESS_KEY != '' }}
         run: python portal-tools/track_prices.py
