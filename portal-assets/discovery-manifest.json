@@ -3,7 +3,7 @@
   "pages": [
     {
       "url": "https://sho-support.github.io/ai-trend-blog/deals/",
-      "fingerprint": "f42a690c1ebcbb2ceb1907becddb0edbfe2902719af7f9f84f42d34dad52d71c",
+      "fingerprint": "72cf86f84d9ff4180e8cfb9d059d539d50007354c4efc7639c424c7c1aeabed2",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -75,7 +75,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/board-games.html",
-      "fingerprint": "3ccc630bba7d309331ad6069a996424c7f470ab4fa1edd4fee49d681ce7058d2",
+      "fingerprint": "8f13d27f1ec992ab41cd3421ee5ebe9dd3c47baf5b658373ccafc59161d1a490",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -99,7 +99,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/camera-lenses.html",
-      "fingerprint": "0d1620ee0ba1f45c43375c88d7280987b00856ffd9ba50106e12950737be4519",
+      "fingerprint": "4368e2e14065c417e65f0cce7be1830684f0b8afc81ef1560b57b331c8441d86",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -123,7 +123,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/coffee.html",
-      "fingerprint": "1f03d9fc783e40179977661fe8ace18648e9cf452f83a58126ac17f495b1fcd1",
+      "fingerprint": "6433a4aa5ef0dc285d8f2e25ea57c61ade69cde97dd4eb7de346959ae3a819e9",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -177,9 +177,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/departments/fitness.html",
-      "fingerprint": "41a636a7383ac70fadfe47de6fae85184fec85448e4eab999b56310cbaa07046",
+      "fingerprint": "5ff41ac14da512c38f85508f51fceb5f7180ca664f2682dd9ac4b3686ebc2c3a",
       "indexable": true,
-      "lastmod": "2026-11-26"
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/departments/food.html",
@@ -213,7 +213,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/departments/pc.html",
-      "fingerprint": "7c2c26f04bd6451e2767031f9d400d71f62cf2dba7b2b6e4fd5b60028fde8e7e",
+      "fingerprint": "1e6111730a87c7b6f897645b3481882754b20d494f049e9834d164a2c0ccddcb",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -255,7 +255,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/digital-cameras.html",
-      "fingerprint": "84013cb2618e83f04e89a8ad9c29d5ae524845b30cd0e362d902baee4d086332",
+      "fingerprint": "8fc2c975468be8af47b2d3a7c57308243604ed6fb6661895964e9a20bcae1440",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -279,7 +279,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/electric-kettles.html",
-      "fingerprint": "13d162ba210ded56fa21d9adba0b36ad43daee5f387a8a6a9e414290b2fc0323",
+      "fingerprint": "bef2fb1826b6de66495066220c89d1c6b904259856cd0734429afd9ecffc03b6",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -321,7 +321,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/game-software.html",
-      "fingerprint": "f6d48fb05ab1a135035bb09cac3f6a55db6c3135352d2f6332339242b5604edc",
+      "fingerprint": "d045619fad0472866ab5cf0a2141358f32f3c8ce3b210e8c608bee09014571da",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -333,7 +333,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/gaming-monitor.html",
-      "fingerprint": "dfe8514b20c7a115234ba79437b284bc2d164bd60433d76c1c6c722126ab4c7b",
+      "fingerprint": "9a8f1e47fe8edb62052d369255759aa5c9450a68af785de0da9c08b68b02fa93",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -456,6 +456,12 @@
       "fingerprint": "e35ca571df239826bf9cb371f6694e55cca05d77c6a4d7d4d8ca9dcbf3801472",
       "indexable": false,
       "lastmod": "2026-11-01"
+    },
+    {
+      "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-a-fitness-10001717.html",
+      "fingerprint": "48354869b9f77ee02caff3086a604eb92ef680ee31cc8465f6311699a82c587b",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-a-price-10700584.html",
@@ -585,8 +591,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-a-price-10983238.html",
-      "fingerprint": "7649533381b1b7433d46edfe838321c96aab39f7a747500e8f951eb434d2d581",
-      "indexable": false,
+      "fingerprint": "2672a3e01cee9a61149d7408ffe3847722af01ab939de7016a36f1781153fe5d",
+      "indexable": true,
       "lastmod": "2026-12-03"
     },
     {
@@ -723,8 +729,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-a-price-11289324.html",
-      "fingerprint": "228bb5e5146de7126fd955d771e81e8cfb3cd7f8025bd6f3f8d5610a2574c092",
-      "indexable": true,
+      "fingerprint": "1bba2382ce2af57da6370c423b78bac1ebd0f6b67087c1160f9aa50767c47cb8",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -1341,8 +1347,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-arianakosume-10001906.html",
-      "fingerprint": "383493175d6688f6f8a30d2c46da5c81973e77f600cff740a8be14e6b032230a",
-      "indexable": true,
+      "fingerprint": "17cc67f012ce06a253abba8fdfb1e42046933078b62cc882f17df3a85d5ad2fa",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -1653,9 +1659,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-auc-stkb-10002426.html",
-      "fingerprint": "32d4bcb0a7974d5790e96b1b9871f31850617c6eaf56512feef88d065111efbd",
-      "indexable": true,
-      "lastmod": "2026-12-02"
+      "fingerprint": "7649533381b1b7433d46edfe838321c96aab39f7a747500e8f951eb434d2d581",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-auc-stkb-10002715.html",
@@ -1695,9 +1701,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-auc-stkb-10003979.html",
-      "fingerprint": "7649533381b1b7433d46edfe838321c96aab39f7a747500e8f951eb434d2d581",
-      "indexable": false,
-      "lastmod": "2026-12-02"
+      "fingerprint": "62f5532b318d38de7ccc7fe24ecde0e123936aa05a18509ceb33b359892d263c",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-auc-stkb-10006815.html",
@@ -1976,6 +1982,12 @@
       "lastmod": "2026-11-30"
     },
     {
+      "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-bellevie-harima-10164485.html",
+      "fingerprint": "1b40b48c8159704e6eeb577af7337d05d64f105acfba1d92f594b02894ec463c",
+      "indexable": true,
+      "lastmod": "2026-12-03"
+    },
+    {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-bellevie-harima-10165590.html",
       "fingerprint": "24160cbb6f901fce23f81fe6f80f19d918eb2f33ee7342d4333ed84635d35418",
       "indexable": true,
@@ -1994,6 +2006,12 @@
       "lastmod": "2026-12-03"
     },
     {
+      "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-bellevie-harima-10169435.html",
+      "fingerprint": "773bc1b87d1227aa6d82abd79a097d589187222de8a1ab3ad5cf9df788dd29b5",
+      "indexable": true,
+      "lastmod": "2026-12-03"
+    },
+    {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-bellevie-harima-10173803.html",
       "fingerprint": "83b78c804cd3866eb579ed209e40562ee42dcf04adce5d38839fcf3f801a52d1",
       "indexable": false,
@@ -2001,8 +2019,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-benefitshop-10030252.html",
-      "fingerprint": "13db72c9966c0ece97ab2b464d099fa85b462d72fbb3065166ca76aed321c685",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -2259,9 +2277,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-boardgame-sugorokuya-10000033.html",
-      "fingerprint": "7ac1b4fc9663eb2a341c91f56e962f70b20670f72847f4d5f3047dd1cc8f772c",
-      "indexable": false,
-      "lastmod": "2026-11-01"
+      "fingerprint": "d1faa7b97b95e8436354f3bd2a9f39b339bc7e70386a06667ea08390a493ccce",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-boardgame-sugorokuya-10000049.html",
@@ -3261,8 +3279,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-dainihonkuuyu-10013064.html",
-      "fingerprint": "d820d814d73511a5bbfdfb1f3e33b3c917d514f7966d2013e0b27e11f76b03a4",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -3291,8 +3309,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-denkichiweb-10009957.html",
-      "fingerprint": "9b8d1de483998c9e096ffa81eeb800b7971d9637adc0081fc32414942cdccb35",
-      "indexable": true,
+      "fingerprint": "edeb78548b185f0fe0401482bdd7ec24a074145bafc9e24a78be8654414b0827",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -3483,9 +3501,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-e-cutestyle-19775368.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "76d8aa6ad268e2113b5a96890a232c4d3caa571859139f319e31cdb8bfff7614",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-e-cutestyle-19784201.html",
@@ -3507,9 +3525,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-e-denden-10001374.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "e596bfe4178205a37838431607250c51e5e5fdd6a96af53baf9461d960df1fee",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-e-earphone-10031698.html",
@@ -3699,8 +3717,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-e-zoa-10110004.html",
-      "fingerprint": "0209fffa876571189a62d35f36b19f33e80530c9a5cfbfc063b8191126f8d303",
-      "indexable": true,
+      "fingerprint": "1bba2382ce2af57da6370c423b78bac1ebd0f6b67087c1160f9aa50767c47cb8",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -4107,9 +4125,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-emedama-10602223.html",
-      "fingerprint": "96b70928476c45b324f08e12edb44a9525368401beaeeacfcc3190a0a805d016",
-      "indexable": true,
-      "lastmod": "2026-12-01"
+      "fingerprint": "7649533381b1b7433d46edfe838321c96aab39f7a747500e8f951eb434d2d581",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-emedama-10656698.html",
@@ -5343,8 +5361,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-homeshop-10341469.html",
-      "fingerprint": "930bc35b4ab9dba35a6b93ad1ea992c3fbf88ad0d1339e2184e6c351a346b400",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -5631,9 +5649,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-irisplaza-r-10106117.html",
-      "fingerprint": "99862cbbf8c5abcbdf71453b61d8c10ed5798d3a6ecf46f067996403ef55c554",
+      "fingerprint": "7950d758d004542a0be4fcef8da2b1513aca2c126d86a1ecb517bcaa2601a727",
       "indexable": true,
-      "lastmod": "2026-11-20"
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-irisplaza-r-10107167.html",
@@ -5715,15 +5733,15 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-irisplaza-r-10152147.html",
-      "fingerprint": "5b464e87c41f5e16c2f696f753b6c75829ac148e01e762a99c7a1788daec432e",
+      "fingerprint": "c60007f2e527923912c69a53c24b0084ac93e292c8ca31ac07af057d9852acdd",
       "indexable": true,
-      "lastmod": "2026-11-26"
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-irisplaza-r-10152150.html",
-      "fingerprint": "e2f813cdb7438d0b114ea549bf0eef870970bc4625208d6411a078345f460774",
+      "fingerprint": "b7ae780806e585dccbf67d47fa49f65c672cc360d92ec0b56b37279f754732e9",
       "indexable": true,
-      "lastmod": "2026-11-26"
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-irisplaza-r-10153159.html",
@@ -5781,9 +5799,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-irisplaza-r-10171654.html",
-      "fingerprint": "77244a2b899c72983cd8c9f5381cd55a82c5f1469538ea99f50d02eedf07d92a",
+      "fingerprint": "7d362914fbecfec240397e892f0b2061224bbbcb8b4486d2454f3a0513f46223",
       "indexable": true,
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-iroiro39-10000160.html",
@@ -6117,8 +6135,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-jism-14557598.html",
-      "fingerprint": "f20f412776b7c579ee741cb1c0fd093e4c11150b61a178bc0992cbf67c56fd71",
-      "indexable": true,
+      "fingerprint": "1bba2382ce2af57da6370c423b78bac1ebd0f6b67087c1160f9aa50767c47cb8",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -6153,9 +6171,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-jism-14558396.html",
-      "fingerprint": "1bba2382ce2af57da6370c423b78bac1ebd0f6b67087c1160f9aa50767c47cb8",
-      "indexable": false,
-      "lastmod": "2026-12-02"
+      "fingerprint": "a22e2ec8800835957d2786098c1840fdd25e233e9ed3cf13f81947d9ca2c744e",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-jism-14558780.html",
@@ -6171,8 +6189,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-jism-14588960.html",
-      "fingerprint": "76395e0d215729824c8fdec83827107ed4a2e1929305383dcf89265a32106bdf",
-      "indexable": true,
+      "fingerprint": "1bba2382ce2af57da6370c423b78bac1ebd0f6b67087c1160f9aa50767c47cb8",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -6627,8 +6645,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-kenko-k-10034335.html",
-      "fingerprint": "9ed312324f682b6cb81131a7c8f79a6256bb5227eb10bd9be03f307ccd488102",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -6675,9 +6693,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-kenkocom-12170737.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "2352b3bce0e2dd31a26f75a10a91b21625ed3587ac1b0a555256d6feaecf8652",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-kenkocom-12170739.html",
@@ -7353,7 +7371,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-lcs-live-10005792.html",
-      "fingerprint": "8be2cf33a8de18675bee88b898cbdd1ab6d9773f2e8267a4b90b08a97e723119",
+      "fingerprint": "8ddec0a0d1e1b8dfa594fbc15bc29f5646c030b13b6784e8aa2d6c72667ee376",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -7365,9 +7383,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-lcs-live-10006618.html",
-      "fingerprint": "edeb78548b185f0fe0401482bdd7ec24a074145bafc9e24a78be8654414b0827",
-      "indexable": false,
-      "lastmod": "2026-11-28"
+      "fingerprint": "4c6c398005014a289882754ca67a1e5bdfdc358f44c21db74721f80c74251e96",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-lcs-live-10010926.html",
@@ -7983,9 +8001,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-marketjapan-10002222.html",
-      "fingerprint": "6d56dde682c9a4511a5616b8dc57a1b692c7c713f7426dc56c6878ea51680e99",
-      "indexable": true,
-      "lastmod": "2026-11-11"
+      "fingerprint": "1c2fa959667cf3def305b9741e0940d853eba833930d69d06aa350fef4d7b75d",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-marry-gift-10055907.html",
@@ -9423,9 +9441,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-panasonic-store-10000717.html",
-      "fingerprint": "7649533381b1b7433d46edfe838321c96aab39f7a747500e8f951eb434d2d581",
-      "indexable": false,
-      "lastmod": "2026-12-02"
+      "fingerprint": "7e8d0fdc17c558f8df63135bb50ecf0d7a52683c6aeebf1b29da3bae63050c65",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-panasonic-store-10000718.html",
@@ -9459,9 +9477,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-panasonic-store-10001797.html",
-      "fingerprint": "8c1eaaff6352b3c0f17d43e7e3640cb1313705468f96bd7bccf8df8170564022",
-      "indexable": true,
-      "lastmod": "2026-12-01"
+      "fingerprint": "7649533381b1b7433d46edfe838321c96aab39f7a747500e8f951eb434d2d581",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-panasonic-store-10001874.html",
@@ -9825,9 +9843,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-r-kojima-11448906.html",
-      "fingerprint": "601510b14f40cec85db21afece6a36a17f3b7bc8cfd0624a498f69ac36ee9b40",
-      "indexable": true,
-      "lastmod": "2026-12-01"
+      "fingerprint": "7ac1b4fc9663eb2a341c91f56e962f70b20670f72847f4d5f3047dd1cc8f772c",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-r-kojima-11466319.html",
@@ -9855,9 +9873,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-r-kojima-11579408.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "46218ef1adb5d6dafad5fc719ab61cc00954802beea8f6fbe3626c75a42ea681",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-r-kojima-11598828.html",
@@ -10659,9 +10677,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-sawaicoffee-tea-10004843.html",
-      "fingerprint": "bfc7c8182108a09594474aeffb1e90813913a62f354b9704aa269ea7c3e05ac9",
-      "indexable": true,
-      "lastmod": "2026-12-02"
+      "fingerprint": "4c1b954078f6a189fbf9aac5b6ab3917014b0ae5d9c6c7cdd6cce451e44e9304",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-sawaicoffee-tea-10004859.html",
@@ -10815,8 +10833,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-shasinyasan-10047132.html",
-      "fingerprint": "61c6bd786a64afc0e8e6efa019e9b76d5d4f6c420d48a9822c5bf770091ff468",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -10827,15 +10845,15 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-shasinyasan-10047134.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "b3fd44811d763186d7bb7e00120d03cdda1e309b0c8b3c88d27d54927db6ba07",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-shasinyasan-10049533.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "be876a4f9fd9fd2a311ce6ea4d18ce15e03d3b507232248073939fcbbb4e3fd9",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-shasinyasan-10053098.html",
@@ -10947,9 +10965,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-shopworld-10142196.html",
-      "fingerprint": "2fa2604e9ccf2065182b13e734d4e67fe543071bb03be0d908a92aa09450c1e3",
-      "indexable": true,
-      "lastmod": "2026-12-02"
+      "fingerprint": "83b78c804cd3866eb579ed209e40562ee42dcf04adce5d38839fcf3f801a52d1",
+      "indexable": false,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-shopypp-10000615.html",
@@ -11103,9 +11121,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-sokutei-10189909.html",
-      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
-      "indexable": false,
-      "lastmod": "2026-12-01"
+      "fingerprint": "afb46e94471b705db14692bc309c0de603ba3dd7ec6f1087db5ec41fcf567013",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-sokutei-10193612.html",
@@ -11529,8 +11547,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-sunnet-online-10000090.html",
-      "fingerprint": "9ff85aeb11cb0403c2b086f12276cb87eaa9a6399b205ed012fbabb3170a233e",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -11709,9 +11727,9 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-supernice-store-10000012.html",
-      "fingerprint": "17cc67f012ce06a253abba8fdfb1e42046933078b62cc882f17df3a85d5ad2fa",
-      "indexable": false,
-      "lastmod": "2026-11-27"
+      "fingerprint": "43fc5503cbac8f4653757f5c9f3567fd4f53bd8dbd1b5d397bce7d47f1f689b0",
+      "indexable": true,
+      "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-supersportsxebio-10667345.html",
@@ -13101,8 +13119,8 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/items/rakuten-yamada-denki-10634295.html",
-      "fingerprint": "faa4f0e0f003e56deb6a1d25a19334548b2a3100dffa85b817e4673c566d63b6",
-      "indexable": true,
+      "fingerprint": "17593e10b3a44096346381c973547415b8371879ede85f87f69eb30069e15616",
+      "indexable": false,
       "lastmod": "2026-12-03"
     },
     {
@@ -13479,13 +13497,13 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/lighting.html",
-      "fingerprint": "e72de132f1defec538f58bacd763f6012cb1616f2d9249515e89b51390ad080e",
+      "fingerprint": "41ee5640f8573ca8384406a75afb2116ec973cfa0588f903994129e7c61030c4",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/makeup.html",
-      "fingerprint": "e1ab105378fe405d9f84d1466e21579f415543046b476a4a4ae2b6bc57876a70",
+      "fingerprint": "982299dcb81523d8d0db2c9b793fb6a441d03b12a7663baad91e171200ee178d",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -13761,7 +13779,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/treadmills.html",
-      "fingerprint": "0f682f7c861f34e58da627f9a25af7135cbce70d57b448e17847998a13915c51",
+      "fingerprint": "da556fcbf3a6b85a34ad91860e6bd74e137f709b92af95bcff85a606b2e12e38",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -13785,7 +13803,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/washing-machines.html",
-      "fingerprint": "64579eca5eeafb9c5e8a6d46932ef2d36e158c7a7b7d76211ca8e86a08376fce",
+      "fingerprint": "63ec0704d17d7b17842339f9cc54b0b22b727799ef3629b9eee1b74377f0c1e6",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
@@ -13803,7 +13821,7 @@
     },
     {
       "url": "https://sho-support.github.io/ai-trend-blog/products/work-monitor.html",
-      "fingerprint": "e1d370091bacea125d9bb51c7791a046d1a6340f6e8eec13469aa4b332e74709",
+      "fingerprint": "fa6e6ea556d265015d663fd2782d971fc67340479425a5c20c31567a10b6cc99",
       "indexable": true,
       "lastmod": "2026-12-03"
     },
