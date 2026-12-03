@@ -1,0 +1,77 @@
+{
+  "date_jst": "2026-12-03",
+  "run": "evening_feed_recovery_and_publication",
+  "inherited": "growth/continuous-log/2026-12-03-morning.json",
+  "instructions_and_pinterest_read": true,
+  "source_ref": "3da6c9f393d81c51cabe4897983486ad3b17257d",
+  "source_pin_unchanged": true,
+  "new_articles_this_run": 0,
+  "problem": {
+    "observed": "Main feed still Dec2 15:53 with offers expired Dec3 14:53 at evening check. Latest observed scheduled live publication was Dec2.",
+    "root_cause": "Not established; no new schedule or scheduler added."
+  },
+  "completed": [
+    "Ran existing commerce refresh via reviewed workflow update; fresh data retrieved from existing Rakuten API secrets without exposing values.",
+    "Added post-refresh feed age<=1hour and nonexpired-item assertions so stale output cannot count as a successful refresh.",
+    "Added public build guard requiring current raw feed age<=23hours and nonexpired offers; no stale expiry renewed.",
+    "Published fresh API data using existing live workflow while preserving exact pinned source ref.",
+    "Recorded primary-source Hitotoe assortment research for a later editorial run; no thin new article or extra social post."
+  ],
+  "feed": {
+    "run": 47091293688,
+    "status": "success",
+    "updated_at": "2026-12-03T19:58:19.664292+09:00",
+    "items": 1167,
+    "kettle_price_yen": 3806,
+    "kettle_expiry": "2026-12-04T18:58:19.664292+09:00"
+  },
+  "publication": {
+    "run": 47091816537,
+    "status": "success",
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/47091816537",
+    "workflow_commit": "fe53b8b1c54a73ec083ffabef66f5ed21683207d",
+    "passed": [
+      "Source pin unchanged",
+      "Feed freshness assertions",
+      "Category text overlap/row height at1920/1440/1024/768/600/390/320",
+      "Calculator arithmetic and invalid input boundaries",
+      "Public HTTP200/canonical/purchase route checks",
+      "Kettle article actual photo, early purchase1 and focused product card1 at320/390/1440",
+      "Other article regressions and rendered photo/mobile overflow checks"
+    ],
+    "search_notification": "Workflow step success is not proof of search indexing"
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Already sent once today at08:08 JST and inside24h. Receipt retained.",
+    "receipt": "growth/tfal-aprecia-photo-launch-20261203-receipt.json",
+    "post_url": "https://twitter.com/monoyori_sale/status/2128264965454782707",
+    "live_buffer_history_queried_this_evening": false,
+    "prior_morning_history_complete": true,
+    "pinterest": "Morning API check2channels0Pinterest; no new verified destination and no repeated connection request."
+  },
+  "research": {
+    "file": "growth/research/hitotoe-gift-research-20261203.json",
+    "published": false,
+    "sources": [
+      "https://www.nakajimataishodo.jp/product/csb/",
+      "https://www.nakajimataishodo-shop.jp/c/price3000/csb-30",
+      "https://item.rakuten.co.jp/friend-gift/10011115/"
+    ],
+    "key_issue": "Total pieces include different cakes and small cookies; equal total count is not equal number of cakes. Merchant-specific shipping and expiry must not be transferred from another shop."
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained; own checks not counted as acquisition"
+  },
+  "unresolved": [
+    "Cause of missed/delayed scheduled executions remains unknown; freshness guards detect stale data but do not guarantee scheduler execution.",
+    "No verified Pinterest channel/board.",
+    "Revenue and external traffic measurement not obtained."
+  ],
+  "next_action": "Friday: create one quality food/gift purchase guide or substantively improve existing guide with fresh exact assortment, merchant conditions and dated sourced reviews. Recheck feed/live freshness; retain today's sent receipt and daily cap.",
+  "confidence_percent": 99
+}
