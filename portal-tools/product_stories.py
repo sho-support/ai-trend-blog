@@ -68,7 +68,21 @@ STORIES.append(dict(slug='tfal-aprecia-lock-08l-how-to-choose',id='rakuten-belle
  ('楽天販売店：対象型番・本体寸法・満水沸騰の目安・購入者投稿','https://item.rakuten.co.jp/bellevie-harima/t-fal-349/'),
  ('ティファール公式：アプレシア ロックの取扱説明書一覧','https://www.t-fal.co.jp/consumer-services/instructions-for-use/')]))
 
+STORIES.append(dict(slug='hitotoe-cute-selection-for-12-people',id='rakuten-friend-gift-10011115',published='2026-12-04',updated='2026-12-04',checked='2026年12月4日（メーカーの内訳、公式36号の購入者投稿、楽天販売店の商品説明を確認）',title='12人にケーキとクッキーを配るなら？ひととえ11・23・26・36個入りを比較',intro='12月の集まりに、色と味を選べる焼き菓子を。キュートセレクションのケーキとクッキーを分けて数えると、12人へ各1個ずつ配る場合は26個入り1箱で揃います。箱数・余りと購入条件を整理します。',sections=[
+ ('色も味も選べる、ケーキと小さなクッキーの詰め合わせ','年末の集まりで、お茶と一緒に少しずつ配りたいときの候補です。ひととえのキュートセレクションは、オレンジやベリーなどのスティックケーキとプチクッキーを詰め合わせた商品。メーカーは通年販売と案内しています。クリスマス限定商品ではなく、12月の用途として紹介しています。味や食感はメーカー説明に基づき、当サイトでは実食していません。'),
+ ('26個入りは「ケーキ12個＋クッキー14個」','11個入りはケーキ5個とクッキー6個、23個入りは7個と16個、26個入りは12個と14個、36個入りは16個と20個です。メーカーと楽天販売店の種類別内訳を合算しました。大きさや種類の異なるお菓子を数えた総個数なので、26個入りを26人分のケーキとは考えません。全員に同じ味を渡せる数でもありません。'),
+ ('12人へ1個ずつ、ではなく「2種類を1個ずつ」で比べる','ケーキとクッキーを各1個、12人へ配るなら、それぞれ12個以上必要です。26個入り1箱ならケーキ12個・クッキー14個で、配布後はクッキー2個が残ります。23個入りは総数が近くてもケーキが7個なので1箱では足りません。違うサイズの箱を混ぜず、同じ箱だけで揃える例を下表で比べます。予備は含めていません。'),
+ ('同じ味を全員に渡したいときは、もう一段確認','26個入りのケーキはオレンジ2、ミックスベリー3、キャラメルアップル2、抹茶ショコラ3、ニューヨークブラウニー2です。12人へケーキを1個ずつは配れますが、12人全員に同じ味は渡せません。味を選んでもらう場面には使いやすい構成というのが編集上の見方です。均一に配る必要があるなら、種類別の数量から商品を選び直します。'),
+ ('購入者の声：見た目の楽しさと、味の好みを分ける','12月4日に確認したメーカー公式通販の36号レビューでは、2026年11月5日付に見栄えと味を評価する投稿がありました。一方、8月28日付は開けたときの楽しさを評価しつつ、味は普通という感想です。どちらも36号の一部投稿の要約で、楽天販売店の全サイズの評価や、味の良し悪しの頻度を示すものではありません。贈る前の期待と、食べた人の実際の反応も区別します。'),
+ ('価格は箱サイズと送料を選んでから比較する','楽天の同じ商品ページには11・23・26・36個入りの選択肢があります。このページの販売情報は販売ページ全体の参考情報で、26個入りの注文総額を確定するものではありません。必要な箱の価格×箱数＋注文全体の送料－使える値引きで支払総額を比べます。お菓子の大きさが違うので、1個単価だけで満足度を順位付けしません。'),
+ ('賞味期限・包装・アレルギーは注文する販売店で確認','メーカー公式通販36号の案内は出荷時に賞味期間40日以上、楽天販売店の商品説明は製造後120日です。起点が違い、楽天で到着後40日残る保証とは読み替えられません。配る日までの残日数、包装や手提げ袋、到着予定を注文先で確認してください。メーカーのアレルギー表示にはくるみ・アーモンドなどがあります。楽天の短い表示だけで判断せず、選ぶ箱の最新の表示を確認します。クリスマスの到着締切や特別包装は、今回確認できていません。'),
+ ('箱の中身を揃えてから、予算と渡す日を決める','12人へケーキとクッキーを1個ずつなら、26個入り1箱は余りを抑える候補です。人数だけでなく、何を1人分にするかを先に決めると買う箱を絞れます。予備が必要な場合や、味を選んでもらう余裕を増やしたい場合は、別の箱数で再計算しましょう。下の人数計算は総個数の計算用で、ケーキとクッキーの内訳はこの表で別に確認してください。')],sources=[
+ ('中島大祥堂公式：通年販売・11号/23号/26号/36号の種類別内訳とアレルギー表示','https://www.nakajimataishodo.jp/product/csb/'),
+ ('中島大祥堂公式通販：36号の内訳・賞味期間・2026年11月5日/8月28日の購入者投稿','https://www.nakajimataishodo-shop.jp/c/price3000/csb-30'),
+ ('楽天販売店Lumiere：選択肢・箱の寸法・製造後の賞味期限表示','https://item.rakuten.co.jp/friend-gift/10011115/')]))
+
 SHOPPER_SUMMARIES = {
+ 'hitotoe-cute-selection-for-12-people': ('色と味を選べる焼き菓子を、12人へ2種類ずつ', '26個入りはケーキ12個とクッキー14個。各1個ずつ配るなら、1箱で揃いクッキー2個が残ります。', '箱サイズごとの価格・在庫・送料を購入先で選択。写真はシリーズの紹介用です。'),
  'tfal-aprecia-lock-08l-how-to-choose': ('飲む分だけ沸かしたい人へ、0.8Lのコンパクトなケトル', 'フタを取り外して給水・手入れができるアプレシア ロック。200mLなら容量上4杯分です。', '温度調節・保温はありません。選んだ色の価格と送料・納期を購入先で確認。'),
  'yokumoku-delices-gift': ('シガールと秋冬のクッキー、5種類を選べる40個入り', '個包装なので、職場で一つずつ配る手土産に。20人なら2個ずつの数量です。', '同じ種類を全員に配る用途には、種類別の個数確認が必要です。'),
  'sparkling-water-case-cost': ('500mlを48本。毎日使う炭酸水を箱でストック', 'プレーンやフレーバー、ラベルレスの選択肢があります。飲む頻度と置き場所が合う人向けのまとめ買い候補です。', '選ぶ味・仕様で価格が変わる場合があります。送料込みの単価で比較。'),
@@ -96,8 +110,15 @@ def build_stories(items,copies,document,write):
         body='<article class="product-story"><p><a href="../">モノより</a> / 商品紹介ブログ</p><p class="eyebrow">SHOPPING JOURNAL · PR</p><h1>'+e(s['title'])+'</h1><p>'+e(s['intro'])+'</p><p class="small-text">'+e(s.get('published','2026-11-15'))+'公開／商品情報確認：'+e(s.get('checked','2026年11月14日'))+'。実食・実機使用レビューではありません。</p><div class="story-cover">'+cover+'</div>'
         if x:
             lead,benefit,caution=SHOPPER_SUMMARIES[s['slug']]
-            body+='<section class="story-purchase" aria-label="紹介商品のポイント"><h2>'+e(lead)+'</h2><p>'+e(benefit)+'</p><p class="detail-price">'+e(price_text(x['price_yen'],copies[x['id']]))+'</p><a class="buy-button" href="'+e(x['url'],quote=True)+'" data-buy="'+e(x['id'],quote=True)+'" target="_blank" rel="noopener noreferrer sponsored">楽天市場でこの商品の価格・在庫を見る ↗</a><p class="small-text">'+e(caution)+' 価格は取得時点。送料と選択条件は購入先で確認。</p></section>'
+            offer_price='箱サイズを選んで価格を確認' if s['slug']=='hitotoe-cute-selection-for-12-people' else price_text(x['price_yen'],copies[x['id']])
+            body+='<section class="story-purchase" aria-label="紹介商品のポイント"><h2>'+e(lead)+'</h2><p>'+e(benefit)+'</p><p class="detail-price">'+e(offer_price)+'</p><a class="buy-button" href="'+e(x['url'],quote=True)+'" data-buy="'+e(x['id'],quote=True)+'" target="_blank" rel="noopener noreferrer sponsored">楽天市場でこの商品の価格・在庫を見る ↗</a><p class="small-text">'+e(caution)+' 価格は取得時点。送料と選択条件は購入先で確認。</p></section>'
         body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
+        if s['slug']=='hitotoe-cute-selection-for-12-people':
+            rows=[]
+            for total,cake,cookie in [(11,5,6),(23,7,16),(26,12,14),(36,16,20)]:
+                boxes=max((12+cake-1)//cake,(12+cookie-1)//cookie)
+                rows.append('<tr><th scope="row">'+str(total)+'個入り</th><td>'+str(cake)+'個／'+str(cookie)+'個</td><td>'+str(boxes)+'箱</td><td>'+str(total*boxes)+'個</td><td>'+str(total*boxes-24)+'個</td></tr>')
+            body+='<section><h2>12人へケーキとクッキーを各1個配る計算例</h2><p>種類内の味は選ばず、同じサイズの箱だけを購入し、予備を設けない場合。価格ではなく必要な内訳で比較しています。</p><div style="max-width:100%;overflow-x:auto"><table><caption>1人分＝ケーキ1個＋クッキー1個、合計24個を配る場合</caption><thead><tr><th scope="col">箱</th><th scope="col">1箱のケーキ／クッキー</th><th scope="col">必要箱数</th><th scope="col">購入個数</th><th scope="col">配布後の余り</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div><p>26個入り1箱は26－24＝2個余ります。味を揃える条件や予備を足す場合は、この箱数では足りないことがあります。</p></section>'
         if s['slug']=='yokumoku-delices-gift':
             body+='<section><h2>20人へ2個ずつ配るときの計算例</h2><p class="small-text">ブランド公式の商品代を2026年11月30日に確認。送料・袋代・値引きは含めません。現在価格は購入先で再確認してください。</p><div style="max-width:100%;overflow-x:auto"><table><caption>必要40個を、同じサイズの箱だけで揃える場合</caption><thead><tr><th scope="col">箱</th><th scope="col">商品代</th><th scope="col">1個単価</th><th scope="col">必要箱数</th><th scope="col">商品代合計</th><th scope="col">余り</th></tr></thead><tbody><tr><th scope="row">25個入り</th><td>2,700円</td><td>108.00円</td><td>2箱</td><td>5,400円</td><td>10個</td></tr><tr><th scope="row">40個入り</th><td>3,672円</td><td>91.80円</td><td>1箱</td><td>3,672円</td><td>0個</td></tr></tbody></table></div><p>必要数が変われば箱数と余りも変わります。以下の人数計算で、自分の条件を入力して比較できます。</p></section>'
         share_url=os.getenv('URL','https://sho-support.github.io/ai-trend-blog').rstrip('/')+'/'+path.removesuffix('.html')+'?utm_source=x&utm_medium=social&utm_campaign=reader_share'
@@ -110,6 +131,8 @@ def build_stories(items,copies,document,write):
             body+='<p class="story-detail-link"><a href="../tools/gift-quantity.html">何箱必要？人数・個数・送料込み予算を計算する →</a></p><p><a href="sparkling-water-case-cost.html">関連記事：飲料の箱買いも、送料込み単価と使い切る量で比べる →</a></p>'
         if s['slug']=='tfal-aprecia-lock-08l-how-to-choose':
             body+='<p><a href="../electric-kettles.html">0.8L・1.2Lの電気ケトルを写真と価格で比較する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：お茶と一緒に出す、ヨックモックの個数と詰め合わせを確認する →</a></p>'
+        if s['slug']=='hitotoe-cute-selection-for-12-people':
+            body+='<p><a href="../tools/gift-quantity.html">配る人数から総個数・箱数・予算を計算する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：ヨックモック25個・40個入りの個数と包装を比べる →</a></p><p><a href="../items/rakuten-friend-gift-10011115.html">商品写真・4サイズの内訳と販売条件を確認する →</a></p>'
         # A live product block supplies the exact seller link and the standard expiry guard.
         body+='<p><a href="../dumbbells.html">4商品の写真・口コミ・価格を比較する →</a></p>' if s['slug']=='adjustable-dumbbells-how-to-choose' else ''
         body+='<section><h2>掲載商品の価格・販売条件</h2>'+ (cards([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x],copies).replace('href="items/','href="../items/') if x else '<p>現在、販売情報を確認できません。最新情報は公式の商品ページでご確認ください。</p>')+'</section><p><a href="../">ジャンルからほかの商品を探す →</a></p></article>'
