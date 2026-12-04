@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_yokumoku_photo_20261205",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-04T23:11:54.172287+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b1348bda9e9f3efc0df423e",
+    "text": "[PR] 年末の職場への手土産に。\nヨックモック サンク デリスは、シガールなど5種類の焼き菓子を詰めた40個入り。個包装で、20人へ2個ずつ配れる数量です。\n※同じ味を全員には配れません。包装・到着日を確認。\n楽天市場↓\nhttps://a.r10.to/hgjpVM\n25個入りとの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift?utm_source=x&utm_medium=social&utm_campaign=yokumoku_photo_20261205",
+    "status": "sent",
+    "dueAt": "2026-12-04T23:11:58.012Z",
+    "sentAt": "2026-12-04T23:11:59.200Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2128990727799460281",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
