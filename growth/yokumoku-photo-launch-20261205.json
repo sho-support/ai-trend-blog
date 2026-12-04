@@ -1,0 +1,24 @@
+{
+  "campaign_id": "monoyori_yokumoku_photo_20261205",
+  "status": "prepared_not_sent",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://image.rakuten.co.jp/yokumoku/cabinet/yokumoku_page/10325416/10948104/cinq_26aw_t01.jpg?_ex=400x400",
+  "image_alt_text": "ヨックモック サンク デリス5種40個入り。開いた缶に個包装の焼き菓子が並び、手前の皿にシガールやクッキーを置いた販売店提供写真。",
+  "affiliate_url": "https://a.r10.to/hgjpVM",
+  "not_before": "2026-12-04T15:00:00+00:00",
+  "expires_at": "2026-12-05T14:59:59+00:00",
+  "text": "[PR] 年末の職場への手土産に。\nヨックモック サンク デリスは、シガールなど5種類の焼き菓子を詰めた40個入り。個包装で、20人へ2個ずつ配れる数量です。\n※同じ味を全員には配れません。包装・到着日を確認。\n楽天市場↓\nhttps://a.r10.to/hgjpVM\n25個入りとの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift?utm_source=x&utm_medium=social&utm_campaign=yokumoku_photo_20261205",
+  "rights_evidence": "growth/yokumoku-photo-rights-20261204.json",
+  "publish_requires": [
+    "Complete fresh Buffer sent history and latest receipt reconciliation",
+    "No sent Monoyori post in prior24h or sameJST day; same URL14day gap plus substantive update",
+    "Recheck product photo matches40pieces and no campaign advertising on image",
+    "Verify public HTTP200/canonical/photo/purchase and PC/mobile",
+    "Ten content checks; preserve attempt_started receipt before createPost; no unconditional retry",
+    "Verify sent/externalLink/image"
+  ],
+  "weighted_length_conservative": 273
+}
