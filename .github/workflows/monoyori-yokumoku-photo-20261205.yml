@@ -1,0 +1,74 @@
+name: Introduce Yokumoku Cinq Delices once using verified actual product photograph
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/monoyori-yokumoku-photo-20261205.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monoyori-reviewed-story-launch
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the product, photograph and purchase path before delivery
+        run: |
+          npm install --prefix /tmp/story-browser --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          /tmp/story-browser/node_modules/.bin/playwright install --with-deps chromium
+          NODE_PATH=/tmp/story-browser/node_modules node <<'JS'
+          const {chromium}=require('playwright');const fs=require('fs');
+          (async()=>{const m=JSON.parse(fs.readFileSync('growth/yokumoku-photo-launch-20261205.json'));const browser=await chromium.launch();
+          try{const page=await browser.newPage();
+          for(const width of [320,360,375,390,414,600,768,1024,1280,1440]){
+            await page.setViewportSize({width,height:1000});const response=await page.goto(m.article_url+'?qa=1');await page.waitForLoadState('networkidle');
+            const v=await page.evaluate(()=>({canonical:document.querySelector('link[rel="canonical"]')?.href,photo:[...document.querySelectorAll('.story-cover img')].some(x=>x.complete&&x.naturalWidth>0),buy:document.querySelectorAll('.story-purchase [data-buy]').length,overflow:document.documentElement.scrollWidth>innerWidth,text:document.querySelector('.product-story')?.innerText||'',guide:document.querySelector('.buying-guide')?.innerText||''}));
+            if(response.status()!==200||v.canonical!==m.article_url||!v.photo||!v.buy||v.overflow||!v.text.includes('5,400円')||!v.text.includes('91.80円')||!v.text.includes('シガール')||!v.text.includes('40個'))throw Error('Product introduction not ready');
+          }
+          await page.screenshot({path:'/tmp/yokumoku-article-1440.png',fullPage:true});
+          await page.goto('https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?qa=1');
+          if(!(await page.locator('#result-b').innerText()).includes('55.00'))throw Error('Unit cost default incorrect');
+          await page.locator('#b-ship').fill('300');if(!(await page.locator('#unit-verdict').innerText()).includes('候補A'))throw Error('Shipping comparison incorrect');
+          await page.locator('#b-count').fill('0');if(!(await page.locator('#unit-verdict').innerText()).includes('入力が揃う'))throw Error('Zero count accepted');
+          await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForTimeout(100);
+          if(await page.locator('#b-count').inputValue()!=='48')throw Error('Reset incorrect');
+          const merchant=await page.goto(m.affiliate_url,{waitUntil:'domcontentloaded',timeout:45000});await page.waitForLoadState('domcontentloaded');
+          if(merchant.status()!==200||!page.url().startsWith('https://item.rakuten.co.jp/yokumoku/1010011309010/'))throw Error('Wrong affiliate destination');
+          await page.locator('body').filter({hasText:'40個'}).waitFor({timeout:30000});
+          const merchantText=await page.locator('body').innerText();
+          if(!merchantText.includes('サンク デリス')||!merchantText.includes('40個'))throw Error('Exact product not verified');
+          const img=await page.goto(m.image_url);if(img.status()!==200||!img.headers()['content-type'].startsWith('image/'))throw Error('Actual product photograph unavailable');
+          fs.writeFileSync('/tmp/story-proof.json',JSON.stringify({url:m.article_url,status:200,passed:true,checked_at:Date.now()/1000}));
+          }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Send only inside campaign window after history reconciliation
+        env:
+          STORY_PUBLIC_PROOF: /tmp/story-proof.json
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python portal-tools/publish_yokumoku_photo_20261205.py
+      - name: Preserve attempt without retrying
+        if: always()
+        run: |
+          if test -f growth/yokumoku-photo-launch-20261205-receipt.json; then
+            bash .github/scripts/safe-commit-push.sh 'Record Yokumoku Cinq Delices photo campaign delivery result'
+          fi
+      - name: Save product publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: yokumoku-photo-proof
+          path: |
+            /tmp/yokumoku-article-1440.png
+            /tmp/story-proof.json
+          retention-days: 7
