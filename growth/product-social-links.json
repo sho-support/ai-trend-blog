@@ -131,6 +131,29 @@
       "image_manipulated": false,
       "rights_evidence": "growth/tfal-aprecia-photo-rights-20261202.json",
       "review_note": "White photo is illustrative of the color family; white/ivory restock state. Do not pair white photo with an unconditional3806yen claim. Check chosen color and delivery before sending."
+    },
+    {
+      "product_id": "rakuten-yokumoku-10000435",
+      "handle": "monoyori_sale",
+      "url": "https://a.r10.to/hgjpVM",
+      "provider": "rakuten",
+      "placement": "x",
+      "site_url": "https://x.com/monoyori_sale",
+      "retrieval_method": "rakuten_affiliate_link_builder",
+      "link_type": "short_url",
+      "price_navi": false,
+      "checked_at": "2026-12-04",
+      "destination_url": "https://item.rakuten.co.jp/yokumoku/1010011309010/",
+      "redirect_verified": true,
+      "redirect_checked_url": "https://item.rakuten.co.jp/yokumoku/1010011309010/?scid=af_pc_etc&sc2id=af_101_0_0",
+      "image_url": "https://image.rakuten.co.jp/yokumoku/cabinet/yokumoku_page/10325416/10948104/cinq_26aw_t01.jpg?_ex=400x400",
+      "image_authorized": true,
+      "image_source": "rakuten_affiliate_link_builder",
+      "image_builder_item_id": "10000435",
+      "image_dimensions": "400x400",
+      "image_manipulated": false,
+      "rights_evidence": "growth/yokumoku-photo-rights-20261204.json",
+      "review_note": "Selected40piece photograph without points promotion; recheck price, packaging and delivery before any distribution."
     }
   ],
   "note": "HARIOはA8の掲載先003・X用リンク。G335とJBLは楽天の商品リンク作成画面の短縮URL・白背景写真を使用。JBL以降の対象リンクではモノよりX用の計測IDを設定する。"
