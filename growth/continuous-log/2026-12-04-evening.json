@@ -1,0 +1,54 @@
+{
+  "date_jst": "2026-12-04",
+  "run": "evening_product_material_acquisition",
+  "inherited": "growth/continuous-log/2026-12-04-morning.json",
+  "instructions_and_pinterest_read": true,
+  "source_ref": "200dc1a15d34a7c06ab35bbcca1377d0d1f7fc08",
+  "source_pin_unchanged": true,
+  "new_articles_today": 1,
+  "new_articles_this_run": 0,
+  "completed": [
+    "Checked commerce refresh and isolated live publication; both latest runs successful.",
+    "Verified new Hitotoe article in live browser: actual photo1, early buy1, table rows4, exact canonical and no current viewport overflow.",
+    "Verified public unit calculator default55/60yen, shipping300changeswinner, zeroquantityrejected and native reset restores default.",
+    "Used existing authenticated Rakuten affiliate link builder to obtain a specific40piece Yokumoku photo without point advertising and a new direct affiliate short URL.",
+    "Verified short URL reaches exact40piece merchant; observed3672yen current display. Saved unique prepared Dec5 manifest, alt text, UTM article URL and rights provenance. No new image generated, cropped or overlaid."
+  ],
+  "workflow_checks": {
+    "feed_run": 47317893140,
+    "feed_status": "success",
+    "feed_updated_at": "2026-12-04T19:39:02.699084+09:00",
+    "feed_items": 1165,
+    "live_run": 47320223517,
+    "live_status": "success",
+    "live_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/47320223517",
+    "pc_mobile_checks": "Latest successful live pipeline includes ten gift-article render passes and other PC/mobile checks.",
+    "out_of_scope_failure": "Event Stay Affiliate Feed47318231491failed; not a Monoyori product/story workflow and not modified."
+  },
+  "next_distribution": {
+    "manifest": "growth/yokumoku-photo-launch-20261205.json",
+    "rights": "growth/yokumoku-photo-rights-20261204.json",
+    "status": "prepared_not_sent",
+    "weighted_length_conservative": 273,
+    "purchase_url": "https://a.r10.to/hgjpVM",
+    "novelty": "Actual product photo and direct purchase route replace priorNov17generic gift check diagram; guide substantially updatedNov30.",
+    "requires": "Fresh complete Buffer history and latest receipt reconciliation, day/24h/14day guards, article/merchant/photocheck, ten content checks and attempt_started persisted before mutation. Never treat draft as sent."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Friday editorial day; no additional send performed.",
+    "latest_known_receipt": "growth/tfal-aprecia-photo-launch-20261203-receipt.json",
+    "latest_known_sent_at": "2026-12-02T23:08:03.938Z",
+    "live_buffer_history_queried": false,
+    "pinterest": "Last verifiedDec3 twochannels0Pinterest; no real channel/board and no repeated request."
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "not_obtained; own checks excluded"
+  },
+  "next_action": "Saturday prefer prepared eligible Yokumoku product-photo campaign after fresh validations. Retain all receipts; HitotoeNov26 inside14days and no repeat just because article URL is new.",
+  "confidence_percent": 99
+}
