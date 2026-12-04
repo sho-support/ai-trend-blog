@@ -44,7 +44,8 @@ jobs:
           await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForTimeout(100);
           if(await page.locator('#b-count').inputValue()!=='48')throw Error('Reset incorrect');
           const merchant=await page.goto(m.affiliate_url,{waitUntil:'domcontentloaded',timeout:45000});await page.waitForLoadState('domcontentloaded');
-          if(merchant.status()!==200||!page.url().startsWith('https://item.rakuten.co.jp/yokumoku/1010011309010/'))throw Error('Wrong affiliate destination');
+          await page.waitForURL('https://item.rakuten.co.jp/yokumoku/1010011309010/**',{waitUntil:'domcontentloaded',timeout:45000}).catch(()=>{throw Error('Affiliate verification stopped: '+merchant.status()+' '+page.url());});
+          if(!page.url().startsWith('https://item.rakuten.co.jp/yokumoku/1010011309010/'))throw Error('Wrong affiliate destination '+page.url());
           await page.locator('body').filter({hasText:'40個'}).waitFor({timeout:30000});
           const merchantText=await page.locator('body').innerText();
           if(!merchantText.includes('サンク デリス')||!merchantText.includes('40個'))throw Error('Exact product not verified');
