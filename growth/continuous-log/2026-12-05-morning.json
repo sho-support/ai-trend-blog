@@ -1,0 +1,80 @@
+{
+  "date_jst": "2026-12-05",
+  "run": "morning_product_photo_distribution",
+  "inherited": "growth/continuous-log/2026-12-04-evening.json",
+  "instructions_and_pinterest_read": true,
+  "source_ref": "200dc1a15d34a7c06ab35bbcca1377d0d1f7fc08",
+  "source_pin_unchanged": true,
+  "new_articles_this_run": 0,
+  "completed": [
+    "Introduced Yokumoku Cinq Delices5types40pieces with the exact authorized merchant photograph, specific workplace use, quantity caveat, direct Rakuten affiliate URL and UTM comparison-article URL.",
+    "Checked ten content criteria: exact product, actual photo, documented SNS rights, PR, direct purchase link, Rakuten identification, UTM,40=20x2, flavor caveat, no unsupported price/discount claim.",
+    "Passed public article HTTP200/canonical/photo/early purchase/text/overflow at320,360,375,390,414,600,768,1024,1280,1440px; this is automated self-verification, not independent reviewer approval.",
+    "Passed public unit calculator55yen default, shipping300changeswinner, zeroquantityrejection and reset48.",
+    "Verified exact Rakuten merchant navigation and40piece product text, and photoHTTP200/image MIME.",
+    "Fetched complete30day Buffer sent history14posts and reconciled latest sent receipt;24h/daily/14day guards passed. Persisted attempt_started in GitHub before one createPost mutation; confirmed sent/externalLink/image."
+  ],
+  "workflow_checks": {
+    "feed_run": 47317893140,
+    "feed_status": "success",
+    "feed_updated_at": "2026-12-04T19:39:02.699084+09:00",
+    "feed_items": 1165,
+    "feed_expiry": "2026-12-05T18:39:02.699084+09:00",
+    "live_run": 47320223517,
+    "live_status": "success",
+    "publication_source": "https://github.com/sho-support/sho-support.github.io/blob/main/.github/workflows/monoyori-live.yml",
+    "sender_run": 47444589224,
+    "sender_status": "success",
+    "sender_url": "https://github.com/sho-support/ai-trend-blog/actions/runs/47444589224",
+    "preflight_failure": {
+      "run": 47444297312,
+      "reason": "Short-link navigation had not reached final merchant at immediate URL check.",
+      "send_step": "skipped",
+      "buffer_mutation": false,
+      "repair": "Wait for exact merchant URL to finish navigation, keeping exact product checks; second preflight succeeded. No receipt existed from failed preflight and no resend occurred."
+    },
+    "claim_commit": "4e3f3a9",
+    "receipt_commit": "99d03b6"
+  },
+  "distribution": {
+    "campaign_id": "monoyori_yokumoku_photo_20261205",
+    "sent_this_run": 1,
+    "sent_at": "2026-12-04T23:11:59.200Z",
+    "post_url": "https://twitter.com/monoyori_sale/status/2128990727799460281",
+    "status": "sent",
+    "image_mime": "image/jpeg",
+    "purchase_url": "https://a.r10.to/hgjpVM",
+    "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+    "history": {
+      "checked_at": "2026-12-04T23:11:54.172287+00:00",
+      "channel_id": "6aec855be29c69a1716f545b",
+      "complete": true,
+      "receipt_reconciled": true,
+      "sent_count": 14,
+      "latest_sent_at": "2026-12-02T23:08:03.938Z",
+      "mutation_performed": false
+    },
+    "receipt": "growth/yokumoku-photo-launch-20261205-receipt.json",
+    "novelty": "Nov17 generic diagram introduction is over14days ago; substantially revisedNov30 comparison now introduced with actual40piece photo and direct purchase."
+  },
+  "pinterest": {
+    "checked_at": "2026-12-04T23:11:54.172287+00:00",
+    "channel_count": 2,
+    "pinterest_count": 0,
+    "posted": false,
+    "repeated_connection_request": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "Not obtained in this run; no sales or traffic growth claimed; QA excluded."
+  },
+  "unresolved": [
+    "Pinterest has no verified real channel/board.",
+    "External traffic and confirmed commission remain unmeasured."
+  ],
+  "next_action": "No further X send onDec5; retain receipt. Evening check existing feed/live refresh and expiry. Sunday compare actual obtainable metrics separately and improve; Monday research one substantive purchase guide.",
+  "confidence_percent": 99
+}
