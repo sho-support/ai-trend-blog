@@ -1,0 +1,105 @@
+{
+  "date_jst": "2026-12-06",
+  "run": "morning_weekly_review_and_purchase_path_repair",
+  "period_jst": {
+    "start": "2026-11-30",
+    "end": "2026-12-06 morning"
+  },
+  "instructions_and_pinterest_read": true,
+  "inherited": "growth/continuous-log/2026-12-05-evening.json",
+  "source_ref_before": "200dc1a15d34a7c06ab35bbcca1377d0d1f7fc08",
+  "source_ref_after": "b6572d2fa34813e3e612f6ad75e2289f1c685fee",
+  "source_branch": "improve/purchase-guides-event-photos-20261114",
+  "weekly_delivery": {
+    "new_articles": [
+      {
+        "date": "2026-12-02",
+        "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose"
+      },
+      {
+        "date": "2026-12-04",
+        "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people"
+      }
+    ],
+    "substantial_article_improvement": {
+      "date": "2026-11-30",
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift"
+    },
+    "product_photo_posts": [
+      {
+        "date": "2026-12-01",
+        "url": "https://twitter.com/monoyori_sale/status/2127720942692405383"
+      },
+      {
+        "date": "2026-12-03",
+        "url": "https://twitter.com/monoyori_sale/status/2128264965454782707"
+      },
+      {
+        "date": "2026-12-05",
+        "url": "https://twitter.com/monoyori_sale/status/2128990727799460281"
+      }
+    ],
+    "receipt_status": "All three fetched and verified outcome published/status sent/externalLink/image/jpeg; receipts retained. No new Buffer mutation today; fresh live history not queried."
+  },
+  "metrics": {
+    "search_clicks": {
+      "value": null,
+      "status": "get_site_summary requested7days; payment_required/subscription_required; no subscription started or repeated tool retry"
+    },
+    "visits": {
+      "value": null,
+      "status": "No actual GA4 report obtained; tag presence not treated as received traffic"
+    },
+    "merchant_clicks": {
+      "value": null,
+      "status": "No received event totals obtained"
+    },
+    "confirmed_commission": {
+      "value": null,
+      "status": "No affiliate settlement report obtained"
+    },
+    "comparison": "Prior period also unmeasured; cannot compute growth or assert zero sales. QA and sitemap notification excluded."
+  },
+  "workflow_checks": {
+    "feed_run": 47550765902,
+    "feed_status": "success",
+    "feed_updated_at": "2026-12-06T02:56:58.035168+09:00",
+    "feed_items": 1164,
+    "initial_live_run": 47554645972,
+    "initial_live_result": "failure after deployment: current API lacked exact Tfal merchant offer; old public check required photo/buy regardless of legitimate missing data.",
+    "repaired_live_run": 47579788742,
+    "repaired_live_result": "success",
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/47579788742"
+  },
+  "implemented_improvement": [
+    "When current exact merchant offer is unavailable, show clear notice before specifications; do not claim sold out.",
+    "Provide early electric-kettle comparison-category link, preserving specifications and source references.",
+    "Never restore expired image/price/buy; retain normal fresh-offer purchase block.",
+    "Update public checks to enforce either complete fresh offer or safe unavailable state, including ten viewport widths320,360,375,390,414,600,768,1024,1280,1440."
+  ],
+  "verification": {
+    "python_compile": "passed",
+    "focused_render_regressions": "passed missing/expired/fresh cases with mocked rendering dependencies; no old photo/price/buy, early notice and comparison link, specs retained",
+    "public_pipeline": "passed calculator boundaries, ten gift render passes, ten kettle public widths, HTTP200/canonical/purchase-state guards, PC/mobile layout and photos",
+    "independent_reviewer": false,
+    "not_claimed": "No independent human review and no live actual purchase."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Sunday review; latest sentDec5 08:11JST also still inside24h at start; no resend."
+  },
+  "pinterest": {
+    "posted": false,
+    "last_verified": "2026-12-05 morning2channels0Pinterest",
+    "new_connection_query": false,
+    "repeated_request": false
+  },
+  "unresolved": [
+    "Actual search/visit/merchantclick/confirmedcommission metrics remain unavailable.",
+    "Exact Tfal offer absent in fresh API; cause not established as sold out. No stale renewal.",
+    "Pinterest lacks verified real channel/board."
+  ],
+  "next_action": "Monday focus on one well-sourced year-end purchase guide or substantive improvement; maintain actual product photos and direct affiliate sales path, exact offer freshness and receipt guards. Sunday evening check pipeline/feed without duplicating this weekly report.",
+  "weekly_user_summary_sent": true,
+  "confidence_percent": 99
+}
