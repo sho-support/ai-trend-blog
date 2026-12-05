@@ -112,6 +112,13 @@ def build_stories(items,copies,document,write):
             lead,benefit,caution=SHOPPER_SUMMARIES[s['slug']]
             offer_price='箱サイズを選んで価格を確認' if s['slug']=='hitotoe-cute-selection-for-12-people' else price_text(x['price_yen'],copies[x['id']])
             body+='<section class="story-purchase" aria-label="紹介商品のポイント"><h2>'+e(lead)+'</h2><p>'+e(benefit)+'</p><p class="detail-price">'+e(offer_price)+'</p><a class="buy-button" href="'+e(x['url'],quote=True)+'" data-buy="'+e(x['id'],quote=True)+'" target="_blank" rel="noopener noreferrer sponsored">楽天市場でこの商品の価格・在庫を見る ↗</a><p class="small-text">'+e(caution)+' 価格は取得時点。送料と選択条件は購入先で確認。</p></section>'
+        else:
+            alternatives = {'tfal-aprecia-lock-08l-how-to-choose': ('../electric-kettles.html', '電気ケトルの現在の掲載商品を比較する →')}
+            body+='<section class="story-unavailable" aria-label="現在の販売情報"><h2>現在この販売店の価格・在庫を確認できません</h2><p>売り切れを意味するものではありません。古い価格や購入ボタンは表示せず、以下のメーカー仕様に基づく比較記事は引き続き読めます。</p>'
+            if s['slug'] in alternatives:
+                href,label=alternatives[s['slug']]
+                body+='<p><a class="text-link" href="'+e(href,quote=True)+'">'+e(label)+'</a></p>'
+            body+='</section>'
         body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
         if s['slug']=='hitotoe-cute-selection-for-12-people':
             rows=[]
