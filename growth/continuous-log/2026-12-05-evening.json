@@ -1,0 +1,55 @@
+{
+  "date_jst": "2026-12-05",
+  "run": "evening_live_purchase_path_verification",
+  "inherited": "growth/continuous-log/2026-12-05-morning.json",
+  "instructions_and_pinterest_read": true,
+  "source_ref": "200dc1a15d34a7c06ab35bbcca1377d0d1f7fc08",
+  "source_pin_unchanged": true,
+  "completed": [
+    "Checked existing commerce refresh and isolated publication workflows; latest relevant runs successful.",
+    "Verified today's introduced Yokumoku article in live browser: actual photo loaded, early Rakuten purchase link present, exact canonical and no overflow at current viewport.",
+    "Confirmed article card refreshed toDec5,3672yen and2714reviews; dated editorial comparisons remain labeledNov30 rather than falsely redated.",
+    "Verified public calculator default60/55yen, shipping300changescomparison toA cheaper1.25yen, zeroquantity rejected, native reset restores48and0shipping; related article links present.",
+    "Retained today's sent receipt and its image/externalLink; no second send, no campaign rerun or receipt overwrite."
+  ],
+  "workflow_checks": {
+    "feed_run": 47470159500,
+    "feed_status": "success",
+    "feed_updated_at": "2026-12-05T11:53:41.506062+09:00",
+    "feed_items": 1168,
+    "reviewed_product_expiry": "2026-12-06T10:53:41.506062+09:00",
+    "live_run": 47472389929,
+    "live_status": "success",
+    "live_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/47472389929",
+    "checks": "Latest live pipeline passed calculator input boundaries, ten gift-article rendering passes, public crawling/canonical routes, photos and PC/mobile overflow. Current browser only rechecked current viewport; no claim of ten fresh independent manual reviews."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "sent_today": 1,
+    "post_url": "https://twitter.com/monoyori_sale/status/2128990727799460281",
+    "sent_at": "2026-12-04T23:11:59.200Z",
+    "receipt": "growth/yokumoku-photo-launch-20261205-receipt.json",
+    "status": "sent",
+    "image_mime": "image/jpeg",
+    "reason": "Already one post onDec5JST and under24h; no additional mutation.",
+    "live_buffer_history_queried_this_run": false,
+    "pinterest": "Morning read-only API verified2channels0Pinterest; no new connection request."
+  },
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+  "tool_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+  "new_articles_this_run": 0,
+  "repairs_required": false,
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "Not obtained; own QA excluded. Successful posting and HTTP checks are not sales evidence."
+  },
+  "unresolved": [
+    "Pinterest lacks verified channel/board.",
+    "Actual external traffic and confirmed commission have not been obtained."
+  ],
+  "next_action": "Sunday retrieve only available actual metrics, separate traffic/purchaseclick/confirmedcommission and implement useful improvement. Maintain feed expiry checks; no duplicateDec5post.",
+  "confidence_percent": 99
+}
