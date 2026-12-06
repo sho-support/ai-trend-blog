@@ -1,0 +1,59 @@
+{
+  "date_jst": "2026-12-06",
+  "run": "evening_post_refresh_verification",
+  "inherited": "growth/continuous-log/2026-12-06-morning.json",
+  "instructions_and_pinterest_read": true,
+  "source_ref": "b6572d2fa34813e3e612f6ad75e2289f1c685fee",
+  "source_pin_unchanged": true,
+  "completed": [
+    "Checked latest commerce refresh47597604010 and live publication47600684515; both succeeded after morning repair.",
+    "Confirmed live Tfal guide now shows early current-offer-unavailable notice and alternative kettle category, without stale price/photo/buy buttons; exact canonical and no current viewport overflow.",
+    "Opened linked kettle category;12current product cards,12loaded photos and12purchase links. No overflow at current browser viewport.",
+    "Verified unit calculator60/55default, shipping300makesA cheaper1.25, discount600makesB cheaper11.25, zeroquantityrejected and native reset restores48/0/0.",
+    "Reviewed latest sent Yokumoku receipt: published/statussent/externalLink/imagejpeg retained. No repost or receipt mutation."
+  ],
+  "feed": {
+    "updated_at": "2026-12-06T11:19:23.205259+09:00",
+    "items": 1168,
+    "kettle_present": false,
+    "expired_count": 0
+  },
+  "workflows": {
+    "feed_run": 47597604010,
+    "feed_status": "success",
+    "live_run": 47600684515,
+    "live_status": "success",
+    "live_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/47600684515",
+    "pipeline_scope": "Public PC/mobile and10kettlewidth checks in existing workflow. Browser this run checked current viewport only; no new independent reviewer."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Sunday review; no additional campaign today.",
+    "latest_known_sent_at": "2026-12-04T23:11:59.200Z",
+    "post_url": "https://twitter.com/monoyori_sale/status/2128990727799460281",
+    "fresh_buffer_api_query": false,
+    "pinterest": "Last verifiedDec5morning2channels0Pinterest; no real channel/board confirmed, no repeated request."
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "status": "Morning search report refusedpayment_required. No repeated charge/auth request; unavailable is not zero. No growth or revenue inference from QA."
+  },
+  "new_articles_this_run": 0,
+  "repairs_required_this_run": false,
+  "weekly_summary_already_sent": true,
+  "urls": [
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/electric-kettles",
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price"
+  ],
+  "unresolved": [
+    "Tfal exact merchant offer remains absent in fresh API; do not infer sold out or extend cached expiry.",
+    "Actual traffic, merchantclick and confirmed commission unmeasured.",
+    "Pinterest unconnected."
+  ],
+  "next_action": "Monday prioritize one primary-sourced year-end purchase article or substantive improvement. Fresh exact-photo/merchant verification before Tuesday introduction, preserve daily/24h/14day guards.",
+  "confidence_percent": 99
+}
