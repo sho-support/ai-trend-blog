@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-07T20:09:38+09:00",
+  "product": "OZA SODA 500ml×48本 プレーン×2（ラベル付き）",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/item-soda/ozasoda/oza-pl-pl-48.jpg?_ex=400x400",
+  "source": "rakuten_affiliate_item_link_builder",
+  "builder_url": "https://affiliate.rakuten.co.jp/link/pc/item?type=item&me_id=1379776&item_id=10000022&l-id=af_header_cta_link",
+  "method": "Authenticated existing affiliate session; image-only mode; selected oza-pl-pl-48 thumbnail; generated image code includes this 400x400 URL. Visually inspected two plain labelled bottles on white background. Not inferred from API image permission.",
+  "policy_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "policy_checked_date": "2026-12-07",
+  "restrictions": [
+    "Use selected affiliate-builder image with corresponding Rakuten affiliate link",
+    "No cropping, overlay, removal or invented product imagery",
+    "Do not use API-only promotional/UME/old peach image as this campaign asset"
+  ],
+  "affiliate_url": "https://a.r10.to/hFnPJg",
+  "merchant_redirect": "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/?scid=af_pc_etc&sc2id=af_101_0_0",
+  "variant_check": {
+    "selected": "48本 / プレーン×2",
+    "variant_id": "238",
+    "display_price_yen": 2470,
+    "lowest_price_other_variant_yen": 2370,
+    "note": "2370 is labelledless plain option; selected photo shows labels. Shipping and arrival depend on destination; no checkout/cart performed. Recheck before send."
+  },
+  "no_photo_edit": true
+}
