@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_oza_plain_photo_20261208",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-07T22:58:34.586566+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b173a1e42e81a2a5864e728",
+    "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
+    "status": "sent",
+    "dueAt": "2026-12-07T22:58:38.259Z",
+    "sentAt": "2026-12-07T22:58:39.361Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
