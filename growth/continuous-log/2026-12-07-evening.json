@@ -1,0 +1,89 @@
+{
+  "date_jst": "2026-12-07",
+  "run": "evening",
+  "checked_at": "2026-12-07T20:09:38+09:00",
+  "inherited": {
+    "instructions_sha": "61a7d79c5c003ea5ff43402d941d437a1a13171c",
+    "pinterest_sha": "002cf85a9a405846c03a3c7f36d3dded3d81aa84",
+    "morning_log": "growth/continuous-log/2026-12-07-morning.json",
+    "latest_known_receipt": "growth/yokumoku-photo-launch-20261205-receipt.json",
+    "latest_known_sent_at": "2026-12-04T23:11:59.200Z",
+    "latest_known_external_link": "https://twitter.com/monoyori_sale/status/2128990727799460281"
+  },
+  "source": {
+    "authoritative_host_workflow_sha": "d61dc14139b93c66cc131bc78851db0ea1d36a37",
+    "pinned_ref": "41a04a89fd1b42036db24cb2922dcfc0b6c9210d",
+    "unchanged_this_evening": true
+  },
+  "workflow_checks": {
+    "feed_run": 47736213832,
+    "feed_status": "success",
+    "live_run": 47739141814,
+    "live_status": "success",
+    "live_job": 146366064739,
+    "feed_updated_at": "2026-12-07T11:31:51.789015+09:00",
+    "feed_items": 1168,
+    "water_offer_expires_at": "2026-12-08T10:31:51.789015+09:00",
+    "unit_price_input_boundary_step": "success",
+    "water_ten_prepublication_widths": "success",
+    "public_canonical_photo_mobile_checks": "success"
+  },
+  "completed": [
+    "Retained morning substantive water-guide improvement; no second new article.",
+    "Reviewed live water article in browser: real product photo loaded, early Rakuten purchase link present, canonical correct, 1363px viewport has no horizontal overflow. Observed dated Dec7 memo, 49.38/55.63/153.54 calculation examples, unit-price tool route.",
+    "Used existing signed-in Rakuten affiliate link builder in image-only mode; selected exact plain-labelled-bottle photo, visually inspected it and saved provenance. Did not derive SNS permission from API photo.",
+    "Generated new corresponding Rakuten short affiliate URL and verified redirect to exact 48-bottle product.",
+    "Selected 48 bottles then plain x2 in merchant UI. Selected variant238 shows2470yen; labelledless plain shows2370yen. Draft omits price to avoid mixing variants or stale claim.",
+    "Prepared unique Tuesday product-photo campaign with [PR], direct purchase URL and UTM article; 266 conservative weighted characters. No send attempt.",
+    "Corrected morning log feed_items accidentally containing full feed to integer1165; correction commit0c31f0624de7bbc82052ffdc6b6e42e167141251. No receipt altered."
+  ],
+  "new_articles_this_run": 0,
+  "substantive_existing_articles_improved_this_evening": 0,
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+  "primary_sources": [
+    "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
+    "https://www.ld-company.com/products/detail/oza-1.html",
+    "https://www.rakuten.co.jp/lifedrinkcompany/info2.html"
+  ],
+  "rights_policy": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "draft": {
+    "manifest": "growth/oza-plain-photo-launch-20261208.json",
+    "rights": "growth/oza-plain-photo-rights-20261207.json",
+    "status": "prepared_not_sent",
+    "affiliate_url": "https://a.r10.to/hFnPJg",
+    "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/item-soda/ozasoda/oza-pl-pl-48.jpg?_ex=400x400",
+    "not_before": "2026-12-07T15:00:00+00:00",
+    "expires_at": "2026-12-08T14:59:59+00:00"
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Monday editorial run; Tuesday campaign prepared without creating send receipt.",
+    "fresh_buffer_history_queried_this_evening": false,
+    "receipt_unchanged": true,
+    "requires_fresh_reconciliation_before_any_send": true,
+    "pinterest": "No newly verified Pinterest channel/board. Last actual connection check Dec5:2channels,0Pinterest. No request repeated; no post claimed."
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "own_qa_excluded": true,
+    "unknown_not_zero": true
+  },
+  "verification": {
+    "independent_reviewer_used": false,
+    "ten_rendering_passes": "Existing successful live workflow, not independent editorial reviewers",
+    "calculator": "Latest successful workflow validates shipping/coupon/equality/zero price/invalid count/excessive discount/empty value and320/390/1440widths",
+    "browser_photo_and_purchase_verified": true,
+    "photo_has_no_added_campaign_overlay": true
+  },
+  "unresolved": [
+    "Tuesday must obtain complete fresh Buffer history and reconcile latest receipt before any send; 24h/day/14day rules remain mandatory.",
+    "Current offer freshness ends Dec8 10:31 JST unless existing feed refresh succeeds; verify fresh offer before distribution.",
+    "Sender/workflow for this unique draft not created tonight. Draft is not queued or sent.",
+    "No actual new search/visit/merchant-click/commission data acquired."
+  ],
+  "next_action": "Dec8 verify fresh feed and exact labelled plain offer/photo; perform complete Buffer reconciliation and ten content checks, then create dedicated sender/workflow with persisted attempt_started and one-send receipt before mutation. Confirm sent/externalLink/image; do not unconditional retry.",
+  "confidence_percent": 98
+}
