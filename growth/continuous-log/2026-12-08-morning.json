@@ -1,0 +1,87 @@
+{
+  "date_jst": "2026-12-08",
+  "run": "morning",
+  "instructions_and_pinterest_read": true,
+  "inherited_log": "growth/continuous-log/2026-12-07-evening.json",
+  "authoritative_source_ref": "41a04a89fd1b42036db24cb2922dcfc0b6c9210d",
+  "site_source_unchanged": true,
+  "new_articles": 0,
+  "completed": [
+    "Recovered prior records and prepared campaign from GitHub.",
+    "Checked commerce feed workflow47938254896 success; updatedDec8 07:50JST,1167items, current water offerexpiresDec9 06:50JST. Latest host47739141814 success; norollback.",
+    "Published one real product-photo OZA plain48-bottle introduction with [PR], direct Rakuten affiliate purchase URL and UTM article.",
+    "Kept exact affiliate-builder plain-labelled-bottle photograph; noAPIrights inference, noimagerygeneration/overlay/crop, no2370yen price claim for labelled variant.",
+    "Verified public article at ten widths, HTTP200/canonical/photos/earlypurchase/toolroute and nooverflow. Checked datedDec7 substantive content, shipping/unitexamples and consumptionconditions.",
+    "Verified unit-price defaults55.00,shippingchangescomparison,invalidzerocountrejection,reset48. Verified shortaffiliateURL redirects exactlifedrinkcompany/zaosoda-500-48, selected48andplainx2, imageHTTP200imageContentType.",
+    "Complete fresh Buffer sent-history checked11records, latestDec5receipt reconciled; no24h/dayor14daysameURL conflict.",
+    "Persisted attempt_started in GitHub before onlycreatePost; then status sent/externalLink/image/jpeg confirmed. Prior receipts unchanged."
+  ],
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+  "purchase_url": "https://a.r10.to/hFnPJg",
+  "distribution": {
+    "sent_this_run": 1,
+    "sent_jst": "2026-12-08T07:58:39.361+09:00",
+    "post_id": "6b173a1e42e81a2a5864e728",
+    "external_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+    "receipt": "growth/oza-plain-photo-launch-20261208-receipt.json",
+    "receipt_sha": "e06181c984de8f5edfbe9d3b0a7a5bc943d588eb",
+    "claim_commit": "5921f07588f24e6653a92c641500144f0451d013",
+    "result_commit": "277215d890148a72c27632ec2168c630bef95dd1",
+    "workflow_run": 47939439567,
+    "workflow_status": "success",
+    "image_confirmed": true,
+    "history": "growth/oza-plain-photo-20261208-history.json",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "previous_latest_sent": "2026-12-04T23:11:59.200Z"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-07T22:58:34.586566+00:00",
+    "channel_count": 2,
+    "pinterest_count": 0,
+    "evidence": "growth/oza-plain-20261208-connections.json",
+    "sent": false,
+    "connection_request_repeated": false,
+    "metricool_brand_not_used": true
+  },
+  "review": {
+    "independent_reviewer_used": false,
+    "editorial_checks_recorded": 12,
+    "viewport_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "sender_python_compile": "passed",
+    "proof_artifact": "https://github.com/sho-support/ai-trend-blog/actions/runs/47939439567",
+    "no_independent_reviewer_claim": true
+  },
+  "primary_sources": [
+    "https://www.ld-company.com/products/detail/oza-1.html",
+    "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/"
+  ],
+  "source_rechecked_date": "2026-12-08",
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "own_qa_excluded": true,
+    "publication_not_sales": true
+  },
+  "unresolved": [
+    "Pinterest remains unconnected; no post or repeatedconnection request.",
+    "Sales/merchantclicks/visits/searchclicks not obtained; no0orsalesgainclaim.",
+    "No independent human reviewer; recorded automated viewport checks and self-review only."
+  ],
+  "next_action": "No furtherXsendDec8. Evening check workflow/linkhealth and preserve receipt. Next editorial day investigate food/gift or household purchase guide with two primary sources; prefer concrete product photo and direct purchase, improve existing if investigation insufficient.",
+  "confidence_percent": 99
+}
