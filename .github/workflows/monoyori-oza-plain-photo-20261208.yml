@@ -1,0 +1,79 @@
+name: Introduce OZA SODA plain once using verified actual product photograph
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/monoyori-oza-plain-photo-20261208.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monoyori-reviewed-story-launch
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the product, photograph and purchase path before delivery
+        run: |
+          npm install --prefix /tmp/story-browser --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          /tmp/story-browser/node_modules/.bin/playwright install --with-deps chromium
+          NODE_PATH=/tmp/story-browser/node_modules node <<'JS'
+          const {chromium}=require('playwright');const fs=require('fs');
+          (async()=>{const m=JSON.parse(fs.readFileSync('growth/oza-plain-photo-launch-20261208.json'));const browser=await chromium.launch();
+          try{const page=await browser.newPage();
+          for(const width of [320,360,375,390,414,600,768,1024,1280,1440]){
+            await page.setViewportSize({width,height:1000});const response=await page.goto(m.article_url+'?qa=1');await page.waitForLoadState('networkidle');
+            const v=await page.evaluate(()=>({canonical:document.querySelector('link[rel="canonical"]')?.href,photo:[...document.querySelectorAll('.story-cover img')].some(x=>x.complete&&x.naturalWidth>0),buy:document.querySelectorAll('.story-purchase [data-buy]').length,overflow:document.documentElement.scrollWidth>innerWidth,tool:!!document.querySelector('a[href*="tools/unit-price"]'),text:document.querySelector('.product-story')?.innerText||'',guide:document.querySelector('.buying-guide')?.innerText||''}));
+            if(response.status()!==200||v.canonical!==m.article_url||!v.photo||!v.buy||!v.tool||v.overflow||!v.text.includes('2026年12月7日')||!v.text.includes('55.63円')||!v.text.includes('153.54円')||!v.text.includes('24日')||!v.text.includes('水／炭酸')||!v.text.includes('60日以上'))throw Error('Product introduction not ready');
+          }
+          await page.screenshot({path:'/tmp/oza-plain-article-1440.png',fullPage:true});
+          await page.goto('https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?qa=1');
+          if(!(await page.locator('#result-b').innerText()).includes('55.00'))throw Error('Unit cost default incorrect');
+          await page.locator('#b-ship').fill('300');if(!(await page.locator('#unit-verdict').innerText()).includes('候補A'))throw Error('Shipping comparison incorrect');
+          await page.locator('#b-count').fill('0');if(!(await page.locator('#unit-verdict').innerText()).includes('入力が揃う'))throw Error('Zero count accepted');
+          await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForTimeout(100);
+          if(await page.locator('#b-count').inputValue()!=='48')throw Error('Reset incorrect');
+          const merchant=await page.goto(m.affiliate_url,{waitUntil:'domcontentloaded',timeout:45000});await page.waitForLoadState('domcontentloaded');
+          await page.waitForURL('https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/**',{waitUntil:'domcontentloaded',timeout:45000}).catch(()=>{throw Error('Affiliate verification stopped: '+merchant.status()+' '+page.url());});
+          if(!page.url().startsWith('https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/'))throw Error('Wrong affiliate destination '+page.url());
+          await page.getByRole('button',{name:'48本',exact:true}).click();
+          await page.getByRole('button',{name:/^プレーン×2/}).click();
+          const merchantText=await page.locator('body').innerText();
+          if(!merchantText.includes('プレーン×2')||!merchantText.includes('500ml')||!merchantText.includes('48本')||!merchantText.includes('原材料名'))throw Error('Exact plain48 product not verified');
+          const feed=JSON.parse(fs.readFileSync('portal-assets/rakuten-feed.json'));const item=feed.items.find(x=>x.id==='rakuten-lifedrinkcompany-10000022');
+          if(!item||item.approved!==true||Date.parse(item.expires_at)<=Date.now())throw Error('Missing current approved water offer');
+          const rights=JSON.parse(fs.readFileSync(m.rights_evidence));if(rights.image_url!==m.image_url||rights.affiliate_url!==m.affiliate_url||rights.no_photo_edit!==true)throw Error('Photo rights mismatch');
+          const img=await page.goto(m.image_url);if(img.status()!==200||!img.headers()['content-type'].startsWith('image/'))throw Error('Actual product photograph unavailable');
+          fs.writeFileSync('/tmp/story-proof.json',JSON.stringify({url:m.article_url,status:200,passed:true,checked_at:Date.now()/1000}));
+          }finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - name: Send only inside campaign window after history reconciliation
+        env:
+          STORY_PUBLIC_PROOF: /tmp/story-proof.json
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python portal-tools/publish_oza_plain_photo_20261208.py
+      - name: Preserve attempt without retrying
+        if: always()
+        run: |
+          if test -f growth/oza-plain-photo-launch-20261208-receipt.json; then
+            bash .github/scripts/safe-commit-push.sh 'Record OZA SODA plain photo campaign delivery result'
+          fi
+      - name: Save product publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: oza-plain-photo-proof
+          path: |
+            /tmp/oza-plain-article-1440.png
+            /tmp/story-proof.json
+          retention-days: 7
