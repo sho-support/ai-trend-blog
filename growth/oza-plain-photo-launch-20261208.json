@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_oza_plain_photo_20261208",
-  "status": "prepared_not_sent",
+  "status": "published",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
   "channel_id": "6aec855be29c69a1716f545b",
   "image_source": "rakuten_affiliate_item_link_builder",
@@ -21,8 +21,8 @@
     "Ten content checks; persist unique attempt_started receipt before createPost; never unconditional retry",
     "Verify status=sent/externalLink/image; preserve all prior receipts"
   ],
-  "sender_status": "dedicated_sender_and_workflow_prepared",
-  "receipt_status": "no_send_attempt_no_receipt_created",
+  "sender_status": "completed",
+  "receipt_status": "sent_externalLink_image_confirmed",
   "weighted_length_conservative": 266,
   "pre_send_editorial_review": {
     "checked_at": "2026-12-08T07:59:00+09:00",
@@ -41,5 +41,9 @@
       "Dec7 substantive article update retained; Nov16 same-URL introduction older14days; freshAPI still mandatory",
       "No receipt deletion or unconditional resend; persist attempt_started before mutation"
     ]
-  }
+  },
+  "receipt_path": "growth/oza-plain-photo-launch-20261208-receipt.json",
+  "sent_at": "2026-12-07T22:58:39.361Z",
+  "external_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+  "workflow_run": 47939439567
 }
