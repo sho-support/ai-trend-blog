@@ -1,0 +1,27 @@
+{
+  "campaign_id": "monoyori_oza_plain_photo_20261208",
+  "status": "prepared_not_sent",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/item-soda/ozasoda/oza-pl-pl-48.jpg?_ex=400x400",
+  "image_alt_text": "OZA SODA プレーン500ml。ラベル付きの透明ボトル2本を白背景に置いた販売店提供の商品写真。紹介する購入先は48本セットです。",
+  "affiliate_url": "https://a.r10.to/hFnPJg",
+  "not_before": "2026-12-07T15:00:00+00:00",
+  "expires_at": "2026-12-08T14:59:59+00:00",
+  "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
+  "rights_evidence": "growth/oza-plain-photo-rights-20261207.json",
+  "publish_requires": [
+    "Complete fresh Buffer sent-history pagination and reconcile latest retained receipt",
+    "No same JST-day post and prior24h clear; sameURL14day gap plus Dec7 substantive article update",
+    "Recheck exact labelled plain variant238 and shipping; do not claim2370 price for labelled photo",
+    "Recheck exact image HTTP200/content-type/no campaign advertising and same photo rights",
+    "Verify live HTTP200/canonical/purchase/tool/PC/mobile",
+    "Ten content checks; persist unique attempt_started receipt before createPost; never unconditional retry",
+    "Verify status=sent/externalLink/image; preserve all prior receipts"
+  ],
+  "sender_status": "not_created_this_evening",
+  "receipt_status": "no_send_attempt_no_receipt_created",
+  "weighted_length_conservative": 266
+}
