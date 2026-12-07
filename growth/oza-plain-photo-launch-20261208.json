@@ -21,7 +21,25 @@
     "Ten content checks; persist unique attempt_started receipt before createPost; never unconditional retry",
     "Verify status=sent/externalLink/image; preserve all prior receipts"
   ],
-  "sender_status": "not_created_this_evening",
+  "sender_status": "dedicated_sender_and_workflow_prepared",
   "receipt_status": "no_send_attempt_no_receipt_created",
-  "weighted_length_conservative": 266
+  "weighted_length_conservative": 266,
+  "pre_send_editorial_review": {
+    "checked_at": "2026-12-08T07:59:00+09:00",
+    "independent_reviewer_used": false,
+    "checks": [
+      "Exact Monoyori X channel matches standing policy",
+      "[PR] starts post; Rakuten destination explicitly labelled",
+      "Exact product photo acquired through affiliate-builder, no API-rights inference",
+      "Photo depicts labelled plain; no2370yen labelledless-price claim",
+      "No generated product likeness or added overlay",
+      "Manufacturer plain ingredients water/carbonation; no invented taste/use",
+      "500mlx48=24L; two people dailyone=24days",
+      "48bottles contents about24kg; shipping/storage cautions present",
+      "Direct affiliate URL and UTM canonical article both present",
+      "266 conservative weighted characters below280",
+      "Dec7 substantive article update retained; Nov16 same-URL introduction older14days; freshAPI still mandatory",
+      "No receipt deletion or unconditional resend; persist attempt_started before mutation"
+    ]
+  }
 }
