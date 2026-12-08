@@ -1,6 +1,6 @@
 {
   "checked_date_jst": "2026-12-08",
-  "status": "researched_not_published",
+  "status": "incorporated_in_published_article",
   "target_article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
   "purpose": "Improve real purchase decision with size-specific official product prices and carrying dimensions; keep Rakuten purchase total separate.",
   "sources": {
@@ -107,5 +107,8 @@
     "Preserve existing reviews/cautions and source dates; no invented tasting",
     "Render ten widths; verify HTTP200canonicalphotoearlypurchase/mobile/unittool",
     "Use authoritative source41a04a89fd1b42036db24cb2922dcfc0b6c9210d and newest improvementbranch, neveroldmain"
-  ]
+  ],
+  "incorporated_date_jst": "2026-12-09",
+  "published_source_ref": "f3120be9f3cf0a1c04d7306822e2fe32e4d2243c",
+  "publication_workflow": 48183382115
 }
