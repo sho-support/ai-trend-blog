@@ -1,0 +1,112 @@
+{
+  "date_jst": "2026-12-09",
+  "run": "morning",
+  "checked_at": "2026-12-09T08:09:29+09:00",
+  "instructions_and_pinterest_read": true,
+  "inherited_log": "growth/continuous-log/2026-12-08-evening.json",
+  "inherited_research": "growth/research/hitotoe-size-cost-20261208.json",
+  "source_before": "41a04a89fd1b42036db24cb2922dcfc0b6c9210d",
+  "source_after": "f3120be9f3cf0a1c04d7306822e2fe32e4d2243c",
+  "source_branch": "improve/purchase-guides-event-photos-20261114",
+  "source_parent_matches_prior_live": true,
+  "host_commit": "5aee4a246d6b1cae358c28f285efa9cf56b13ca1",
+  "host_workflow_sha": "0d03a2b61c5fdf7bcbb463253c53fc30174d753b",
+  "new_articles": 0,
+  "substantive_existing_articles_improved": 1,
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+  "completed": [
+    "Rechecked primary manufacturer, official11/23/26/36 product pages, officialshipping and Rakuten seller; retained distinction between official prices and unquoted Rakuten selectedvariant totals.",
+    "Added Dec9 official size prices and required-box subtotals to existing4-row table:11x3=3240,23x2=3240,26x1=2160,36x1=3240yen,alltaxincluded shippingexcluded.",
+    "Added conditional officialTohoku shippingexample2160+990=3150,free-shippingthreshold7500,explicitnotRakutenquote and product-specificshipping caveat.",
+    "Added26box23.7x43.1x4.5cm vs23box27.3x27.6x4.5cm and bag/carrying checks without fitguarantee.",
+    "Preserved actual product photo, first purchase button, sourced positive/caution reviews with originaldates, quantity/unittools and relatedarticle; no fabricated tasting/reviews.",
+    "Compiled Python and executed mockrender with11content assertions,four subtotal calculations,four-row output,source and earlypurchase retention.",
+    "Extended existing publication checks with newdate,total,carryingwidth and marketplace distinction; retained earlier valid checks.",
+    "Published with correct newfixedref and verified workflow success. Browser inspected actualphoto and newtable/paragraphs,correctcanonical and earlyRakuten link,nohorizontaloverflow at1363px."
+  ],
+  "workflow_checks": {
+    "commerce_run": 48164126890,
+    "commerce_status": "success",
+    "feed_updated_at": "2026-12-09T06:20:56.692948+09:00",
+    "feed_items": 1169,
+    "gift_offer_expires_at": "2026-12-10T05:20:56.692948+09:00",
+    "initial_live_run": 48168127467,
+    "initial_live_status": "success",
+    "new_live_run": 48183382115,
+    "new_live_job": 147891963695,
+    "new_live_status": "success",
+    "new_live_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/48183382115"
+  },
+  "verification": {
+    "python_compile": "passed",
+    "mock_render": "passed",
+    "prepublication_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "public_widths": [
+      320,
+      390,
+      1440
+    ],
+    "http200": true,
+    "canonical": true,
+    "actual_photo_loaded": true,
+    "early_rakuten_purchase": true,
+    "tools_and_related_links": true,
+    "unit_price_boundaries": "existing required workflow step passed",
+    "independent_reviewer_used": false,
+    "not_independent_review_claim": "Automated render checks plus own content review; no independenthuman reviewer",
+    "browser_width": 1363
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "reason": "Wednesday editorial run; retained Dec8 OZA receipt without resend.",
+    "last_known_sent_jst": "2026-12-08T07:58:39.361+09:00",
+    "receipt": "growth/oza-plain-photo-launch-20261208-receipt.json",
+    "external_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+    "fresh_buffer_history_queried": false,
+    "requires_full_fresh_history_before_next_send": true
+  },
+  "pinterest": {
+    "last_actual_check": "2026-12-08 morning",
+    "channel_count": 2,
+    "pinterest_count": 0,
+    "sent": false,
+    "repeated_request": false,
+    "metricool_brand_not_used": true
+  },
+  "primary_sources": [
+    "https://www.nakajimataishodo.jp/product/csb/",
+    "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-10",
+    "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-15",
+    "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-20",
+    "https://www.nakajimataishodo-shop.jp/c/price3000/csb-30",
+    "https://www.nakajimataishodo-shop.jp/guide",
+    "https://item.rakuten.co.jp/friend-gift/10011115/"
+  ],
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "own_qa_excluded": true,
+    "sitemap_notification_not_indexing": true,
+    "publication_not_sales": true
+  },
+  "unresolved": [
+    "Rakuten selected26variant order price notquoted or established by this update; guide explicitly separates officialreference.",
+    "Pinterest remains unconnected; no repeated authrequest.",
+    "No actual search,visits,merchantclicks or confirmedcommission dataobtained."
+  ],
+  "next_action": "NextThu prioritize publishedunintroduced Hitotoe guide with exact authorized productphoto and directRakutenlink. Reconcile completeBufferhistory/24h/day/14day rules before send; never reuse/deleteoldreceipt. Recheck prices and any seasonalshippingpromise.",
+  "confidence_percent": 99
+}
