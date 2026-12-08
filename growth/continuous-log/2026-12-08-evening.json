@@ -1,0 +1,70 @@
+{
+  "date_jst": "2026-12-08",
+  "run": "evening",
+  "checked_at": "2026-12-08T20:03:00+09:00",
+  "instructions_and_pinterest_read": true,
+  "inherited": "growth/continuous-log/2026-12-08-morning.json",
+  "source_ref": "41a04a89fd1b42036db24cb2922dcfc0b6c9210d",
+  "host_workflow_sha": "d61dc14139b93c66cc131bc78851db0ea1d36a37",
+  "source_unchanged": true,
+  "completed": [
+    "Read standing instructions, Pinterest manifest, morning log and current OZA sent receipt from GitHub.",
+    "Verified latest hosting run47945243984 success and its jobs: unitprice boundaries, tenwidth water and gift prepublication tests, public canonical/picture/mobile checks all success. This is existing run evidence, not a fresh evening direct-browser test.",
+    "Checked recent listing refresh48002279448 and searchnotification48002331684 success; commercefeed remainsDec8 07:50:23JST,1167items. Current waterexpiresDec9 06:50:23JST.",
+    "Preserved morning published post and receipt. Daily maximum already used, no mutation attempted this evening.",
+    "Researched manufacturer, official11/23/26/36 product pages, officialshipping guide and Rakuten seller. Saved size-specific official prices, total-cost examples, box dimensions and draft paragraphs for next editorial update."
+  ],
+  "distribution": {
+    "new_posts_this_run": 0,
+    "already_sent_jst": "2026-12-08T07:58:39.361+09:00",
+    "receipt": "growth/oza-plain-photo-launch-20261208-receipt.json",
+    "receipt_status": "sent",
+    "external_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+    "image_asset": "image/jpeg",
+    "no_resend": true,
+    "fresh_buffer_query_this_evening": false,
+    "note": "Morning fullAPIhistory/receipt reconciliation retained. Same-day actualsentreceipt already prohibits secondpost, no need to exercise send route again."
+  },
+  "pinterest": {
+    "morning_check": "growth/oza-plain-20261208-connections.json",
+    "channel_count": 2,
+    "pinterest_count": 0,
+    "posted": false,
+    "repeat_connection_request": false
+  },
+  "research": {
+    "file": "growth/research/hitotoe-size-cost-20261208.json",
+    "status": "researched_not_published",
+    "key_finding": "For12people withonecakeandonecookieeach, official26box2160yen subtotal vs3240yen subtotals of11x3,23x2,36x1. Do not label asRakutenprice.26boxwidth43.1cm matters forcarrying.",
+    "next": "Recheck tomorrow and substantively improve existingguide; preserve correct marketplaceprice/shipping distinction, actualphoto and directpurchase."
+  },
+  "verification_limits": [
+    "Shell directHTTP attempt returned403; no conclusion siteoutage. Searchtool could not retrieve Worker pages. No newbrowser/PCmobile verification claimed thisevening.",
+    "Fresh public coverage uses latest successful hostworkflow checks. Morning campaign verification and sentreceipt remain independentlystored.",
+    "Current purchase price for Rakuten26selectedvariant not established; saved officialshopprices only.",
+    "No independent reviewer used thisevening; research draft notshownasfinishedpublicarticle."
+  ],
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "qa_not_traffic": true,
+    "notification_not_indexing": true
+  },
+  "new_articles": 0,
+  "public_article_edits_this_run": 0,
+  "primary_sources": [
+    "https://www.nakajimataishodo.jp/product/csb/",
+    "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-20",
+    "https://www.nakajimataishodo-shop.jp/guide",
+    "https://item.rakuten.co.jp/friend-gift/10011115/"
+  ],
+  "unresolved": [
+    "No sales/search/visits/merchantclick data obtained; unknownnot0.",
+    "Pinterest notconnected; no repeatedrequest.",
+    "Research requires nexteditorial publicrender and sourcefreshness validation before publication."
+  ],
+  "next_action": "Dec9 revise Hitotoe existingarticle using sourcedsizecost/carryingdetails if freshpricesconfirm; otherwise research better product. No Dec8additionalXsend.",
+  "confidence_percent": 98
+}
