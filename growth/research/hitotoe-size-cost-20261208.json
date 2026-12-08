@@ -1,0 +1,111 @@
+{
+  "checked_date_jst": "2026-12-08",
+  "status": "researched_not_published",
+  "target_article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+  "purpose": "Improve real purchase decision with size-specific official product prices and carrying dimensions; keep Rakuten purchase total separate.",
+  "sources": {
+    "manufacturer": "https://www.nakajimataishodo.jp/product/csb/",
+    "official11": "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-10",
+    "official23": "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-15",
+    "official26": "https://www.nakajimataishodo-shop.jp/c/hitotoe/hitotoe-yakigashi/csb/csb-20",
+    "official36": "https://www.nakajimataishodo-shop.jp/c/price3000/csb-30",
+    "official_shipping": "https://www.nakajimataishodo-shop.jp/guide",
+    "rakuten_seller": "https://item.rakuten.co.jp/friend-gift/10011115/"
+  },
+  "facts": {
+    "official_prices_are_not_rakuten_variant_quotes": true,
+    "comparison": [
+      {
+        "size": 11,
+        "cake": 5,
+        "cookie": 6,
+        "official_tax_inclusive_yen": 1080,
+        "boxes": 3,
+        "product_subtotal_yen": 3240,
+        "example_tohoku_shipping_yen": 990,
+        "example_total_yen": 4230,
+        "leftover_cake": 3,
+        "leftover_cookie": 6
+      },
+      {
+        "size": 23,
+        "cake": 7,
+        "cookie": 16,
+        "official_tax_inclusive_yen": 1620,
+        "boxes": 2,
+        "product_subtotal_yen": 3240,
+        "example_tohoku_shipping_yen": 990,
+        "example_total_yen": 4230,
+        "leftover_cake": 2,
+        "leftover_cookie": 20
+      },
+      {
+        "size": 26,
+        "cake": 12,
+        "cookie": 14,
+        "official_tax_inclusive_yen": 2160,
+        "boxes": 1,
+        "product_subtotal_yen": 2160,
+        "example_tohoku_shipping_yen": 990,
+        "example_total_yen": 3150,
+        "leftover_cake": 0,
+        "leftover_cookie": 2
+      },
+      {
+        "size": 36,
+        "cake": 16,
+        "cookie": 20,
+        "official_tax_inclusive_yen": 3240,
+        "boxes": 1,
+        "product_subtotal_yen": 3240,
+        "example_tohoku_shipping_yen": 990,
+        "example_total_yen": 4230,
+        "leftover_cake": 4,
+        "leftover_cookie": 8
+      }
+    ],
+    "conditions": "12 people, one cake and one cookie each, same-size boxes only, no spare, no discount. Shipping examples use official standard To hoku990yen per single delivery address; apply only where no product-specific/shipping-included override and final order confirms. Do not transfer official shipping to Rakuten.",
+    "official_free_shipping_threshold_yen": 7500,
+    "box_dimensions_cm": {
+      "11": [
+        23.4,
+        22.2,
+        4.5
+      ],
+      "23": [
+        27.3,
+        27.6,
+        4.5
+      ],
+      "26": [
+        23.7,
+        43.1,
+        4.5
+      ],
+      "36": [
+        31,
+        43.1,
+        4.5
+      ]
+    },
+    "shelf_life": "Official26: at least40days from dispatch; Rakuten page:120days from manufacture. Different origins, not delivery guarantee.",
+    "review26": {
+      "source": "official26",
+      "date": "2026-10-17",
+      "paraphrase": "A purchaser reports colleagues enjoying choosing different varieties at a tea break. One person's account; no frequency or quality guarantee."
+    }
+  },
+  "editorial_draft": {
+    "title": "12人分は、1個単価より「必要な中身の総額」で選ぶ",
+    "paragraph": "2026年12月8日にメーカー公式通販で確認した商品代は、11号1,080円、23号1,620円、26号2,160円、36号3,240円（税込）です。12人へケーキとクッキーを各1個ずつ、同じサイズの箱だけで揃えると、商品代は11号3箱と23号2箱がともに3,240円、26号1箱が2,160円、36号1箱が3,240円。26号はケーキ12個がちょうど揃い、クッキーが2個残ります。これは公式通販の商品代比較で、楽天の選択肢の価格ではありません。送料や包装条件は実際に買う販売店で確認してください。",
+    "carry_paragraph": "26号は23.7×43.1×4.5cmの平たい箱です。23号の27.3×27.6×4.5cmとは形が違います。電車や徒歩で持ち運ぶなら、個数だけでなく手提げ袋の幅と持ち方も確認しましょう。箱の寸法から袋に必ず入るとは断定しません。"
+  },
+  "before_publish": [
+    "Refresh source prices/date; verify Rakuten selected26variant price and delivery if quoting it",
+    "Retain actual permitted product photo, early directpurchase and PR; no new SNS image permission inferred",
+    "Add official-price sources to article; separate officialsubtotal fromRakutenorder, do not mixshipping",
+    "Preserve existing reviews/cautions and source dates; no invented tasting",
+    "Render ten widths; verify HTTP200canonicalphotoearlypurchase/mobile/unittool",
+    "Use authoritative source41a04a89fd1b42036db24cb2922dcfc0b6c9210d and newest improvementbranch, neveroldmain"
+  ]
+}
