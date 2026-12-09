@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-09T20:00:00+09:00",
+  "product": "ひととえ キュートセレクション",
+  "merchant_url": "https://item.rakuten.co.jp/friend-gift/10011115/",
+  "builder_url": "https://affiliate.rakuten.co.jp/link/pc/item?type=item&me_id=1264951&item_id=10011115&l-id=af_header_cta_link",
+  "policy_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "image_url": "https://image.rakuten.co.jp/friend-gift/cabinet/renewal/re2024/cute_setumei01.jpg?_ex=400x400",
+  "authorization_basis": "既存楽天アフィリエイトの当該商品リンク作成画面で「画像のみ」を選択し、この写真を選んだ生成コード内pc画像URLを確認。楽天公式のSNS向け商品画像利用案内を再確認。API画像のサイト利用許可から推測していない。",
+  "visual_review": "実際の5種のスティックケーキと販売店説明の写真をブラウザーで目視。26個入り一箱全体の写真ではない。写真内に価格・割引・期限の訴求なし。",
+  "changes": "none; no crop, overlay or alteration",
+  "affiliate_url": "https://a.r10.to/hgcBVr",
+  "affiliate_verified_redirect": "https://item.rakuten.co.jp/friend-gift/10011115/?scid=af_pc_etc&sc2id=af_101_0_0",
+  "merchant_selected_url": "https://item.rakuten.co.jp/friend-gift/10011115/?scid=af_pc_etc&sc2id=af_101_0_0&variantId=CSB-20",
+  "observed_options": {
+    "size": "【3】26個入り 26号",
+    "paper_bag": "不要",
+    "no_bag_yen": 2710,
+    "with_bag_yen": 2810,
+    "delivery_display": "12/10 12:00までの注文で最短12/18お届け"
+  },
+  "limitations": [
+    "送料・届け先・包装等を選んだ注文確定額ではない",
+    "表示の最短到着日は保証・全国共通ではないため投稿には使用しない",
+    "公式通販2,160円と楽天販売価格を混同しない",
+    "写真はシリーズの盛り付け例で26個全体ではない"
+  ],
+  "sources": [
+    "https://nakajimataishodo.jp/product/csb/",
+    "https://item.rakuten.co.jp/friend-gift/10011115/",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/"
+  ]
+}
