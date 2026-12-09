@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-09",
+  "session": "evening",
+  "checked_at": "2026-12-09T20:00:20+09:00",
+  "status": "completed_preparation_not_sent",
+  "instruction_files_read": [
+    "growth/CONTINUOUS_ACQUISITION.md",
+    "growth/pinterest-launch.json",
+    "growth/continuous-log/2026-12-09-morning.json"
+  ],
+  "inherited_receipts": [
+    "growth/hitotoe-photo-launch-20261126-receipt.json",
+    "growth/oza-plain-photo-launch-20261208-receipt.json"
+  ],
+  "publication": {
+    "authoritative_host_workflow": "https://github.com/sho-support/sho-support.github.io/blob/main/.github/workflows/monoyori-live.yml",
+    "pinned_ref": "f3120be9f3cf0a1c04d7306822e2fe32e4d2243c",
+    "pin_changed_this_evening": false,
+    "morning_publish_run": 48183382115,
+    "latest_live_run": 48243189422,
+    "latest_live_conclusion": "success",
+    "latest_live_job_steps": "All success, including calculator boundaries, ten rendering passes, public canonical, images/mobile overflow and sitemap notification. Notification does not establish indexing.",
+    "listing_run": 48225934016,
+    "listing_conclusion": "success",
+    "search_notify_run": 48226012637,
+    "search_notify_conclusion": "success"
+  },
+  "feed": {
+    "generated_at": "2026-12-09T06:20:56.692948+09:00",
+    "item_count": 1169,
+    "gift_offer_expires_at": "2026-12-10T05:20:56.692948+09:00",
+    "next_action": "Thursday morning require fresh feed and successful live publish before campaign send"
+  },
+  "article": {
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+    "new_articles_this_evening": 0,
+    "substantive_improvements_today": 1,
+    "improvement_details": "Morning publication added official size prices, minimum boxes/subtotals for 12 people, conditional official shipping example, dimensions and carrying considerations; see morning log.",
+    "evening_browser_recheck": {
+      "qa_parameter": true,
+      "canonical_correct": true,
+      "both_article_images_loaded": true,
+      "horizontal_page_overflow": false,
+      "body": "Dec9 check date, four size cost rows, official versus Rakuten price distinction, early Rakuten buying link and both calculator links observed"
+    },
+    "pc_mobile_checks": "Latest live workflow image/mobile and calculators passed; evening desktop DOM verified. No new mobile screenshot or independent reviewer claimed."
+  },
+  "campaign_preparation": {
+    "manifest": "growth/hitotoe-guide-photo-launch-20261210.json",
+    "rights": "growth/hitotoe-guide-photo-rights-20261209.json",
+    "photo": "Actual five-flavour cake merchant photograph selected from authenticated Rakuten Affiliate item builder; visually inspected unaltered; series example rather than whole 26-piece box.",
+    "affiliate_url": "https://a.r10.to/hgcBVr",
+    "merchant_url": "https://item.rakuten.co.jp/friend-gift/10011115/",
+    "conditions": "26-piece option and paid bag option read after UI selection: no bag 2710 yen, with bag 2810 yen. Region/shipping/wrapping/final order amount not established. Displayed earliest delivery Dec18 is not used as promise.",
+    "status": "prepared_not_sent",
+    "queued": false,
+    "send_attempted": false,
+    "reason_no_send": "Wednesday editorial day; Thursday campaign prepared. No receipt or attempt_started created because no submission attempted.",
+    "buffer_history_checked_this_evening": false,
+    "required_before_send": "Complete Buffer history, latest receipts, JST daily/24h/14d guards, feed/article/image/purchase freshness, dedicated one-shot sender and claim persistence"
+  },
+  "last_known_sent": {
+    "receipt": "growth/oza-plain-photo-launch-20261208-receipt.json",
+    "sent_at": "2026-12-07T22:58:39.361Z",
+    "external_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+    "status": "sent"
+  },
+  "pinterest": {
+    "last_verified_connections_date": "2026-12-08",
+    "buffer_connections": 2,
+    "pinterest_channels": 0,
+    "sent": false,
+    "connection_requested_again": false,
+    "brand_id_not_used_as_buffer_destination": true
+  },
+  "metrics": {
+    "search_clicks": null,
+    "site_visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "reason": "No Monoyori-attributed result data retrieved this evening. Browser QA is not customer traffic. Rakuten accountwide provisional figures are not Monoyori-specific or confirmed earnings."
+  },
+  "unresolved": [
+    "Thursday feed freshness and full Buffer history must be checked at send time",
+    "Order destination and wrapping can change final purchase conditions",
+    "Pinterest channel/board not confirmed; no launch"
+  ],
+  "next_actions": [
+    "Thursday revalidate prepared Hitotoe photo campaign, create dedicated safe one-shot sender/workflow, then send at most once only if all guards pass",
+    "Sunday compare only actually obtained traffic/click/confirmed commission data"
+  ],
+  "sources": [
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "https://nakajimataishodo.jp/product/csb/",
+    "https://item.rakuten.co.jp/friend-gift/10011115/"
+  ],
+  "confidence_percent": 98,
+  "reported_at": "2026/12/09",
+  "notification": "skip_notification"
+}
