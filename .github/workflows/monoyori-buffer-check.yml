@@ -64,3 +64,5 @@ jobs:
           PY
       - name: Preserve connection check
         run: bash .github/scripts/safe-commit-push.sh 'Record read-only Buffer Pinterest availability'
+
+# Refresh read-only history and existing channel availability: 2026-12-11 JST.
