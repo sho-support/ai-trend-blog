@@ -1,8 +1,8 @@
 {
   "checked_date": "2026-12-11",
   "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
-  "status": "incorporated_in_implementation_pending_publication",
-  "source_commit": "bd962b11c9fae39bf569e34fc6f361d38d69d8b7",
+  "status": "published_and_verified",
+  "source_commit": "c4a7479ef712e8fafbee75a788f6941929381d13",
   "primary_sources": [
     "https://www.nakajimataishodo.jp/product/csb/",
     "https://item.rakuten.co.jp/friend-gift/10011115/"
@@ -33,6 +33,7 @@
     "scope": "Hitotoe article cover, story listing image and social preview only; original catalogue/feed not overwritten"
   },
   "dates_preserved": "Official shop prices/shipping remain Dec9. Original36boxreviews remain Dec4/Dec9. Do not relabel older checks as Dec11.",
-  "validation": "Python compile and13 rendered-output assertions,4box rows and unrelated-image fallback passed. Deployment tests pending.",
-  "independent_reviewer_used": false
+  "validation": "Python compile and13 render assertions passed; final deployment repeated10 widths with720px scrollable table, original dates, exact photo,4size rows and early buy link; public HTTP200/canonical/images and320/390/1440 PC/mobile checks passed. Final390 screenshot visually reviewed after table readability fix. No independent human reviewer used.",
+  "independent_reviewer_used": false,
+  "workflow_run": 48670263853
 }
