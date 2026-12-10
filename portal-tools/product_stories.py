@@ -90,6 +90,14 @@ STORIES.append(dict(slug='hitotoe-cute-selection-for-12-people',id='rakuten-frie
  ('中島大祥堂公式通販：配送先別送料・同梱・送料無料条件','https://www.nakajimataishodo-shop.jp/guide'),
  ('楽天販売店Lumiere：選択肢・箱の寸法・製造後の賞味期限表示','https://item.rakuten.co.jp/friend-gift/10011115/')]))
 
+# December 11: connect the serving photo with the exact 26-piece composition.
+for story in STORIES:
+    if story['slug']=='hitotoe-cute-selection-for-12-people':
+        story['updated']='2026-12-11'
+        story['checked']='2026年12月11日（メーカーと楽天販売店で26個入りの味・数量を照合。公式通販価格と送料は12月9日確認、36号の口コミは12月4日確認・12月9日再照合）'
+        story['sections'].insert(1,('写真の5色は何の味？選んでもらうなら種類別の数も確認','2026年12月11日にメーカーと楽天販売店の26個入り内訳を照合しました。ケーキはオレンジ2個、ミックスベリー3個、キャラメルアップル2個、抹茶ショコラ3個、ニューヨークブラウニー2個の計12個です。写真では5種類を1個ずつ見せています。メーカーは、ベリー系の風味、りんごとアーモンド、宇治抹茶とチョコレート、くるみ入りのブラウニーなど、素材の違いを案内しています。これはメーカー説明の整理で、当サイトの実食評価ではありません。'))
+        story['sections'].insert(2,('好きな味を選べる楽しさと、先に配り分ける手間','26個入りのクッキーはショコラ3個、ストロベリー4個、アールグレイ3個、レモン4個。ケーキと各1個ずつを12人へ渡せますが、味の数は均等ではありません。集まりで選んでもらうなら、最初に種類と残り個数が見えるように並べる、という編集上の提案です。全員へ同じ組み合わせを渡す予定なら、この一箱では揃いません。アレルギーがある人には色や味名だけで判断せず、個包装の表示を確認してから渡してください。'))
+
 SHOPPER_SUMMARIES = {
  'hitotoe-cute-selection-for-12-people': ('色と味を選べる焼き菓子を、12人へ2種類ずつ', '26個入りはケーキ12個とクッキー14個。各1個ずつ配るなら、1箱で揃いクッキー2個が残ります。', '箱サイズごとの価格・在庫・送料を購入先で選択。写真はシリーズの紹介用です。'),
  'tfal-aprecia-lock-08l-how-to-choose': ('飲む分だけ沸かしたい人へ、0.8Lのコンパクトなケトル', 'フタを取り外して給水・手入れができるアプレシア ロック。200mLなら容量上4杯分です。', '温度調節・保温はありません。選んだ色の価格と送料・納期を購入先で確認。'),
@@ -99,12 +107,23 @@ SHOPPER_SUMMARIES = {
  'tent-first-buying-guide': ('泊まるための広さと設営を比べる', '寝る人数とマットの寸法から、宿泊用テントの候補を絞るガイドです。', '日よけ・タープと宿泊用は別用途。一覧には両方が含まれます。')
 }
 
+# Unaltered merchant material selected in the Rakuten Affiliate builder.
+# Provenance: growth/hitotoe-guide-photo-rights-20261209.json (main).
+HITOTOE_SERVING_PHOTO = 'https://image.rakuten.co.jp/friend-gift/cabinet/renewal/re2024/cute_setumei01.jpg?_ex=400x400'
+
+def story_photo(s, item, copy, eager=False, large=False):
+    if s['slug'] != 'hitotoe-cute-selection-for-12-people':
+        return image(item, copy, eager=eager, large=large)
+    return ('<img class="product-image" src="'+e(HITOTOE_SERVING_PHOTO,quote=True)
+            +'" alt="ひととえ キュートセレクション、5種のケーキの盛り付け例。26個入り全体ではありません。" width="600" height="600" decoding="async"'
+            +(' fetchpriority="high"' if eager else ' loading="lazy"')+'>')
+
 def story_index(items,copies,prefix='stories/'):
     by_id={x['id']:x for x in items if live(x)}
     out=[]
     for s in STORIES:
         x=by_id.get(s['id'])
-        photo=image(x,copies[x['id']]) if x else ''
+        photo=story_photo(s,x,copies[x['id']]) if x else ''
         out.append('<a class="story-card" href="'+prefix+s['slug']+'.html">'+photo+'<h3>'+e(s['title'])+'</h3><p>'+e(s['intro'])+'</p><p>商品紹介記事を読む →</p></a>')
     return '<section class="story-index"><p class="eyebrow">SHOPPING JOURNAL</p><h2>写真から気になった、その先へ。</h2><p>商品の特徴と買う前の確認点を紹介します。</p><div class="story-grid">'+''.join(out)+'</div></section>'
 
@@ -115,8 +134,10 @@ def build_stories(items,copies,document,write):
     inventory.append(inventory_entry(hub,STORIES))
     for s in STORIES:
         x=by_id.get(s['id']);path='products/stories/'+s['slug']+'.html'
-        cover=image(x,copies[x['id']],eager=True,large=True) if x else ''
+        cover=story_photo(s,x,copies[x['id']],eager=True,large=True) if x else ''
         body='<article class="product-story"><p><a href="../">モノより</a> / 商品紹介ブログ</p><p class="eyebrow">SHOPPING JOURNAL · PR</p><h1>'+e(s['title'])+'</h1><p>'+e(s['intro'])+'</p><p class="small-text">'+e(s.get('published','2026-11-15'))+'公開／商品情報確認：'+e(s.get('checked','2026年11月14日'))+'。実食・実機使用レビューではありません。</p><div class="story-cover">'+cover+'</div>'
+        if x and s['slug']=='hitotoe-cute-selection-for-12-people':
+            body+='<p class="small-text">写真は販売店提供の盛り付け例（5種のケーキ）です。26個入り一箱の全内容ではありません。写真の加工・切り抜きはしていません。</p>'
         if x:
             lead,benefit,caution=SHOPPER_SUMMARIES[s['slug']]
             offer_price='箱サイズを選んで価格を確認' if s['slug']=='hitotoe-cute-selection-for-12-people' else price_text(x['price_yen'],copies[x['id']])
@@ -158,6 +179,6 @@ def build_stories(items,copies,document,write):
         # A live product block supplies the exact seller link and the standard expiry guard.
         body+='<p><a href="../dumbbells.html">4商品の写真・口コミ・価格を比較する →</a></p>' if s['slug']=='adjustable-dumbbells-how-to-choose' else ''
         body+='<section><h2>掲載商品の価格・販売条件</h2>'+ (cards([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x],copies).replace('href="items/','href="../items/') if x else '<p>現在、販売情報を確認できません。最新情報は公式の商品ページでご確認ください。</p>')+'</section><p><a href="../">ジャンルからほかの商品を探す →</a></p></article>'
-        write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=x.get('image') if x else None,config={'mode':'story','kind':x['kind'],'ids':[v['id'] for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x['id']]} if x else None,scripts=('catalog.js',) if x else (),initial={'items':[x],'copies':copies} if x else None,structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s.get('published','2026-11-15'),'dateModified':s.get('updated',s.get('published','2026-11-15')),'author':{'@type':'Organization','name':'モノより'}}]))
+        write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=(HITOTOE_SERVING_PHOTO if s['slug']=='hitotoe-cute-selection-for-12-people' else x.get('image')) if x else None,config={'mode':'story','kind':x['kind'],'ids':[v['id'] for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x['id']]} if x else None,scripts=('catalog.js',) if x else (),initial={'items':[x],'copies':copies} if x else None,structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s.get('published','2026-11-15'),'dateModified':s.get('updated',s.get('published','2026-11-15')),'author':{'@type':'Organization','name':'モノより'}}]))
         inventory.append(inventory_entry(path,s))
     return inventory
