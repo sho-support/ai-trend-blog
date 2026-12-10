@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_hitotoe_guide_photo_20261210",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-10T11:09:15.514469+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b1a885f82ad3202d45a37f8",
+    "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
+    "status": "sent",
+    "dueAt": "2026-12-10T11:09:19.545Z",
+    "sentAt": "2026-12-10T11:09:20.906Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2130983197403980017",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
