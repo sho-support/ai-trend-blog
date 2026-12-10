@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-10T11:08:00+00:00",
+  "method": "live_browser_ui",
+  "affiliate_url": "https://a.r10.to/hgcBVr",
+  "redirect_url": "https://item.rakuten.co.jp/friend-gift/10011115/?scid=af_pc_etc&sc2id=af_101_0_0",
+  "product": "ひととえ Hitotoe キュートセレクション",
+  "selected_box": "【3】26個入り 26号",
+  "no_bag_option_yen": 2710,
+  "bag_option_yen": 2810,
+  "final_order_total_verified": false,
+  "purchase_attempted": false,
+  "selection_verified": true,
+  "notes": "Current authenticated-free merchant UI redirect and selected variant observed. GitHub-hosted browser navigation timed out before Buffer was called; live browser independently confirmed destination and options. No arrival/price claim added to SNS."
+}
