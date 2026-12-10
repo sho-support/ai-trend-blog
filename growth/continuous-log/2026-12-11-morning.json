@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-11",
+  "session": "morning",
+  "completed_at": "2026-12-11T08:17:00+09:00",
+  "status": "article_improved_published_and_verified",
+  "instructions_read": [
+    "growth/CONTINUOUS_ACQUISITION.md",
+    "growth/pinterest-launch.json"
+  ],
+  "inherited_log": "growth/continuous-log/2026-12-10-evening.json",
+  "inherited_receipt": "growth/hitotoe-guide-photo-launch-20261210-receipt.json",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "other_customers_touched": false,
+    "new_cost": false,
+    "gemini_restarted": false,
+    "secrets_read_or_printed": false
+  },
+  "source": {
+    "prior_pin": "f3120be9f3cf0a1c04d7306822e2fe32e4d2243c",
+    "final_pin": "c4a7479ef712e8fafbee75a788f6941929381d13",
+    "branch": "improve/purchase-guides-event-photos-20261114",
+    "hosting_workflow_commit": "e266b5be34471298dd7fa4a0f76695d6bf0d1b6f",
+    "old_main_template_used": false
+  },
+  "feed": {
+    "at_entry": "Previous gift offer expired2026-12-11T08:02:59.106508+09:00; existing refresh workflow invoked without extending local expiry.",
+    "existing_refresh_run": 48669039229,
+    "conclusion": "success",
+    "updated_at": "2026-12-11T08:06:18.975879+09:00",
+    "gift_expires_at": "2026-12-12T07:06:18.975879+09:00",
+    "search_notify_run": 48669515657,
+    "search_notify_conclusion": "success",
+    "indexing_confirmed": false
+  },
+  "article": {
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+    "new_articles": 0,
+    "substantially_improved_existing_articles": 1,
+    "reason": "Prioritised concrete purchase-facing photo and flavour clarity for the guide introduced yesterday, rather than adding a thin new page.",
+    "changes": [
+      "Replaced article hero, story-list thumbnail and social preview with exact unaltered affiliate-builder merchant photo of5cakes, removing ranking-badge material from these placements. Catalogue/feed image remains unchanged.",
+      "Added explicit serving-example caption and ALT; not represented as complete26piecebox.",
+      "Added source-checked flavour counts: cakes2/3/2/3/2,total12; cookies3/4/3/4,total14. Added practical choose-your-flavour versus same-combination distribution guidance, with no tasting claim.",
+      "Preserved officialshop Dec9 prices/shipping and Dec4/Dec9 review dates; set only new verification toDec11.",
+      "Manual mobile screenshot identified cramped7column comparison table; set720px minimum table width inside existing horizontal scroll wrapper and added scroll hint."
+    ],
+    "research": "growth/research/hitotoe-photo-flavours-20261211.json",
+    "rights": "growth/hitotoe-guide-photo-rights-20261209.json"
+  },
+  "validation": {
+    "local": "Python compile and13 rendered-output assertions passed,4size rows retained,unrelated image helper fallback retained.",
+    "initial_failed_run": 48669517881,
+    "initial_failure": "Existing date assertion caught shortened original review check date before deployment. Full year/date restored; guards not weakened.",
+    "intermediate_run": 48669637508,
+    "intermediate_conclusion": "success",
+    "manual_intermediate_visual_review": "390px and1440px screenshots inspected; found cramped mobile table despite no page overflow,then corrected.",
+    "final_run": 48670263853,
+    "final_conclusion": "success",
+    "artifact_id": 16466478198,
+    "ten_prepublication_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "ten_passes_restarted_after_table_fix": true,
+    "public_hitotoe_checks": [
+      {
+        "width": 320,
+        "photo": true,
+        "buy": 1,
+        "rows": 4,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "photo": true,
+        "buy": 1,
+        "rows": 4,
+        "overflow": false
+      },
+      {
+        "width": 1440,
+        "photo": true,
+        "buy": 1,
+        "rows": 4,
+        "overflow": false
+      }
+    ],
+    "public_checks": "HTTP200,canonical,exact new photo,early purchase path,all four rows and720px table verified by successful live workflow; unit calculator input boundaries and existing water guide also passed.",
+    "final_mobile_visual_review": "390px full-page screenshot inspected after correction: unaltered photo and caption, readable purchase button,legible horizontally scrollable table. PC1440 visual inspected before table-only fix; finalPC layout covered by automation.",
+    "independent_human_reviewer_used": false
+  },
+  "social": {
+    "read_only_workflow_run": 48669384807,
+    "read_only_conclusion": "success",
+    "history_file": "growth/buffer-post-history.json",
+    "checked_at": "2026-12-10T23:08:23.530865+00:00",
+    "history_window_days": 15,
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "last_sent_at": "2026-12-10T11:09:20.906Z",
+    "last_post_url": "https://x.com/monoyori_sale/status/2130983197403980017",
+    "last_post_image_assets": 1,
+    "cooldown_active": true,
+    "post_mutation_performed": false,
+    "reason": "Friday editorial day,previous post less than24h before this check. No sender or old receipt rerun."
+  },
+  "pinterest": {
+    "checked_at": "2026-12-10T23:08:23.530580+00:00",
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "posted": false,
+    "repeated_connection_request": false,
+    "metricool_brand_id_used_as_destination": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "site_visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "reason": "No attributable customer/conversion data retrieved. Render tests,affiliate verification and our own X views are not acquisition."
+  },
+  "unresolved": [
+    "Pinterest still lacks verified channel/board.",
+    "Confirmed Monoyori commission and attributable funnel data unavailable.",
+    "Single-product footer card is narrower than the story on mobile; assess scoped layout improvement next editorial pass without altering unrelated article grids."
+  ],
+  "next_actions": [
+    "Evening recheck feed/publication and OZA dated sale display after its Dec11 deadline; no additional new article if one is added elsewhere today.",
+    "Saturday inspect genuinely unintroduced guide and authorised photograph, fresh full Buffer history and all daily/24h/14d guards before any post.",
+    "Sunday compare only actually retrieved search,visit,merchantclick and confirmed commission metrics."
+  ],
+  "sources": [
+    "https://www.nakajimataishodo.jp/product/csb/",
+    "https://item.rakuten.co.jp/friend-gift/10011115/",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "https://github.com/sho-support/sho-support.github.io/actions/runs/48670263853"
+  ],
+  "confidence_percent": 99,
+  "reported_at": "2026/12/11",
+  "notification": "skip_notification"
+}
