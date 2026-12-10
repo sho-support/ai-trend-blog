@@ -91,4 +91,4 @@ jobs:
         if: ${{ env.RAKUTEN_APP_ID != '' && env.RAKUTEN_ACCESS_KEY != '' }}
         run: bash .github/scripts/safe-commit-push.sh 'Refresh official Rakuten product feed'
 
-# Manual freshness check requested for Monoyori delivery: 2026-12-10 JST.
+# Manual freshness check requested for Monoyori delivery: 2026-12-11 JST.
