@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "session": "evening",
+  "completed_at": "2026-12-10T20:10:00+09:00",
+  "status": "published_and_verified",
+  "instructions_read": [
+    "growth/CONTINUOUS_ACQUISITION.md",
+    "growth/pinterest-launch.json"
+  ],
+  "inherited_log": "growth/continuous-log/2026-12-09-evening.json",
+  "inherited_receipts": [
+    "growth/oza-plain-photo-launch-20261208-receipt.json",
+    "growth/hitotoe-photo-launch-20261126-receipt.json"
+  ],
+  "source": {
+    "hosting_workflow": "https://github.com/sho-support/sho-support.github.io/blob/main/.github/workflows/monoyori-live.yml",
+    "pinned_ref": "f3120be9f3cf0a1c04d7306822e2fe32e4d2243c",
+    "implementation_rollback": false,
+    "other_customers_touched": false
+  },
+  "feed": {
+    "updated_at": "2026-12-10T09:02:59.106508+09:00",
+    "gift_expires_at": "2026-12-11T08:02:59.106508+09:00",
+    "morning_requested_existing_refresh_run": 48427192779,
+    "old_feed_deploy_guard_failure": 48427283477,
+    "old_failure_reason": "Expired feed rejected before deployment; no expiry extension or stale deployment.",
+    "recovered_live_run": 48440584705,
+    "recovered_live_conclusion": "success",
+    "listing_run": 48503136494,
+    "listing_conclusion": "success",
+    "search_notify_run": 48503216263,
+    "search_notify_conclusion": "success",
+    "indexing_confirmed": false
+  },
+  "publication": {
+    "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+    "existing_article_last_substantive_update": "2026-12-09",
+    "new_articles_today": 0,
+    "site_source_changes_today": 0,
+    "article_preview": "Actual product photo, early Rakuten purchase button, Dec9 official size prices/subtotals, carrying dimensions, related guide and calculators verified.",
+    "live_checks": "Successful Dec10 live workflow included unit-price boundaries, ten gift rendering passes and public PC/mobile/canonical/image checks. Dedicated delivery workflow repeated ten public widths: 320,360,375,390,414,600,768,1024,1280,1440 and unit-price default/shipping/zero/reset checks. CUA desktop image/early purchase and canonical visually checked.",
+    "qa_excluded_from_customer_traffic": true
+  },
+  "campaign": {
+    "manifest": "growth/hitotoe-guide-photo-launch-20261210.json",
+    "rights": "growth/hitotoe-guide-photo-rights-20261209.json",
+    "product": "ひととえ キュートセレクション26個入り",
+    "presentation": "Five actual stick cakes in merchant photograph, no image edits; explicitly a series serving example. Text explains 12 cakes plus14 cookies, one each for12 people with2cookies left, no common-flavour guarantee.",
+    "affiliate_url": "https://a.r10.to/hgcBVr",
+    "utm_article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
+    "purchase_ui_proof": "growth/hitotoe-guide-20261210-purchase-proof.json",
+    "merchant_selected": "【3】26個入り 26号",
+    "prices_observed": "No-bag option2710yen and bag option2810yen; final order total not verified and no price/arrival claim used in post.",
+    "failed_preflight_run": 48531804065,
+    "failed_preflight_reason": "GitHub-hosted Chromium timed out navigating affiliate shortlink before Buffer API send. No attempt receipt or mutation created.",
+    "recovery": "Live browser independently of hosted test confirmed exact affiliate redirect, visible product and26piece selection; timestamped evidence required within30minutes. Remaining automated public/image/calculator/feed checks rerun unchanged. No independent human reviewer used.",
+    "successful_workflow_run": 48532353459,
+    "sender": "portal-tools/publish_hitotoe_guide_photo_20261210.py",
+    "history": "growth/hitotoe-guide-photo-20261210-history.json",
+    "history_complete": true,
+    "history_sent_count": 12,
+    "latest_receipt_reconciled": true,
+    "previous_latest_sent_at": "2026-12-07T22:58:39.361Z",
+    "daily_and_24h_guard_passed": true,
+    "previous_hitotoe_sent_at": "2026-11-25T23:03:46.063Z",
+    "reintroduction_more_than_14_days": true,
+    "new_substance": "Unintroduced Dec4 guide with Dec9 actual box/subtotal/shipping/dimension improvement; distinct26piece use case and new authorised product photograph.",
+    "claim_commit": "831a8be8d10188c17ac09048b35242fa3028b88e",
+    "result_commit": "636037bfa1967a0c3355240732c224e2bbde15cb",
+    "receipt": "growth/hitotoe-guide-photo-launch-20261210-receipt.json",
+    "status": "sent",
+    "sent_at": "2026-12-10T11:09:20.906Z",
+    "external_link": "https://twitter.com/monoyori_sale/status/2130983197403980017",
+    "public_x_url": "https://x.com/monoyori_sale/status/2130983197403980017",
+    "image_mime_type": "image/jpeg",
+    "public_post_visual_check": "X live page showed exact PR copy, both links, five-cake photograph loaded and correct ALT; no claim that sent implies sales.",
+    "public_post_image_url": "https://pbs.twimg.com/media/HZLF7OxXwAA5xYD?format=jpg&name=small",
+    "send_count_today": 1,
+    "no_more_posts_today": true
+  },
+  "pinterest": {
+    "checked_at": "2026-12-10T11:09:15.514469+00:00",
+    "connections_record": "growth/hitotoe-guide-20261210-connections.json",
+    "channel_count": 2,
+    "pinterest_count": 0,
+    "sent": false,
+    "repeated_connection_request": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "site_visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "reason": "No attributed result data acquired this run. Our article/merchant/X verification views are not acquisition. Newly published post has not established conversion or sales."
+  },
+  "next_actions": [
+    "Friday substantively improve an existing purchase guide or add one well-researched article, maximum1 new article for the day",
+    "Review product-specific website cover photos: Hitotoe current API hero contains seller ranking badge; prefer permission-verified unaltered serving photo with explicit illustrative caption, then test before publishing",
+    "No further X sends on Dec10; Saturday choose fresh unintroduced guide only after complete history and guards",
+    "Sunday compare genuinely available attributed results; Pinterest remains pending real verified channel/board"
+  ],
+  "sources": [
+    "https://item.rakuten.co.jp/friend-gift/10011115/",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+    "https://x.com/monoyori_sale/status/2130983197403980017"
+  ],
+  "confidence_percent": 99,
+  "reported_at": "2026/12/10",
+  "notification": "skip_notification"
+}
