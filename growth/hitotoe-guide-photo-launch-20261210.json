@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_hitotoe_guide_photo_20261210",
-  "status": "prepared_not_sent",
+  "status": "published",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
   "channel_id": "6aec855be29c69a1716f545b",
   "image_url": "https://image.rakuten.co.jp/friend-gift/cabinet/renewal/re2024/cute_setumei01.jpg?_ex=400x400",
@@ -19,7 +19,7 @@
     "Fresh complete Buffer sent history plus all receipts reconciled immediately before any send",
     "JST daily maximum one and rolling 24h guard; morning skip does not prohibit evening recheck",
     "14-day URL/product reintroduction guard and substantial new article content",
-    "Fresh feed before Thursday delivery; current gift offer expires 2026-12-10T05:20:56.692948+09:00",
+    "Fresh approved feed verified at delivery; gift offer expires 2026-12-11T08:02:59.106508+09:00",
     "Public HTTP200, canonical, photo, buying link and body on PC/mobile verified",
     "Dedicated manifest-specific one-shot sender/workflow and unique receipt; persist attempt_started before createPost",
     "Ambiguous response: reconcile, never unconditional resend; preserve previous receipts",
@@ -27,8 +27,15 @@
     "Recheck affiliate destination and image availability; no delivery/discount guarantees"
   ],
   "previous_related_receipt": "growth/hitotoe-photo-launch-20261126-receipt.json",
-  "receipt": null,
+  "receipt": "growth/hitotoe-guide-photo-launch-20261210-receipt.json",
   "buffer_history_checked_this_evening": false,
   "queued": false,
-  "sent": false
+  "sent": true,
+  "sent_at": "2026-12-10T11:09:20.906Z",
+  "external_link": "https://twitter.com/monoyori_sale/status/2130983197403980017",
+  "public_x_url": "https://x.com/monoyori_sale/status/2130983197403980017",
+  "delivery_verified_date": "2026-12-10",
+  "buffer_history_checked_before_send": true,
+  "delivery_workflow_run": 48532353459,
+  "purchase_proof": "growth/hitotoe-guide-20261210-purchase-proof.json"
 }
