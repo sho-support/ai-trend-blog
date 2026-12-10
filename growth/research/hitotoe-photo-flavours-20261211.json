@@ -1,0 +1,38 @@
+{
+  "checked_date": "2026-12-11",
+  "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+  "status": "incorporated_in_implementation_pending_publication",
+  "source_commit": "bd962b11c9fae39bf569e34fc6f361d38d69d8b7",
+  "primary_sources": [
+    "https://www.nakajimataishodo.jp/product/csb/",
+    "https://item.rakuten.co.jp/friend-gift/10011115/"
+  ],
+  "facts": {
+    "cakes_26": {
+      "orange": 2,
+      "mixed_berry": 3,
+      "caramel_apple": 2,
+      "matcha_chocolate": 3,
+      "new_york_brownie": 2
+    },
+    "cookies_26": {
+      "chocolate": 3,
+      "strawberry": 4,
+      "earl_grey": 3,
+      "lemon": 4
+    },
+    "cake_total": 12,
+    "cookie_total": 14
+  },
+  "editorial_inference": "For12people each cake1+cookie1,26box leaves2cookies. Same flavour cannot be guaranteed to all12. Arrange visible variety/remaining quantities when guests choose; this is an editorial suggestion, not observed use.",
+  "photo": {
+    "url": "https://image.rakuten.co.jp/friend-gift/cabinet/renewal/re2024/cute_setumei01.jpg?_ex=400x400",
+    "rights": "growth/hitotoe-guide-photo-rights-20261209.json",
+    "edits": false,
+    "caption": "Merchant serving example of five cakes, not full26piecebox",
+    "scope": "Hitotoe article cover, story listing image and social preview only; original catalogue/feed not overwritten"
+  },
+  "dates_preserved": "Official shop prices/shipping remain Dec9. Original36boxreviews remain Dec4/Dec9. Do not relabel older checks as Dec11.",
+  "validation": "Python compile and13 rendered-output assertions,4box rows and unrelated-image fallback passed. Deployment tests pending.",
+  "independent_reviewer_used": false
+}
