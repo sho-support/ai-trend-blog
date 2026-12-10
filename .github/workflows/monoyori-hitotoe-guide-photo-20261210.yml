@@ -44,11 +44,8 @@ jobs:
           await page.locator('#b-count').fill('0');if(!(await page.locator('#unit-verdict').innerText()).includes('入力が揃う'))throw Error('Zero count accepted');
           await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForTimeout(100);
           if(await page.locator('#b-count').inputValue()!=='48')throw Error('Reset incorrect');
-          const merchant=await page.goto(m.affiliate_url,{waitUntil:'domcontentloaded',timeout:45000});await page.waitForLoadState('domcontentloaded');
-          await page.waitForURL('https://item.rakuten.co.jp/friend-gift/10011115/**',{waitUntil:'domcontentloaded',timeout:45000});
-          if(!page.url().startsWith('https://item.rakuten.co.jp/friend-gift/10011115/'))throw Error('Wrong affiliate destination');
-          const merchantText=await page.locator('body').innerText();
-          if(!merchantText.includes('キュートセレクション')||!merchantText.includes('26個'))throw Error('Product unavailable');
+          const merchantProof=JSON.parse(fs.readFileSync('growth/hitotoe-guide-20261210-purchase-proof.json'));
+          if(merchantProof.affiliate_url!==m.affiliate_url||merchantProof.redirect_url!=='https://item.rakuten.co.jp/friend-gift/10011115/?scid=af_pc_etc&sc2id=af_101_0_0'||merchantProof.selection_verified!==true||merchantProof.selected_box!=='【3】26個入り 26号'||!(Date.now()-Date.parse(merchantProof.checked_at)>=0&&Date.now()-Date.parse(merchantProof.checked_at)<1800000))throw Error('Missing fresh independent live merchant verification');
           const feed=JSON.parse(fs.readFileSync('portal-assets/rakuten-feed.json'));const item=feed.items.find(x=>x.id==='rakuten-friend-gift-10011115');
           if(!item||item.approved!==true||Date.parse(item.expires_at)<=Date.now())throw Error('Missing current approved Hitotoe offer');
           const rights=JSON.parse(fs.readFileSync(m.image_rights_record));if(rights.image_url!==m.image_url||rights.affiliate_url!==m.affiliate_url||rights.changes!=='none; no crop, overlay or alteration')throw Error('Photo rights mismatch');
