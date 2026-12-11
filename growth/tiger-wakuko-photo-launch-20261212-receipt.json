@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_tiger_wakuko_photo_20261212",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-11T23:06:20.949485+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b1c81ef6dc694db6416fd2e",
+    "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+    "status": "sent",
+    "dueAt": "2026-12-11T23:06:23.529Z",
+    "sentAt": "2026-12-11T23:06:24.914Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2131526040983912621",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
