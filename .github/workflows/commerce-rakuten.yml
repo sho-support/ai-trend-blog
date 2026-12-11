@@ -92,3 +92,5 @@ jobs:
         run: bash .github/scripts/safe-commit-push.sh 'Refresh official Rakuten product feed'
 
 # Manual freshness check requested for Monoyori delivery: 2026-12-11 JST.
+
+# Refresh current offers for December 12 Monoyori product delivery.
