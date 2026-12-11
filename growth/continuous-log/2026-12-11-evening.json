@@ -1,0 +1,146 @@
+{
+  "date_jst": "2026-12-11",
+  "period": "evening",
+  "reported_at": "2026/12/11",
+  "status": "published_verified",
+  "notification": "skip_notification",
+  "scope": [
+    "monoyori_products",
+    "monoyori_stories",
+    "monoyori_sale"
+  ],
+  "inherited": {
+    "instructions": "growth/CONTINUOUS_ACQUISITION.md",
+    "pinterest": "growth/pinterest-launch.json",
+    "morning_log": "growth/continuous-log/2026-12-11-morning.json",
+    "latest_receipt": "growth/hitotoe-guide-photo-launch-20261210-receipt.json",
+    "prior_live_ref": "c4a7479ef712e8fafbee75a788f6941929381d13"
+  },
+  "changes": [
+    {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+      "detail": "12月11日10:59までの販売表示が終了したことを明記。2,370円を現在価格として案内せず、送料比較の仮定の計算例と明示。メーカー仕様と楽天48本の商品説明を再確認。口コミは実際の過去確認日を維持。"
+    },
+    {
+      "detail": "記事末尾の商品が1件の場合だけ購入カードを1列の全幅表示に修正。複数商品のダンベル比較は既存グリッドを維持。スマホで写真・価格・購入導線を読みやすくした。"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
+      "checked_date": "2026-12-11",
+      "type": "primary_retailer",
+      "use": "48本の構成・選択肢を再確認。旧期間の価格・割引継続とは判断しない。"
+    },
+    {
+      "url": "https://www.ld-company.com/products/detail/oza-1.html",
+      "checked_date": "2026-12-11",
+      "type": "primary_manufacturer",
+      "use": "プレーン500mlの仕様・原材料を確認。"
+    }
+  ],
+  "publication": {
+    "implementation_branch": "improve/purchase-guides-event-photos-20261114",
+    "implementation_commit": "cf24217291506e92f10ec88a3ff97c608f907434",
+    "host_repository": "sho-support/sho-support.github.io",
+    "host_workflow": ".github/workflows/monoyori-live.yml",
+    "host_commit": "bc3c6ca5e6d03ee8bf51740721e06d94042faf78",
+    "workflow_run": 48769476831,
+    "conclusion": "success",
+    "artifact_id": 16514602668,
+    "artifact_name": "monoyori-public-review-proof",
+    "old_main_template_restored": false
+  },
+  "verification": {
+    "python_compile": "passed",
+    "mock_render": "passed; expiry wording, hypothetical arithmetic, single/multiple card distinction, review dates, morning image and table fixes, relative item links",
+    "prepublish_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "prepublish_articles": 2,
+    "public_checks": 37,
+    "http_canonical_images_purchase_links_unit_calculation": "passed by publication workflow",
+    "mobile_screenshots": "Hitotoe and OZA 390px screenshots inspected; full-width footer cards readable",
+    "live_browser": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?qa=1",
+      "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+      "hero_image_loaded": true,
+      "purchase_card_image_loaded": true,
+      "purchase_grid_columns": 1,
+      "page_horizontal_overflow": false
+    },
+    "independent_reviewer": false
+  },
+  "workflow_health": {
+    "listing_run": 48756865136,
+    "listing_conclusion": "success",
+    "search_notification_run": 48756948860,
+    "search_notification_conclusion": "success",
+    "feed_updated_at": "2026-12-11T11:35:57.144539+09:00",
+    "water_expires_at": "2026-12-12T10:35:57.144539+09:00",
+    "note": "通知成功を検索登録と扱わない。既存feedは今回確認時に有効。"
+  },
+  "distribution": {
+    "buffer_check_run": 48769294833,
+    "buffer_check_conclusion": "success",
+    "checked_at": "2026-12-11T11:02:38.512874+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "last_sent_at": "2026-12-10T11:09:20.906Z",
+    "hours_since_last_sent_at_check": 23.888,
+    "posts_today_jst_at_check": 0,
+    "send_count_this_execution": 0,
+    "reason": "金曜は記事改善日。20:02 JSTの新規履歴照合時点では直近24時間制限も継続。朝の見送りを終日禁止とは解釈せず再照合した。",
+    "existing_receipts_preserved": true,
+    "latest_public_post": "https://x.com/monoyori_sale/status/2130983197403980017",
+    "pinterest": {
+      "buffer_channels_total": 2,
+      "connected_pinterest_channels": 0,
+      "sent": false,
+      "connection_request_repeated": false,
+      "metricool_used": false
+    }
+  },
+  "daily_content": {
+    "new_articles": 0,
+    "substantively_improved_existing_articles": [
+      "hitotoe-cute-selection-for-12-people (morning)",
+      "sparkling-water-case-cost (evening)"
+    ],
+    "note": "新規記事を追加したとは扱わない。商品写真は実商品のものを維持し、汎用チェック図を新たに投稿していない。"
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "retailer_clicks": null,
+    "confirmed_affiliate_reward": null,
+    "note": "今回未取得。0件や集客増とは扱わない。自己確認はQA。"
+  },
+  "unresolved": [
+    "PinterestはBuffer未接続のため配信未実施。",
+    "検索・訪問・販売店クリック・確定報酬の実データは今回未取得。",
+    "新規未紹介候補の一次情報・商品写真権利・販売条件の調査は引き続き必要。"
+  ],
+  "next_actions": [
+    "土曜は公開済み未紹介商品を優先し、実商品の写真権利・購入条件とBuffer履歴を確認。投稿時点で24時間/1日1件/URL14日を再判定し、固有manifest・attempt_started・receiptで1回のみ送信する。",
+    "既紹介6件の循環だけに頼らず、購入理由が明確な新候補を一次情報から調査する。",
+    "日曜は実取得できた指標だけを区別して評価する。"
+  ],
+  "constraints": {
+    "new_cost": 0,
+    "paid_ads": false,
+    "gemini_api_restarted": false,
+    "secrets_read_or_displayed": false,
+    "other_accounts_modified": false
+  },
+  "confidence_percent": 99
+}
