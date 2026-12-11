@@ -20,7 +20,7 @@ STORIES=[
  ('価格だけでなく届け先まで見る','この販売ページでは北海道・九州・沖縄を送料無料の対象外とする案内があります。商品名の「送料無料」だけで判断せず、配送先を選んだあとの注文合計、到着予定日、包装・のし・手提げ袋の対応を確認しましょう。季節や販売単位が異なる商品との取り違えにも注意が必要です。'),
  ('食べる人への確認も贈り物の一部','公式表示には卵、小麦、乳成分、大豆、アーモンド、マカダミアナッツが含まれています。アレルギーがある人へ渡す場合は、現行商品の原材料表示を確認してください。当サイトでの試食は行っていません。味の好みや「誰にでも喜ばれる」といった評価は断定しません。')],sources=[('公式・楽天市場店の商品説明と配送条件','https://item.rakuten.co.jp/yokumoku/1010011309010/'),('ブランド公式：40個入りの内訳・期限・送料','https://yokumoku.co.jp/products/1010011309110'),('ブランド公式：25個入りの商品代と内訳','https://yokumoku.co.jp/products/1010011309100')]),
  dict(slug='sparkling-water-case-cost',checked='2026年11月25日7:55（メーカー仕様・楽天の価格期限・配送条件・別販路レビューを確認）',updated='2026-11-25',id='rakuten-lifedrinkcompany-10000022',title='OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認',intro='年末の集まりや普段の割り材に、OZA SODA 500ml×48本。1本50円に収まる総額の境目、送料を足した計算例、飲み切る日数から箱買いを判断します。',sections=[
- ('12月7日に確認した販売表示と、注文金額を分ける','2026年12月7日の買い物メモです。販売店の商品名には「2,370円〜・12月11日10:59まで」の表示がありました。これは確認日時点の販売表示で、全フレーバーが同額という意味ではありません。味・ラベル仕様・配送先を選んだ注文総額を確認してください。期間後の価格や、クーポンの適用を保証する情報としては扱いません。'),
+ ('12月11日10:59までの販売表示は終了。現在の注文総額で比べる','2026年12月11日夕方の更新です。2026年12月7日に確認した「2,370円〜・12月11日10:59まで」という期限付き表示は終了しました。当記事では、この金額を現在買える価格として案内しません。以下の2,370円は送料の影響を比べるための仮定の計算例です。選ぶ味・ラベル仕様・届け先を指定し、購入先で現在の支払総額を確認してください。12月11日に再確認した販売ページは500ml×48本と味の選択肢を案内していますが、旧期間の価格・割引・クーポンが続くとは判断しません。'),
  ('1本50円に収めるなら、48本の総額は2,400円以下','送料と使える値引きを反映した支払総額を48で割ります。1本50円以下を自分の予算にするなら、48×50＝2,400円が総額の上限です。商品代が仮に2,370円なら送料・値引きなしで1本49.38円、送料300円を足すと55.63円。下表は同じ商品代を置いた計算例で、現在の全選択肢の見積もりではありません。'),
  ('年末の48本、買う前に飲み切る日を数える','来客用の割り材を含めて何本使うかをメモし、普段飲む分と合わせて考えます。2人が毎日1本ずつなら48本は24日、1人が2日に1本なら96日かかる計算です。来客で必ず消費が増えるとは決めつけず、発送時に賞味期限60日以上という販売店条件と、届いた商品の期限を照合します。消費がゆっくりなら24本も比較する、という編集上の提案です。'),
  ('24本と48本、いくら違えばまとめ買いする？','同じ500ml・同じ味を比べるなら、48本の送料・適用値引き込み総額が、24本の総額の2倍より安いかを見ます。例えば24本が総額1,500円、48本が総額2,700円なら、1本62.50円と56.25円。48本をまとめて買う差額メリットは300円です。これは計算例で、現在の販売価格ではありません。300円の差と、追加24本を置く場所・飲み切る日数を比べて選びます。ポイントはこの計算に含めません。'),
@@ -36,7 +36,7 @@ STORIES=[
 
 for story in STORIES:
     if story['slug']=='sparkling-water-case-cost':
-        story.update(checked='2026年12月7日（メーカー仕様・楽天販売表示・送料・12月6日付口コミを再確認。別販路口コミは2026年11月25日確認）',updated='2026-12-07')
+        story.update(checked='2026年12月11日（終了した販売期間の表示を是正し、メーカー仕様と楽天48本の商品説明を再確認。送料・12月6日付口コミは2026年12月7日確認、別販路口コミは2026年11月25日確認）',updated='2026-12-11')
 
 STORIES.append(dict(slug='adjustable-dumbbells-how-to-choose',id='rakuten-h2brothers-10000452',published='2026-11-16',checked='2026年11月16日',title='可変式ダンベルは何で選ぶ？ 4商品の口コミと重量変更の違い',intro='安い順だけでは選びにくい可変式ダンベル。交換方法、セット重量、収納場所を軸に、掲載4商品の購入者の声を整理します。',sections=[
  ('最初に「片手の重さ」と「個数」を揃える','24kgという数字だけでは、1個か2個か、セット合計かを区別できません。同じ販売ページで軽いセットと重いセットを選べる商品もあります。以下の価格は選択肢を含む販売ページの下限です。必要な重量と個数を選んだ注文金額で比較してください。'),
@@ -178,7 +178,11 @@ def build_stories(items,copies,document,write):
             body+='<p><a href="../tools/gift-quantity.html">配る人数から総個数・箱数・予算を計算する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：ヨックモック25個・40個入りの個数と包装を比べる →</a></p><p><a href="../items/rakuten-friend-gift-10011115.html">商品写真・4サイズの内訳と販売条件を確認する →</a></p>'
         # A live product block supplies the exact seller link and the standard expiry guard.
         body+='<p><a href="../dumbbells.html">4商品の写真・口コミ・価格を比較する →</a></p>' if s['slug']=='adjustable-dumbbells-how-to-choose' else ''
-        body+='<section><h2>掲載商品の価格・販売条件</h2>'+ (cards([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x],copies).replace('href="items/','href="../items/') if x else '<p>現在、販売情報を確認できません。最新情報は公式の商品ページでご確認ください。</p>')+'</section><p><a href="../">ジャンルからほかの商品を探す →</a></p></article>'
+        offer_items=([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x]) if x else []
+        offer_cards=cards(offer_items,copies).replace('href="items/','href="../items/') if x else '<p>現在、販売情報を確認できません。最新情報は公式の商品ページでご確認ください。</p>'
+        if len(offer_items)==1:
+            offer_cards=offer_cards.replace('<div class="product-grid" id="catalog-grid">','<div class="product-grid" id="catalog-grid" style="grid-template-columns:minmax(0,1fr)">')
+        body+='<section><h2>掲載商品の価格・販売条件</h2>'+offer_cards+'</section><p><a href="../">ジャンルからほかの商品を探す →</a></p></article>'
         write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=(HITOTOE_SERVING_PHOTO if s['slug']=='hitotoe-cute-selection-for-12-people' else x.get('image')) if x else None,config={'mode':'story','kind':x['kind'],'ids':[v['id'] for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x['id']]} if x else None,scripts=('catalog.js',) if x else (),initial={'items':[x],'copies':copies} if x else None,structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s.get('published','2026-11-15'),'dateModified':s.get('updated',s.get('published','2026-11-15')),'author':{'@type':'Organization','name':'モノより'}}]))
         inventory.append(inventory_entry(path,s))
     return inventory
