@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_tiger_wakuko_photo_20261212",
-  "status": "prepared",
+  "status": "published",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
   "channel_id": "6aec855be29c69a1716f545b",
   "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tiger-online/cabinet/white_back/imgrc0086330303.jpg?_ex=400x400",
@@ -23,5 +23,12 @@
     "Persist attempt_started before mutation; ambiguous responses are never resent",
     "sent + externalLink + image assets must be verified"
   ],
-  "new_article_today": 1
+  "new_article_today": 1,
+  "sent": true,
+  "sent_at": "2026-12-11T23:06:24.914Z",
+  "external_link": "https://twitter.com/monoyori_sale/status/2131526040983912621",
+  "public_x_url": "https://x.com/monoyori_sale/status/2131526040983912621",
+  "delivery_workflow_run": 48894722851,
+  "live_x_photo_verified": true,
+  "queued": false
 }
