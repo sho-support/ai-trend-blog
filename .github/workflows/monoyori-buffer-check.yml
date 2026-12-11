@@ -66,3 +66,5 @@ jobs:
         run: bash .github/scripts/safe-commit-push.sh 'Record read-only Buffer Pinterest availability'
 
 # Refresh read-only history and existing channel availability: 2026-12-11 JST.
+
+# Evening receipt reconciliation: 2026-12-11 JST; read only.
