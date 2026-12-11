@@ -1,0 +1,27 @@
+{
+  "campaign_id": "monoyori_tiger_wakuko_photo_20261212",
+  "status": "prepared",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tiger-online/cabinet/white_back/imgrc0086330303.jpg?_ex=400x400",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_rights_record": "growth/tiger-wakuko-photo-rights-20261212.json",
+  "image_alt_text": "タイガー わく子 PCM-N080 ブロンドベージュ。販売店提供の実商品写真。切り抜き・文字重ねなどの加工なし。",
+  "affiliate_url": "https://a.r10.to/h52DZH",
+  "merchant_url": "https://item.rakuten.co.jp/tiger-online/pcm-a080/",
+  "source_checked": "2026-12-12",
+  "not_before": "2026-12-11T15:00:00+00:00",
+  "expires_at": "2026-12-12T14:59:59+00:00",
+  "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+  "conservative_x_weight": 275,
+  "receipt": "growth/tiger-wakuko-photo-launch-20261212-receipt.json",
+  "requires": [
+    "Live published guide passes ten widths, canonical/photo/affiliate paths and unit-price boundaries",
+    "Complete Buffer history reconciled against existing receipts immediately before sending",
+    "Maximum one/JST day, rolling 24 hours and URL/product 14 days",
+    "Persist attempt_started before mutation; ambiguous responses are never resent",
+    "sent + externalLink + image assets must be verified"
+  ],
+  "new_article_today": 1
+}
