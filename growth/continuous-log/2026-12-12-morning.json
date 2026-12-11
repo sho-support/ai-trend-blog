@@ -1,0 +1,166 @@
+{
+  "date_jst": "2026-12-12",
+  "period": "morning",
+  "reported_at": "2026/12/12",
+  "status": "article_published_and_x_sent_verified",
+  "notification": "skip_notification",
+  "inherited": {
+    "instructions": "growth/CONTINUOUS_ACQUISITION.md",
+    "pinterest": "growth/pinterest-launch.json",
+    "previous_log": "growth/continuous-log/2026-12-11-evening.json",
+    "previous_receipt": "growth/hitotoe-guide-photo-launch-20261210-receipt.json",
+    "prior_live_ref": "cf24217291506e92f10ec88a3ff97c608f907434"
+  },
+  "editorial": {
+    "new_articles": 1,
+    "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+    "product": "タイガー わく子 PCM-N080 0.8L",
+    "reason": "既存の主要記事は既紹介で14日制限内のものが多いため、暮らしの便利用品から未紹介商品を一次情報で調査。薄い既紹介商品の反復ではなく、朝2人分の用途を具体化。",
+    "contents": [
+      "実商品のブロンドベージュ写真を主役に、購入ボタンを本文前半へ配置",
+      "200mL×2杯/4杯と300mL×3杯の容量計算",
+      "約60秒は140mL・水温/室温23℃、満水目安約4分の区別",
+      "取り外せるフタ、広口、水量窓、置き場所と蒸気・湯もれの注意",
+      "12月12日朝の色別4,980円と送料・配送表示を具体的な確認日・条件付きで記載",
+      "12月11日付の良い声と色の相違の指摘を分け、一部投稿・原因不明と明記",
+      "関連アプレシア記事、ケトル一覧、単価比較ツールへリンク"
+    ],
+    "research": "growth/research/tiger-wakuko-20261212.json",
+    "own_use": false,
+    "fabricated_reviews": false,
+    "seasonal_entry": "12月の温かい飲み物。未確認の初雪・気温・ニュースは作らない。"
+  },
+  "sources": [
+    [
+      "タイガー公式：PCM-N080の仕様・沸とう条件・使用上の注意",
+      "https://www.tiger-corporation.com/ja/jpn/product/kettle-pot/pcm-n/"
+    ],
+    [
+      "タイガー魔法瓶 楽天市場店：色別の注文条件・12月11日付の購入者投稿",
+      "https://item.rakuten.co.jp/tiger-online/pcm-a080/"
+    ]
+  ],
+  "photo": {
+    "rights_record": "growth/tiger-wakuko-photo-rights-20261212.json",
+    "source": "authenticated Rakuten Affiliate item-link builder",
+    "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/tiger-online/cabinet/white_back/imgrc0086330303.jpg?_ex=400x400",
+    "policy_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "alterations": "none",
+    "api_display_permission_used_as_sns_permission": false,
+    "live_x_image_loaded": true
+  },
+  "publication": {
+    "implementation_branch": "improve/purchase-guides-event-photos-20261114",
+    "implementation_commit": "ac6ab6bb36672e4961f46b6ad66f205d78d71293",
+    "host_repository": "sho-support/sho-support.github.io",
+    "host_commit": "d014ff3125ae52c0e48a9ae47db0efc764754f92",
+    "first_run": 48894332917,
+    "first_conclusion": "success",
+    "final_run": 48894587205,
+    "final_conclusion": "success",
+    "artifact_id": 16578543931,
+    "note": "初回の新規グリッド検査の空白分割を是正し、最新feedで同じ固定refを再公開。古いmainテンプレートへの巻き戻しなし。"
+  },
+  "verification": {
+    "compile": "article module and sender passed",
+    "tiger_prepublication_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "tiger_all_ten_passed": true,
+    "public_checks": 38,
+    "unit_calculator": "既存workflowの送料・値引き・同額・個数0・過剰値引き・空欄・幅検査と、送信workflowの公開単価・送料・個数0・リセットが成功",
+    "preexisting_gift_water_ten_passes": "passed",
+    "public_http_canonical_photo_buy_links": "passed",
+    "visual_review": "公開PCブラウザ、320/390pxの成果物スクリーンショット、最終390pxを目視。X本文と実商品写真の読み込みも確認。",
+    "independent_reviewer": false,
+    "qa_not_counted_as_acquisition": true
+  },
+  "workflow_health": {
+    "feed_refresh_run": 48894085131,
+    "feed_refresh_conclusion": "success",
+    "feed_updated_at": "2026-12-12T08:00:34.896710+09:00",
+    "tiger_offer_expires_at": "2026-12-13T07:00:34.896710+09:00",
+    "search_notification_run": 48894499326,
+    "search_notification_conclusion": "success",
+    "search_notification_not_indexing_proof": true
+  },
+  "distribution": {
+    "manifest": "growth/tiger-wakuko-photo-launch-20261212.json",
+    "receipt": "growth/tiger-wakuko-photo-launch-20261212-receipt.json",
+    "workflow": ".github/workflows/monoyori-tiger-wakuko-photo-20261212.yml",
+    "run": 48894722851,
+    "conclusion": "success",
+    "history": "growth/tiger-wakuko-photo-20261212-history.json",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "history_sent_count": 13,
+    "last_previous_sent_at": "2026-12-10T11:09:20.906Z",
+    "history_checked_before_mutation": "2026-12-11T23:06:20.949485+00:00",
+    "daily_guard": "JST当日未投稿・直近24時間なし・当商品/URL14日内重複なしを送信側で確認",
+    "attempt_claim_commit": "09636b1",
+    "result_commit": "e9b2fce",
+    "attempt_saved_before_mutation": true,
+    "no_unconditional_retry": true,
+    "existing_receipts_preserved": true,
+    "sent_count_today": 1,
+    "post": {
+      "id": "6b1c81ef6dc694db6416fd2e",
+      "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+      "status": "sent",
+      "dueAt": "2026-12-11T23:06:23.529Z",
+      "sentAt": "2026-12-11T23:06:24.914Z",
+      "externalLink": "https://twitter.com/monoyori_sale/status/2131526040983912621",
+      "channelId": "6aec855be29c69a1716f545b",
+      "assets": [
+        {
+          "id": null,
+          "mimeType": "image/jpeg"
+        }
+      ]
+    },
+    "public_x_url": "https://x.com/monoyori_sale/status/2131526040983912621",
+    "affiliate_url": "https://a.r10.to/h52DZH",
+    "live_x_body_photo_links_verified": true,
+    "pinterest": {
+      "buffer_total_channels": 2,
+      "pinterest_channels": 0,
+      "posted": false,
+      "connection_request_repeated": false,
+      "metricool_used": false
+    }
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "retailer_clicks": null,
+    "confirmed_reward": null,
+    "note": "未取得。売上0や売上発生、外部クリック増とは判断しない。自己確認を実績に含めない。"
+  },
+  "unresolved": [
+    "外部流入・販売店クリック・確定報酬の実データは未取得。",
+    "PinterestはBuffer未接続のため配信していない。",
+    "メーカー本体重量0.73kgと販売店0.72kgの差は未解決。記事で差を明記し重量の優劣に使わない。"
+  ],
+  "next_actions": [
+    "本日夕方は送信済みreceiptとBuffer履歴を照合し、追加投稿しない。新規記事も本日は追加しない。",
+    "日曜は取得できる検索クリック・訪問・販売店クリック・確定報酬を別々に評価する。",
+    "次の未紹介候補は食品・手土産・飲料と暮らし用品から、具体的な購入理由と許可済み実写真を先に調べる。"
+  ],
+  "constraints": {
+    "new_cost": 0,
+    "paid_ads": false,
+    "gemini_api_restarted": false,
+    "secrets_read_or_displayed": false,
+    "other_accounts_modified": false
+  },
+  "confidence_percent": 99
+}
