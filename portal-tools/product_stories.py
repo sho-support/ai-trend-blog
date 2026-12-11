@@ -98,7 +98,10 @@ for story in STORIES:
         story['sections'].insert(1,('写真の5色は何の味？選んでもらうなら種類別の数も確認','2026年12月11日にメーカーと楽天販売店の26個入り内訳を照合しました。ケーキはオレンジ2個、ミックスベリー3個、キャラメルアップル2個、抹茶ショコラ3個、ニューヨークブラウニー2個の計12個です。写真では5種類を1個ずつ見せています。メーカーは、ベリー系の風味、りんごとアーモンド、宇治抹茶とチョコレート、くるみ入りのブラウニーなど、素材の違いを案内しています。これはメーカー説明の整理で、当サイトの実食評価ではありません。'))
         story['sections'].insert(2,('好きな味を選べる楽しさと、先に配り分ける手間','26個入りのクッキーはショコラ3個、ストロベリー4個、アールグレイ3個、レモン4個。ケーキと各1個ずつを12人へ渡せますが、味の数は均等ではありません。集まりで選んでもらうなら、最初に種類と残り個数が見えるように並べる、という編集上の提案です。全員へ同じ組み合わせを渡す予定なら、この一箱では揃いません。アレルギーがある人には色や味名だけで判断せず、個包装の表示を確認してから渡してください。'))
 
+STORIES.append(dict(slug="tiger-wakuko-pcm-n080-morning-cups",id="rakuten-tiger-online-10003897",published="2026-12-12",updated="2026-12-12",checked="2026年12月12日（メーカー仕様・楽天販売店の色別価格と配送表示、12月11日付の購入者投稿を確認）",title="タイガー わく子0.8L｜朝の2杯を沸かすなら？PCM-N080の容量と手入れ",intro="寒い朝、2人分のお茶を用意したいときに。フタを外して給水・手入れができるタイガー わく子PCM-N080。0.8Lで作れる杯数、約60秒の条件、色と送料を選ぶ買い方を整理します。",sections=[["12月の朝、必要な分だけお湯を用意する","2026年12月12日の買い物メモです。温かい飲み物を2人分用意するなら、200mL×2杯で400mL。0.8Lのわく子は容量上この量を一度に沸かせる候補です。4杯なら800mL、300mLを3杯なら900mLで容量を超えます。実際の給水は本体の水量表示に従ってください。これは容量計算で、当サイトの使用体験ではありません。"],["フタが取れるので、給水と内側の手入れをしやすい","PCM-N080はフタを取り外せる広口タイプ。左右の窓から水量を確認できる点も、置く向きを決める材料になります。本体の幅16.1×奥行21.3cmに加え、給水時に上へフタを外す余裕を確保します。設置時の高さは電源プレート込み約18.5cmです。"],["「約60秒」は満水0.8Lの時間ではない","メーカーの約60秒は約140mL、水温・室温23℃での測定条件です。満水の目安は約4分。冬の冷たい水でも同じ時間になるとは約束できません。消費電力は1300Wで、短時間だから必ず電気代が安いとも言い切れません。速さは条件と合わせて比べましょう。"],["省スチームでも蒸気は出る。転倒時の湯もれもゼロではない","二重構造の本体、給湯ロック、沸とう後の自動停止などを備えます。ただし省スチームは蒸気レスではなく、転倒時にも湯が出る場合があります。安定した場所で使い、使用時は取扱説明書を確認してください。"],["楽天で確認したのは4,980円。色と届け先を選んで確認","12月12日朝、紹介先の楽天市場店ではマットホワイト・ブロンドベージュとも商品代4,980円を確認しました。ブロンドベージュと宮城県の表示では送料無料、12月14日8:00までの注文で最短12月16日お届けという案内でした。これはその時点の選択条件の表示で、読者への到着保証ではありません。離島・一部地域には追加送料の案内もあります。現在の色別在庫・送料・配送予定を購入先で選んでください。ポイントは現金値引きとして差し引いていません。"],["口コミは、使いやすさと色の確認を分けて読む","12月12日に楽天販売ページで確認した12月11日付の投稿には、沸く速さと見た目・使い勝手を評価する声がありました。同日付の別投稿は、使い勝手を否定しない一方、注文写真と届いた色のデザインが違ったと述べています。一部投稿の要約で、全体の頻度や原因はわかりません。購入時は選んだ色名・型番を確認し、届いたら注文内容と照合する、という編集上の提案です。"],["2人の朝のお茶なら候補。一度に大きなマグ3杯なら容量を見直す","400mLで足りる使い方なら0.8Lを候補にし、給水と手入れ、置き場所から絞るのが編集上の提案です。900mL以上を一度に使うなら1.0L・1.2Lも比較しましょう。保温を続けたい、温度を指定したい場合は容量だけで選ばず、必要な機能を持つ別機種を確認します。メーカーと販売店で本体重量の記載に0.01kgの差があり、当記事では重量による優劣をつけていません。"]],sources=[["タイガー公式：PCM-N080の仕様・沸とう条件・使用上の注意","https://www.tiger-corporation.com/ja/jpn/product/kettle-pot/pcm-n/"],["タイガー魔法瓶 楽天市場店：色別の注文条件・12月11日付の購入者投稿","https://item.rakuten.co.jp/tiger-online/pcm-a080/"]]))
+
 SHOPPER_SUMMARIES = {
+ 'tiger-wakuko-pcm-n080-morning-cups': ('朝の2杯を、使う分だけ。タイガー わく子0.8L', '外せるフタと広い口。給水と内側の手入れを重視する人の候補です。200mLなら容量上4杯分。', '写真はブロンドベージュ。色・送料・配送予定を購入先で確認してください。'),
  'hitotoe-cute-selection-for-12-people': ('色と味を選べる焼き菓子を、12人へ2種類ずつ', '26個入りはケーキ12個とクッキー14個。各1個ずつ配るなら、1箱で揃いクッキー2個が残ります。', '箱サイズごとの価格・在庫・送料を購入先で選択。写真はシリーズの紹介用です。'),
  'tfal-aprecia-lock-08l-how-to-choose': ('飲む分だけ沸かしたい人へ、0.8Lのコンパクトなケトル', 'フタを取り外して給水・手入れができるアプレシア ロック。200mLなら容量上4杯分です。', '温度調節・保温はありません。選んだ色の価格と送料・納期を購入先で確認。'),
  'yokumoku-delices-gift': ('シガールと秋冬のクッキー、5種類を選べる40個入り', '個包装なので、職場で一つずつ配る手土産に。20人なら2個ずつの数量です。', '同じ種類を全員に配る用途には、種類別の個数確認が必要です。'),
@@ -112,6 +115,8 @@ SHOPPER_SUMMARIES = {
 HITOTOE_SERVING_PHOTO = 'https://image.rakuten.co.jp/friend-gift/cabinet/renewal/re2024/cute_setumei01.jpg?_ex=400x400'
 
 def story_photo(s, item, copy, eager=False, large=False):
+    if s['slug']=='tiger-wakuko-pcm-n080-morning-cups':
+        return '<img class="product-image" src="https://thumbnail.image.rakuten.co.jp/@0_mall/tiger-online/cabinet/white_back/imgrc0086330303.jpg?_ex=400x400" alt="タイガー わく子 PCM-N080 ブロンドベージュ、販売店の商品写真" width="400" height="400" decoding="async"'+(' fetchpriority="high"' if eager else ' loading="lazy"')+'>'
     if s['slug'] != 'hitotoe-cute-selection-for-12-people':
         return image(item, copy, eager=eager, large=large)
     return ('<img class="product-image" src="'+e(HITOTOE_SERVING_PHOTO,quote=True)
@@ -176,6 +181,8 @@ def build_stories(items,copies,document,write):
             body+='<p><a href="../electric-kettles.html">0.8L・1.2Lの電気ケトルを写真と価格で比較する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：お茶と一緒に出す、ヨックモックの個数と詰め合わせを確認する →</a></p>'
         if s['slug']=='hitotoe-cute-selection-for-12-people':
             body+='<p><a href="../tools/gift-quantity.html">配る人数から総個数・箱数・予算を計算する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：ヨックモック25個・40個入りの個数と包装を比べる →</a></p><p><a href="../items/rakuten-friend-gift-10011115.html">商品写真・4サイズの内訳と販売条件を確認する →</a></p>'
+        if s['slug']=='tiger-wakuko-pcm-n080-morning-cups':
+            body+='<p><a href="tfal-aprecia-lock-08l-how-to-choose.html">関連記事：アプレシア0.8Lと1.2Lの容量・重さを比べる →</a></p><p><a href="../electric-kettles.html">電気ケトルの写真と現在の販売情報を比較する →</a></p>'
         # A live product block supplies the exact seller link and the standard expiry guard.
         body+='<p><a href="../dumbbells.html">4商品の写真・口コミ・価格を比較する →</a></p>' if s['slug']=='adjustable-dumbbells-how-to-choose' else ''
         offer_items=([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x]) if x else []
@@ -183,6 +190,6 @@ def build_stories(items,copies,document,write):
         if len(offer_items)==1:
             offer_cards=offer_cards.replace('<div class="product-grid" id="catalog-grid">','<div class="product-grid" id="catalog-grid" style="grid-template-columns:minmax(0,1fr)">')
         body+='<section><h2>掲載商品の価格・販売条件</h2>'+offer_cards+'</section><p><a href="../">ジャンルからほかの商品を探す →</a></p></article>'
-        write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=(HITOTOE_SERVING_PHOTO if s['slug']=='hitotoe-cute-selection-for-12-people' else x.get('image')) if x else None,config={'mode':'story','kind':x['kind'],'ids':[v['id'] for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x['id']]} if x else None,scripts=('catalog.js',) if x else (),initial={'items':[x],'copies':copies} if x else None,structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s.get('published','2026-11-15'),'dateModified':s.get('updated',s.get('published','2026-11-15')),'author':{'@type':'Organization','name':'モノより'}}]))
+        write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=(HITOTOE_SERVING_PHOTO if s['slug']=='hitotoe-cute-selection-for-12-people' else 'https://thumbnail.image.rakuten.co.jp/@0_mall/tiger-online/cabinet/white_back/imgrc0086330303.jpg?_ex=400x400' if s['slug']=='tiger-wakuko-pcm-n080-morning-cups' else x.get('image')) if x else None,config={'mode':'story','kind':x['kind'],'ids':[v['id'] for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x['id']]} if x else None,scripts=('catalog.js',) if x else (),initial={'items':[x],'copies':copies} if x else None,structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s.get('published','2026-11-15'),'dateModified':s.get('updated',s.get('published','2026-11-15')),'author':{'@type':'Organization','name':'モノより'}}]))
         inventory.append(inventory_entry(path,s))
     return inventory
