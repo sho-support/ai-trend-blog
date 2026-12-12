@@ -1,0 +1,135 @@
+{
+  "date_jst": "2026-12-12",
+  "period": "evening",
+  "reported_at": "2026/12/12",
+  "status": "published_verified",
+  "notification": "skip_notification",
+  "inherited": {
+    "instructions": "growth/CONTINUOUS_ACQUISITION.md",
+    "pinterest": "growth/pinterest-launch.json",
+    "morning_log": "growth/continuous-log/2026-12-12-morning.json",
+    "receipt": "growth/tiger-wakuko-photo-launch-20261212-receipt.json",
+    "prior_live_ref": "ac6ab6bb36672e4961f46b6ad66f205d78d71293"
+  },
+  "work": {
+    "new_articles_this_execution": 0,
+    "new_articles_today": 1,
+    "new_posts_this_execution": 0,
+    "new_posts_today": 1,
+    "change": "既存アプレシア記事に、本体二重構造を重視する読者向けのタイガー わく子0.8L記事リンクを追加。タイガーからアプレシアへの既存リンクと合わせ、比較できる双方向導線にした。既存の価格・口コミ確認日は書き換えていない。",
+    "from": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+    "to": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+    "context": "アプレシアは今回の公開feedに当該販売店の有効offerがなく、既存の販売情報未確認表示・ケトル一覧への代替導線が機能。売り切れとは断定せず、古い価格を復活させない。"
+  },
+  "sources": [
+    {
+      "url": "https://www.tiger-corporation.com/ja/jpn/product/kettle-pot/pcm-n/",
+      "checked": "2026-12-12",
+      "finding": "本体二重構造のメーカー表示を確認"
+    },
+    {
+      "url": "https://www.t-fal.co.jp/kettle/products/aprecia-lock-7211419314/",
+      "checked": "2026-12-12",
+      "finding": "熱くなりにくい2重構造ボディは×という仕様表を確認"
+    }
+  ],
+  "publication": {
+    "implementation_commit": "8ab224ac2e9de5b6a8d753af57934265bb97aac1",
+    "implementation_branch": "improve/purchase-guides-event-photos-20261114",
+    "host_commit": "814d01f78a7c03343c3bb0706a54ba318a9001b8",
+    "run": 48965958336,
+    "conclusion": "success",
+    "artifact_id": 16613342386,
+    "previous_checks_retained": true,
+    "old_main_template_restored": false
+  },
+  "verification": {
+    "public_http_canonical_images_purchase_paths": "existing full publication workflow passed",
+    "prepublication": "既存のカテゴリ、単価計算、手土産・炭酸水・タイガー各10画面幅の検査を保持して成功",
+    "public_browser": {
+      "tfal_canonical_correct": true,
+      "new_related_link_present": true,
+      "target_canonical_correct": true,
+      "tiger_product_photo_loaded": true,
+      "tiger_purchase_link_present": true,
+      "reciprocal_link_present": true,
+      "page_overflow": false
+    },
+    "unit_calculator_live": {
+      "default": "B 55円、A 60円",
+      "shipping300": "Aが1.25円安い",
+      "discount600": "Bが11.25円安い",
+      "zero_count": "比較不可",
+      "excessive_discount": "比較不可",
+      "shipping240_no_discount": "同額",
+      "empty_price": "比較不可",
+      "reset": "入力値2640/0/0/48、B55.00円へ復帰を確定表示で確認"
+    },
+    "independent_reviewer": false,
+    "qa_not_acquisition": true
+  },
+  "workflow_health": {
+    "existing_feed_refresh_run": 48919198567,
+    "feed_refresh_conclusion": "success",
+    "listing_run": 48961377130,
+    "listing_conclusion": "success",
+    "search_notification_run": 48961411442,
+    "search_notification_conclusion": "success",
+    "previous_scheduled_live_run": 48922479847,
+    "previous_live_conclusion": "success",
+    "feed_updated_at": "2026-12-12T11:26:46.649405+09:00",
+    "tiger_offer_expires_at": "2026-12-13T10:26:46.649405+09:00",
+    "offer_count": 1169,
+    "indexing_claim": false
+  },
+  "distribution": {
+    "read_only_check_run": 48965907310,
+    "check_conclusion": "success",
+    "checked_at": "2026-12-12T10:57:36.645309+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "latest_sent_at": "2026-12-11T23:06:24.914Z",
+    "hours_since_last_sent": 11.853,
+    "posted_today_jst": true,
+    "last_post_id": "6b1c81ef6dc694db6416fd2e",
+    "status": "sent",
+    "image_assets": 1,
+    "public_x_url": "https://x.com/monoyori_sale/status/2131526040983912621",
+    "additional_send": false,
+    "reason": "朝08:06 JSTに本日1件送信済みで、最新照合でも直近24時間内。追加送信なし。",
+    "receipts_preserved": true,
+    "pinterest": {
+      "checked_at": "2026-12-12T10:57:36.644998+00:00",
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "sent": false,
+      "connection_request_repeated": false,
+      "metricool_used": false
+    }
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "retailer_clicks": null,
+    "confirmed_reward": null,
+    "note": "今回未取得。0や増加・報酬発生とは扱わない。API送信成功と購買反応は別。"
+  },
+  "unresolved": [
+    "PinterestはBuffer未接続。",
+    "外部クリック・訪問・確定報酬の実データは今回未取得。",
+    "アプレシアの当該販売店offerがfeedにない理由は未確認。売り切れとは扱わない。"
+  ],
+  "next_actions": [
+    "日曜は取得可能な実データを検索・訪問・販売店クリック・確定報酬に分けて評価し、週次要約へまとめる。",
+    "次の配信日は新候補の販売条件と実商品写真の権利、公開品質、Buffer履歴を確認してから1回送信する。",
+    "朝のタイガーreceiptは保持し、同じキャンペーンを再送しない。"
+  ],
+  "constraints": {
+    "new_cost": 0,
+    "paid_ads": false,
+    "gemini_api_restarted": false,
+    "secrets_read_or_displayed": false,
+    "other_customer_accounts_modified": false
+  },
+  "confidence_percent": 99
+}
