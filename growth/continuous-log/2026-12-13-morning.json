@@ -1,0 +1,326 @@
+{
+  "date_jst": "2026-12-13",
+  "run": "morning_weekly_actual_revenue_review",
+  "checked_at_utc": "2026-12-12 23:06:25 UTC",
+  "instructions_and_pinterest_read": true,
+  "inherited": "growth/continuous-log/2026-12-12-evening.json",
+  "weekly_period_jst": {
+    "start": "2026-12-07",
+    "end": "2026-12-13 morning"
+  },
+  "source": {
+    "branch": "improve/purchase-guides-event-photos-20261114",
+    "authoritative_host_workflow": "sho-support/sho-support.github.io main:.github/workflows/monoyori-live.yml",
+    "last_successfully_deployed_ref": "8ab224ac2e9de5b6a8d753af57934265bb97aac1",
+    "last_successful_run": 48965958336,
+    "pending_ref": "45eabae3a0e2b9e502284dd3bb637ea937603abf",
+    "host_pin_commit": "119136e581faebcdb3b5cfc9416753791b3dfe04",
+    "old_main_template_restored": false
+  },
+  "weekly_delivery": {
+    "new_articles": [
+      {
+        "date": "2026-12-12",
+        "product": "Tiger wakuko PCM-N080 0.8L",
+        "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "merchant_short_url": "https://a.r10.to/h52DZH"
+      }
+    ],
+    "substantial_existing_article_improvements": [
+      {
+        "date": "2026-12-07",
+        "product": "OZA SODA",
+        "details": "Updated current merchant conditions and shipping-inclusive unit-cost examples."
+      },
+      {
+        "date": "2026-12-09",
+        "product": "Hitotoe Cute Selection",
+        "details": "Compared 11/23/26/36-piece boxes for twelve people and separated official product prices from retailer conditions."
+      },
+      {
+        "date": "2026-12-11",
+        "product": "Hitotoe and OZA",
+        "details": "Five-cake photo with accurate contents caption, mobile comparison-table layout, and removal of ended OZA sale claim."
+      }
+    ],
+    "photo_posts": [
+      {
+        "status": "sent",
+        "sent_at": "2026-12-11T23:06:24.914Z",
+        "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+        "image_assets": 1
+      },
+      {
+        "status": "sent",
+        "sent_at": "2026-12-10T11:09:20.906Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+        "image_assets": 1
+      },
+      {
+        "status": "sent",
+        "sent_at": "2026-12-07T22:58:39.361Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130074536737382477",
+        "image_assets": 1
+      }
+    ],
+    "posts_verified_against_live_buffer": true,
+    "counts": {
+      "new_articles": 1,
+      "photo_x_posts": 3
+    },
+    "not_claimed": "Did not meet three new weekday articles; substantive updates are not counted as new articles. Sent/image status is not proof of purchase intent or sales."
+  },
+  "metrics": {
+    "rakuten_account_daily_generated": {
+      "source_url": "https://affiliate.rakuten.co.jp/report",
+      "method": "Read existing authenticated Rakuten affiliate report UI; no credentials obtained, no download or purchase",
+      "scope": "Entire displayed affiliate account, all its placements; not verified Monoyori website traffic, not unique external visitors",
+      "rows": [
+        {
+          "date_jst": "2026-12-01",
+          "clicks": 3,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-02",
+          "clicks": 4,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-03",
+          "clicks": 2,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-04",
+          "clicks": 3,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-05",
+          "clicks": 4,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-06",
+          "clicks": 0,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-07",
+          "clicks": 2,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-08",
+          "clicks": 1,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-09",
+          "clicks": 2,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-10",
+          "clicks": 3,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-11",
+          "clicks": 0,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        },
+        {
+          "date_jst": "2026-12-12",
+          "clicks": 3,
+          "generated_sales_count": 0,
+          "generated_sales_yen": 0,
+          "generated_commission_yen": 0
+        }
+      ],
+      "december_displayed_total_clicks": 27,
+      "current_six_days": {
+        "start": "2026-12-07",
+        "end": "2026-12-12",
+        "clicks": 11,
+        "generated_sales_count": 0,
+        "generated_commission_yen": 0
+      },
+      "prior_equal_six_days": {
+        "start": "2026-12-01",
+        "end": "2026-12-06",
+        "clicks": 16,
+        "generated_sales_count": 0,
+        "generated_commission_yen": 0
+      },
+      "limitations": [
+        "December12 figures may update until following noon; provisional comparison.",
+        "No source/page/campaign split was available; own QA or direct social clicks may be included.",
+        "No conversion rate for Monoyori external traffic or revenue causation inferred."
+      ]
+    },
+    "rakuten_confirmed": {
+      "source_url": "https://affiliate.rakuten.co.jp/report/reward?reward_type=fixed&date=2026-01",
+      "method": "Read confirmed-results tab for year2026/Rakuten Ichiba",
+      "scope": "Account-level already-confirmed annual results",
+      "confirmed_sales_yen": 0,
+      "confirmed_commission_yen": 0,
+      "weekly_confirmed_commission_yen": null,
+      "not_claimed": "Annual confirmed zero does not establish that Dec7-12 commissions have settled or future dates will remain zero."
+    },
+    "search_clicks": {
+      "value": null,
+      "status": "GSC Wizard list_sites once returned payment_required/subscription_required; direct Search Console route showed public Start now page. No subscription, repeated retry or auth request."
+    },
+    "visits": {
+      "value": null,
+      "status": "No actual GA4 received-report values obtained; tag presence not treated as visits."
+    },
+    "monoyori_external_merchant_clicks": {
+      "value": null,
+      "status": "No page-level received click-event data or separation of self checks from real external traffic."
+    }
+  },
+  "workflows": {
+    "buffer": {
+      "run": 49037339253,
+      "status": "success",
+      "checked_at": "2026-12-12T22:58:05.468188+00:00",
+      "history_complete": true,
+      "receipt_reconciled": true
+    },
+    "feed": {
+      "run": 49037507403,
+      "status": "success",
+      "updated_at": "2026-12-13T07:59:57.549239+09:00",
+      "items": 1167,
+      "expiry_locally_extended": false,
+      "tfal_exact_merchant_present": false,
+      "tiger_current_price_yen": 4980,
+      "tiger_expires_at": "2026-12-14T06:59:57.549239+09:00",
+      "public_refresh": false
+    },
+    "publication": {
+      "run": 49037824071,
+      "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/49037824071",
+      "result": "failure",
+      "failed_step": "Verify API credentials and require a new, isolated Worker",
+      "error": "Cloudflare account check HTTP 401",
+      "stage": "Before build, render checks and deployment; no Worker mutation",
+      "cause": "Existing authentication rejected; expiry/revocation/other exact cause unknown",
+      "last_known_success": 48965958336,
+      "secret_values_read_or_printed": false
+    }
+  },
+  "implemented_but_unpublished": {
+    "file": "portal-tools/product_stories.py",
+    "commit": "45eabae3a0e2b9e502284dd3bb637ea937603abf",
+    "behavior": "When exact Tfal merchant offer is missing but fresh Tiger0.8L exists, put a clearly labelled different-product alternative link at the early unavailable notice. Preserve Tfal specifications; do not use Tiger photo/reviews as Tfal or restore stale Tfal offer.",
+    "host_check": "Require current-alternative link in unavailable Tfal state during existing ten-width check.",
+    "verification": {
+      "python_syntax": "passed",
+      "new_build_render_and_mobile_checks": "not_run_publication_authentication_failed",
+      "published": false
+    }
+  },
+  "live_verification": {
+    "qa_query": "?qa=1",
+    "browser": {
+      "tfal": "Unavailable notice and category link displayed; no stale cover/purchase block. Existing bottom Tiger related link exists; NEW early link not yet deployed.",
+      "tiger": {
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "cover_loaded": true,
+        "purchase_links_in_lead": 1,
+        "viewport_width": 1363,
+        "horizontal_overflow": false
+      },
+      "story_hub": {
+        "cards": 7,
+        "existing_images_loaded": 5,
+        "unavailable_no_photo": [
+          "Tfal",
+          "tent"
+        ],
+        "horizontal_overflow": false
+      },
+      "products": {
+        "story_links": 7,
+        "purchase_links": 3,
+        "unit_price_link": true,
+        "horizontal_overflow": false
+      },
+      "unit_calculator": {
+        "initial_a": "60.00",
+        "initial_b": "55.00",
+        "input": {
+          "price": 2370,
+          "shipping": 300,
+          "discount": 100,
+          "count": 48
+        },
+        "total": 2570,
+        "unit_display": "53.54",
+        "difference_display": "1.46",
+        "zero_count": "rejected_with_validation",
+        "reset": "passed"
+      }
+    },
+    "direct_http_checker": "Five public qa URLs returned403 to terminal HTTP client while same URLs rendered in browser; HTTP200 not independently established this run. No inference of site outage/bot block.",
+    "mobile": "No new PC/mobile publication pipeline verification passed this run; failed before those checks. Previous successful publication retained."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "new_article_this_run": 0,
+    "reason": "Sunday measurement/improvement. At07:58JST last post was23.861h ago; this is time-specific, not all-day prohibition. No X mutation or receipt deletion.",
+    "latest_sent_at": "2026-12-11T23:06:24.914Z",
+    "unconditional_retry": false
+  },
+  "pinterest": {
+    "checked_at": "2026-12-12T22:58:05.467920+00:00",
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "posted": false,
+    "metricool_registration_requested": false,
+    "repeated_connection_request": false
+  },
+  "unresolved": [
+    "Cloudflare authentication401 blocks deployment and live feed refresh; valid fresh feed in GitHub is not reflected publicly.",
+    "Published older offer expiries remain bounded; freshness guards may hide offers after their original expiry. Do not extend locally.",
+    "Actual Monoyori external search/visit/merchant-click metrics remain unavailable; account-wide11 clicks cannot substitute.",
+    "Exact Tfal merchant offer absent from fresh API; not established as sold out.",
+    "Pinterest has no verified real channel/board."
+  ],
+  "next_actions": [
+    "Restore existing Cloudflare authentication in customer-hosting-preview without exposing secret values; then publish pending pin through existing workflow and complete calculator/ten-width/public checks.",
+    "After successful publication verify current feed, early Tfal-to-Tiger path, correct photos/canonical/buy links on PC/mobile.",
+    "Monday research or materially improve one purchase guide with two primary sources; retain concrete product photo and conditions. No generic diagram counted as product promotion.",
+    "Continue account report comparison with source separation where actually available; never substitute QA/tag/sitemap notifications for external results."
+  ],
+  "weekly_user_summary_sent": true,
+  "major_authentication_issue_first_notified_jst": "2026-12-13",
+  "repeat_same_auth_request_daily": false,
+  "confidence_percent": 99
+}
