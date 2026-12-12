@@ -178,7 +178,7 @@ def build_stories(items,copies,document,write):
         if s['slug']=='yokumoku-delices-gift':
             body+='<p class="story-detail-link"><a href="../tools/gift-quantity.html">何箱必要？人数・個数・送料込み予算を計算する →</a></p><p><a href="sparkling-water-case-cost.html">関連記事：飲料の箱買いも、送料込み単価と使い切る量で比べる →</a></p>'
         if s['slug']=='tfal-aprecia-lock-08l-how-to-choose':
-            body+='<p><a href="../electric-kettles.html">0.8L・1.2Lの電気ケトルを写真と価格で比較する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：お茶と一緒に出す、ヨックモックの個数と詰め合わせを確認する →</a></p>'
+            body+='<p><a href="../electric-kettles.html">0.8L・1.2Lの電気ケトルを写真と価格で比較する →</a></p><p><a href="tiger-wakuko-pcm-n080-morning-cups.html">本体二重構造を重視するなら：タイガー わく子0.8Lの仕様と購入条件を見る →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：お茶と一緒に出す、ヨックモックの個数と詰め合わせを確認する →</a></p>'
         if s['slug']=='hitotoe-cute-selection-for-12-people':
             body+='<p><a href="../tools/gift-quantity.html">配る人数から総個数・箱数・予算を計算する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：ヨックモック25個・40個入りの個数と包装を比べる →</a></p><p><a href="../items/rakuten-friend-gift-10011115.html">商品写真・4サイズの内訳と販売条件を確認する →</a></p>'
         if s['slug']=='tiger-wakuko-pcm-n080-morning-cups':
