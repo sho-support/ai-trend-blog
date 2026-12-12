@@ -153,6 +153,8 @@ def build_stories(items,copies,document,write):
             if s['slug'] in alternatives:
                 href,label=alternatives[s['slug']]
                 body+='<p><a class="text-link" href="'+e(href,quote=True)+'">'+e(label)+'</a></p>'
+            if s['slug']=='tfal-aprecia-lock-08l-how-to-choose' and 'rakuten-tiger-online-10003897' in by_id:
+                body+='<p><a class="text-link" data-current-kettle-alternative href="tiger-wakuko-pcm-n080-morning-cups.html">同じ0.8Lで選び直す：タイガー わく子の写真・価格・購入先を見る →</a></p><p class="small-text">別の商品です。本体二重構造や給湯ロックを重視する人向けの比較候補。温度調節・保温はありません。メーカー仕様と購入条件はリンク先で確認できます。</p>'
             body+='</section>'
         body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
         if s['slug']=='sparkling-water-case-cost':
