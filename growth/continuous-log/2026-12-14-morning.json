@@ -1,0 +1,292 @@
+{
+  "date_jst": "2026-12-14",
+  "run": "morning_yokumoku_yearend_buying_guide_improvement",
+  "inherited": "growth/continuous-log/2026-12-13-evening.json",
+  "instructions_and_pinterest_read": true,
+  "source_before": "a9ac3367c695948200f052ef106a417db06b788d",
+  "pending_source_ref": "3b08e00a01d64932271a68f230b78ab5135e9615",
+  "host_pin_commit": "dc706d0ef3a2bbdcbf73179be5855ae8a1e4a8cc",
+  "last_known_live_ref": "8ab224ac2e9de5b6a8d753af57934265bb97aac1",
+  "source_branch": "improve/purchase-guides-event-photos-20261114",
+  "old_main_restored": false,
+  "editorial": {
+    "kind": "substantial_existing_article_update",
+    "new_article_count": 0,
+    "target": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+    "product": "Yokumoku Cinq Delices 5kinds40pieces; compare Petit Cinq Delices25pieces",
+    "sources": [
+      {
+        "url": "https://yokumoku.co.jp/products/1010011309110",
+        "checked_jst": "2026-12-14",
+        "primary": true,
+        "facts": "3672yen40pieces; six Cigars; product dimensions283x205x58mm/864g; Christmas wrapping unavailable; earliest arrival undetermined in retrieved non-postcode page; expiry40days after shipment; official direct-store conditions."
+      },
+      {
+        "url": "https://yokumoku.co.jp/products/1010011309100",
+        "checked_jst": "2026-12-14",
+        "primary": true,
+        "facts": "2700yen25pieces; four Cigars; product dimensions221x183x58mm/573g; no Christmas paper."
+      },
+      {
+        "url": "https://item.rakuten.co.jp/yokumoku/1010011309010/",
+        "checked_jst": "2026-12-14",
+        "primary": true,
+        "facts": "Exact40piece product; Hokkaido/Kyushu/Okinawa excluded from free shipping; no Christmas paper. No delivery promise inferred."
+      },
+      {
+        "url": "https://yokumoku.co.jp/blogs/news/ec_261102_yearend",
+        "published": "2026-11-02",
+        "checked_jst": "2026-12-14",
+        "primary": true,
+        "facts": "Official direct online shop year-end schedule; payment-inclusive completion byDec28 12:59 may selectDec31 delivery for applicable goods; ordersDec28 13:00-Dec30 12:59 earliest selectableJan6; exceptions and delays apply. Not Rakuten/Christmas delivery deadline."
+      }
+    ],
+    "implemented": [
+      "Seasonal lead uses dated verified year-end delivery news, with channel scope and exceptions.",
+      "Compare product subtotal, box count and leftovers for12,13,20,25people receiving2pieces each; explain why lower unit price need not mean lower subtotal.",
+      "Compare can/product weight and dimensions including291g difference; no fabricated hands-on measurement.",
+      "Refresh official price/specification check date while retaining Nov30 buyer-review confirmation date; do not claim reviews reread.",
+      "Keep existing exact40piece photo and affiliate buying path, sources, related articles, quantity/unit tools.",
+      "Remove repeated paragraphs; add mobile horizontal-scroll instruction, cell spacing and row separators."
+    ],
+    "arithmetic_basis": {
+      "small_box": {
+        "pieces": 25,
+        "price_yen": 2700
+      },
+      "large_box": {
+        "pieces": 40,
+        "price_yen": 3672
+      },
+      "per_person": 2,
+      "same_size_boxes_only": true,
+      "shipping_bags_coupons_excluded": true,
+      "not_rakuten_order_quote": true
+    },
+    "cases": [
+      {
+        "people": 12,
+        "required": 24,
+        "small": {
+          "boxes": 1,
+          "subtotal": 2700,
+          "leftover": 1
+        },
+        "large": {
+          "boxes": 1,
+          "subtotal": 3672,
+          "leftover": 16
+        }
+      },
+      {
+        "people": 13,
+        "required": 26,
+        "small": {
+          "boxes": 2,
+          "subtotal": 5400,
+          "leftover": 24
+        },
+        "large": {
+          "boxes": 1,
+          "subtotal": 3672,
+          "leftover": 14
+        }
+      },
+      {
+        "people": 20,
+        "required": 40,
+        "small": {
+          "boxes": 2,
+          "subtotal": 5400,
+          "leftover": 10
+        },
+        "large": {
+          "boxes": 1,
+          "subtotal": 3672,
+          "leftover": 0
+        }
+      },
+      {
+        "people": 25,
+        "required": 50,
+        "small": {
+          "boxes": 2,
+          "subtotal": 5400,
+          "leftover": 0
+        },
+        "large": {
+          "boxes": 2,
+          "subtotal": 7344,
+          "leftover": 30
+        }
+      }
+    ],
+    "photo_rights": "Existing retailer/API website photo retained for identical40piece offer; no new social reuse authorization inferred or photo alteration.",
+    "review_confirmation": "2026-11-30 retained; not refreshed or invented",
+    "unit_price_basis": "25piece108.00yen;40piece91.80yen; neither includes shipping."
+  },
+  "distribution": {
+    "sent_this_run": 0,
+    "buffer_check_run": 49175581624,
+    "history_checked_at": "2026-12-13T22:57:03.112915+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "last_sent_at": "2026-12-11T23:06:24.914Z",
+    "hours_since_last_sent": 47.844,
+    "cooldown_active": false,
+    "posted_today_jst": false,
+    "reason": "Monday editorial improvement; updated public article not verified. Not a full-day prohibition carried from old cooldown. Yokumoku last introducedDec5, so this URL is not eligible beforeDec19 and must have real new content.",
+    "yokumoku_earliest_reintroduction_jst": "2026-12-19T08:11:59.200+09:00",
+    "receipts_deleted": false,
+    "latest_receipt_verified": "growth/tiger-wakuko-photo-launch-20261212-receipt.json;status sent/externalLink/image/jpeg"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-13T22:57:03.112689+00:00",
+    "method": "existing_buffer_api_read_only",
+    "product_x_identity_verified": true,
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "pinterest_available": false,
+    "account_registration_history": "unknown",
+    "mutation_performed": false,
+    "posted": false,
+    "metricool_used": false,
+    "repeated_connection_request": false
+  },
+  "auth_diagnostics": {
+    "run": 49176018231,
+    "read_only": true,
+    "user_token_verify_http": 200,
+    "user_token_status": "expired",
+    "account_token_verify_http": 401,
+    "account_token_error_codes": [
+      1000
+    ],
+    "secret_values_or_ids_logged": false,
+    "token_created_or_modified": false,
+    "conclusion": "Existing Cloudflare user API token is expired, explaining authentication refusal.",
+    "official_docs": [
+      "https://developers.cloudflare.com/fundamentals/api/get-started/token-formats/",
+      "https://developers.cloudflare.com/api/accounts/tokens/methods/verify/"
+    ],
+    "evidence": [
+      "2026-12-13T23:02:44.5866731Z PASS ten Yokumoku year-end buying-guide rendering passes",
+      "2026-12-13T23:03:12.9390151Z PASS 30 fresh/expired/restored story-offer cases and 10 Tfal recovery widths",
+      "2026-12-13T23:03:13.3151535Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-13T23:03:13.4462042Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-13T23:03:13.4465223Z Error: Cloudflare account check HTTP 401"
+    ]
+  },
+  "metrics": {
+    "new_actual_reports_read": false,
+    "search_clicks": null,
+    "received_visits": null,
+    "actual_external_merchant_clicks": null,
+    "confirmed_commission_this_run": null,
+    "not_claimed": "No new traffic or sales growth. Prior account-wide affiliate totals are not site-specific conversion evidence."
+  },
+  "constraints": {
+    "paid_services_started": false,
+    "ads": false,
+    "gemini_resumed": false,
+    "other_customer_sites_or_accounts_changed": false,
+    "secrets_retrieved_or_displayed": false
+  },
+  "unresolved": [
+    "Existing Cloudflare user token expired; website update and public verification require existing authentication restored.",
+    "Current public response and PC/mobile appearance not verified in this run; prior browser URL-policy denial not bypassed.",
+    "Pinterest still has zero verified channels/boards.",
+    "Actual site-specific acquisition and settled revenue measurements remain unavailable."
+  ],
+  "next_action": "After existing authentication works, publish the current fixed source with all safety and public checks. Do not resend old campaigns. Resume article/social work with original expiry, 14day URL gap and fresh API/receipt reconciliation.",
+  "confidence_percent": 99,
+  "completed_at_utc": "2026-12-13 23:07:28 UTC",
+  "verification": {
+    "python_syntax": "passed",
+    "arithmetic": "12/13/20/25people checked independently against ceiling division and official subtotals",
+    "final_prepublication_run": 49176170508,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/49176170508",
+    "result": "all prepublication checks passed",
+    "yokumoku_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "photo_and_purchase": "10widths passed with real exact40piece product photo,1lead affiliate link,4table rows,source/news scope,quantity-tool link,no document overflow",
+    "calculator": "shipping,coupon,equality,zero price/quantity,excessive discount,empty input and320/390/1440widths passed; gift quantity also passed",
+    "prior_guides": "Hitotoe/OZA/Tiger10widths each passed",
+    "expiry": "30fresh/expired/restored guide cases plus10Tfal recovery widths passed",
+    "artifact_id": 16702072462,
+    "artifact_json_checked": {
+      "yokumoku_cases": 10,
+      "expiry_recovery_cases": 40,
+      "all_passed": true
+    },
+    "visual_review": {
+      "independent_reviewer": false,
+      "first_pass_widths": [
+        390,
+        1440
+      ],
+      "finding": "Needed mobile scroll instruction, more table cell spacing and removal of duplicate paragraphs; corrected and automated checks restarted.",
+      "final_review_widths": [
+        390
+      ],
+      "result": "Real product photo precedes current exact purchase block; date and source caveats separated; comparison cells and horizontal-scroll instruction readable. No independent human or purchase-intent evaluation claimed."
+    },
+    "evidence": [
+      "2026-12-13T23:04:23.9501459Z PASS unit cost: shipping, coupon, equality, zero price, zero count, excessive discount, empty value and 3 viewport widths",
+      "2026-12-13T23:04:32.4469003Z PASS ten gift-article rendering passes",
+      "2026-12-13T23:04:40.5020686Z PASS ten refreshed water-guide rendering passes",
+      "2026-12-13T23:04:48.4762924Z PASS ten Tiger article rendering passes",
+      "2026-12-13T23:04:57.2784201Z PASS ten Yokumoku year-end buying-guide rendering passes",
+      "2026-12-13T23:05:26.2597127Z PASS 30 fresh/expired/restored story-offer cases and 10 Tfal recovery widths",
+      "2026-12-13T23:05:26.8516839Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-13T23:05:26.9658780Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-13T23:05:26.9662381Z Error: Cloudflare account check HTTP 401",
+      "2026-12-13T23:05:26.9705967Z ##[error]Process completed with exit code 1."
+    ]
+  },
+  "feed": {
+    "run": 49175782498,
+    "result": "success",
+    "updated_at": "2026-12-14T07:58:55.848517+09:00",
+    "items": 1166,
+    "yokumoku_price_yen": 3672,
+    "yokumoku_expires_at": "2026-12-15T06:58:55.848517+09:00",
+    "local_expiry_extension": false,
+    "worker_feed_refreshed": false
+  },
+  "publication": {
+    "attempted": true,
+    "result": "blocked",
+    "final_run": 49176170508,
+    "failed_step": "Verify API credentials and require a new, isolated Worker",
+    "error": "Cloudflare account check HTTP401",
+    "root_cause": "Existing user API token confirmed expired",
+    "deployed_this_run": false,
+    "public_http200_canonical_purchase_pc_mobile": "not_run_deployment_blocked",
+    "source_ref": "3b08e00a01d64932271a68f230b78ab5135e9615"
+  },
+  "automation": {
+    "status": "paused",
+    "reason": "Confirmed persistent expired publishing credential blocks completion of live publication, postpublication checks and validated new distribution; remaining prepared work cannot be completed autonomously without restored existing authentication.",
+    "changed_only_current_acquisition_task": true,
+    "other_tasks_changed": false,
+    "github_feed_and_publication_schedules_disabled": false,
+    "reactivation": "Restore existing credential through its secure settings, publish/verify pending source, then re-enable this acquisition task. No new schedule created."
+  },
+  "notification": {
+    "send": true,
+    "reason": "New definitive diagnosis of expired token and task pause; not a duplicate generic401 notice.",
+    "repeat_pinterest_request": false,
+    "secret_value_requested": false
+  }
+}
