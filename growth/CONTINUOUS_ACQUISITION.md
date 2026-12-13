@@ -98,3 +98,5 @@
 
 ### 2026-12-14 認証診断の確定結果
 - 08:03 JST、公開workflow49176018231で user/tokens/verify が HTTP200・token_status=expired を返した。公開停止の原因は既存ユーザーAPIトークンの期限切れと確認。account token確認は401・code1000で、ユーザートークンのexpired結果を優先する。秘密値・token id・生の応答は記録していない。既存GitHub Actions environment customer-hosting-preview の認証復旧が必要。新しい認証値をチャットへ求めず、作成・更新を勝手に実行しない。同じ期限切れの通知・依頼は繰り返さない。
+
+- 2026年12月14日朝、トークン期限切れが確定し、公開・公開後検証・検証済み新稿の配信を自律的に完了できないため、この継続作業の定期タスクを一時停止した。GitHub側の既存feed/publicationスケジュールを停止・削除したわけではない。成果物とreceiptは保持。既存認証の復旧後、最新固定refの公開・HTTP200/canonical/写真/購入導線/PCスマホ確認を完了し、この定期タスクを再開する。新しい認証値をチャットで要求しない。
