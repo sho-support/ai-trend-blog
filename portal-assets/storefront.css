@@ -84,3 +84,9 @@ body{letter-spacing:.02em;background:radial-gradient(ellipse at 90% 0,#eeeee0 0,
 
 /* Long recovery links must wrap on narrow shopping guides. */
 .product-story .text-link{white-space:normal;overflow-wrap:anywhere}
+
+/* Keep the gift quantity comparison readable, including its scrollable mobile view. */
+.yokumoku-quantity-examples table{width:100%;border-collapse:collapse;text-align:left}
+.yokumoku-quantity-examples caption{text-align:left;padding:0 0 10px;color:var(--muted)}
+.yokumoku-quantity-examples th,.yokumoku-quantity-examples td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.yokumoku-quantity-examples thead{background:#fff}
