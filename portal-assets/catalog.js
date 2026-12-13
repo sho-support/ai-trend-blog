@@ -108,6 +108,32 @@
       if(status)status.textContent=rows.length?'':failed?'商品を読み込めませんでした。':'現在掲載できる商品はありません。';
       return;
     }
+    if(config.mode==='story'){
+      const lead=document.querySelector('.story-purchase');
+      const cover=document.querySelector('.story-cover');
+      const link=lead?.querySelector('a[data-buy]');
+      const item=rows.find(x=>x.id===link?.dataset.buy);
+      let notice=document.getElementById('story-offer-unavailable');
+      if(lead){
+        lead.hidden=!item;
+        if(cover)cover.hidden=!item;
+        if(!item&&!notice){
+          notice=document.createElement('section');
+          notice.id='story-offer-unavailable';
+          notice.className='story-unavailable';
+          notice.setAttribute('aria-live','polite');
+          const categoryURL=new URL(categories.find(c=>c.key===config.kind)?.file||'./',productBase);
+          notice.innerHTML='<h2>現在の販売情報を確認できません</h2><p>価格情報の有効期限が切れたか、現在の情報を取得できていません。売り切れを意味するものではありません。商品の仕様・比較記事は引き続き読めます。</p><p><a class="text-link" href="'+esc(categoryURL.href)+'">このジャンルの現在の掲載商品を確認する →</a></p>';
+          lead.after(notice);
+        }
+        if(notice)notice.hidden=!!item;
+        if(item){
+          link.href=item.url;
+          const price=lead.querySelector('[data-story-offer-price]');
+          if(price&&price.dataset.storyOfferPrice==='exact')price.textContent=priceText(item,copyFor(item));
+        }
+      }
+    }
     if(config.mode==='category'||config.mode==='search'||config.mode==='story'){
       const grid=document.getElementById('catalog-grid'),status=document.getElementById('catalog-status');
       if(config.mode==='search'&&!completeFeed&&!failed)return;
