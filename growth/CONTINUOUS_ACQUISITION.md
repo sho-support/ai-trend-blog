@@ -95,3 +95,6 @@
 - 公式通販の12月28日12:59／13:00の境目は、クリスマス到着や楽天の締切の保証に転用しない。長い比較表には横スクロール案内・セル余白・行区切りを付け、重複していた説明を整理。
 - 公開待ちの固定refは3b08e00a01d64932271a68f230b78ab5135e9615。昨夜の期限切れ保護等を含む差分を保持。最終公開結果・検査は growth/continuous-log/2026-12-14-morning.json を参照。
 - 認証拒否時には既存Actions秘密値を使う読み取り専用のCloudflare token verifyでHTTP状態・active/disabled/expired等の状態・数値エラーコードのみを記録。秘密値・token id・生の応答は表示しない。作成・更新・権限追加・無効化等は行わず、従来の対象Worker確認とデプロイ前停止を保持。
+
+### 2026-12-14 認証診断の確定結果
+- 08:03 JST、公開workflow49176018231で user/tokens/verify が HTTP200・token_status=expired を返した。公開停止の原因は既存ユーザーAPIトークンの期限切れと確認。account token確認は401・code1000で、ユーザートークンのexpired結果を優先する。秘密値・token id・生の応答は記録していない。既存GitHub Actions environment customer-hosting-preview の認証復旧が必要。新しい認証値をチャットへ求めず、作成・更新を勝手に実行しない。同じ期限切れの通知・依頼は繰り返さない。
