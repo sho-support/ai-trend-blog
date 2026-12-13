@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T22:58:05.468188+00:00",
+  "checked_at": "2026-12-13T11:06:36.272303+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
@@ -8,12 +8,12 @@
   "receipt_reconciled": true,
   "known_receipt_count": 14,
   "effective_last_sent_at": "2026-12-11T23:06:24.914Z",
-  "effective_cooldown_active": true,
+  "effective_cooldown_active": false,
   "posted_today_jst": false,
-  "dispatch_blocked": true,
+  "dispatch_blocked": false,
   "last_sent_at": "2026-12-11T23:06:24.914Z",
-  "hours_since_last_sent": 23.861,
-  "cooldown_active": true,
+  "hours_since_last_sent": 36.003,
+  "cooldown_active": false,
   "posts": [
     {
       "id": "6b1c81ef6dc694db6416fd2e",
@@ -61,14 +61,6 @@
       "sent_at": "2026-12-01T11:06:18.807Z",
       "external_link": "https://x.com/2118159508677799936/status/2127720942692405383",
       "text": "[PR] 映画のセリフと低音を楽しみたい人へ。\nJBL Cinema SB580は独立サブウーファー付き3.1ch。設置場所とテレビの接続端子を確認。\n※販売店は12月中旬入荷と案内。納期は注文時に確認。\n楽天↓\nhttps://a.r10.to/hXmYE8\n写真・購入条件↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-jblstore-10000189?utm_source=x&utm_medium=social&utm_campaign=jbl_sb580_photo_20261201_recovery",
-      "image_assets": 1
-    },
-    {
-      "id": "6b0a0b3a70e80ae8f1b12b2f",
-      "status": "sent",
-      "sent_at": "2026-11-27T22:59:07.140Z",
-      "external_link": "https://x.com/2118159508677799936/status/2126450774813065339",
-      "text": "[PR] 充電を気にせずゲーム通話したい人へ。\nロジクールG335は3.5mm有線・240g（ケーブル込み）。マイクを上げるだけでミュートでき、イヤーカップで音量調整も。\n接続端子と色ごとの価格を確認↓\nhttps://a.r10.to/hPuUdX\n写真・購入条件↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-logicool-10000417?utm_source=x&utm_medium=social&utm_campaign=g335_photo_20261128",
       "image_assets": 1
     }
   ]
