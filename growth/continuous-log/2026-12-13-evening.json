@@ -1,0 +1,170 @@
+{
+  "date_jst": "2026-12-13",
+  "run": "evening_purchase_offer_expiry_repair",
+  "inherited": "growth/continuous-log/2026-12-13-morning.json",
+  "instructions_and_pinterest_read": true,
+  "checked_at_utc": "2026-12-13 11:13:38 UTC",
+  "source_before": "45eabae3a0e2b9e502284dd3bb637ea937603abf",
+  "pending_source_after": "a9ac3367c695948200f052ef106a417db06b788d",
+  "source_branch": "improve/purchase-guides-event-photos-20261114",
+  "last_known_deployed_ref": "8ab224ac2e9de5b6a8d753af57934265bb97aac1",
+  "old_main_restored": false,
+  "implemented": [
+    "Synchronize story lead exact price and merchant URL with the currently valid feed. Preserve size-selection pricing for Hitotoe instead of substituting an entry-size price.",
+    "Hide story lead purchase block and cover photo when exact item is no longer live; show honest unavailable notice and category recovery link; restore when valid information returns.",
+    "Fix mobile overflow in long story recovery links using a scoped text-link wrapping rule.",
+    "Run existing build and prepublication checks before Cloudflare authentication while retaining account/subdomain/single-Worker verification immediately before deployment."
+  ],
+  "changed_files": [
+    "portal-assets/catalog.js",
+    "portal-tools/product_stories.py",
+    "portal-assets/storefront.css",
+    "portal-tools/test_story_offer_expiry.js",
+    "sho-support/sho-support.github.io:.github/workflows/monoyori-live.yml"
+  ],
+  "first_test_failure": {
+    "run": 49102157678,
+    "reason": "New regression detected Tfal recovery link horizontal overflow at320px; CSS corrected before repeating checks."
+  },
+  "new_article_count": 0,
+  "distribution": {
+    "sent_this_run": 0,
+    "buffer_check_run": 49101878129,
+    "history_checked_at": "2026-12-13T11:06:36.272303+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "last_sent_at": "2026-12-11T23:06:24.914Z",
+    "hours_since_last_sent": 36.003,
+    "cooldown_active": false,
+    "posted_today_jst": false,
+    "reason": "Sunday review/improvement; no new validated unpublished article or campaign prepared for sending. Morning cooldown was NOT treated as all-day prohibition.",
+    "receipt_preserved": "growth/tiger-wakuko-photo-launch-20261212-receipt.json; sent/externalLink/image/jpeg verified"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-13T11:06:36.272040+00:00",
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "available": false,
+    "posted": false,
+    "repeated_connection_request": false,
+    "metricool_used": false
+  },
+  "metrics": {
+    "inherited_measured_report": "growth/continuous-log/2026-12-13-morning.json",
+    "new_report_read": false,
+    "search_clicks": null,
+    "actual_site_visits": null,
+    "actual_external_merchant_clicks": null,
+    "new_confirmed_commission": null,
+    "not_claimed": "No new sales/traffic result; previous account-level figures not converted to Monoyori external traffic or weekly confirmed commission."
+  },
+  "live_verification": {
+    "attempted_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?qa=1",
+    "result": "Cloud browser navigation returned net::ERR_HTTP_RESPONSE_CODE_FAILURE, then authority to observe the browser error page was denied by URL policy. Stopped browser interaction; no bypass or alternate browser/shell request.",
+    "public_http200_verified": false,
+    "public_page_outage_inferred": false,
+    "pc_mobile_public_verified": false,
+    "not_claimed": "Prepublication/local-render checks do not establish that the changed public page is deployed or that public prices/photos are correct."
+  },
+  "notification": {
+    "weekly_summary_already_sent_morning": true,
+    "same_auth_issue_already_notified": true,
+    "repeat_auth_request": false,
+    "final_disposition": "Skip duplicate weekly/authentication notification; preserve implementation and verification results in history."
+  },
+  "constraints": {
+    "new_paid_services": false,
+    "ads": false,
+    "gemini_resumed": false,
+    "secret_values_read_or_displayed": false,
+    "other_customer_sites_or_accounts_changed": false
+  },
+  "automation_continuation": "Not fully blocked: read-only Buffer reconciliation, official feed refresh, code repairs and prepublication verification can continue. Acquisition goal remains ongoing; no duplicate schedule created and no premature completion/disable.",
+  "completed_at_utc": "2026-12-13 11:14:54 UTC",
+  "verification": {
+    "kind": "Automated local prepublication Chromium checks in existing GitHub Actions; no independent human reviewer",
+    "final_run": 49102365967,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/49102365967",
+    "prepublication": "passed",
+    "category_text_checks": "passed",
+    "calculator": "shipping, coupon, equal totals, zero price, zero quantity, excessive discount, empty value and320/390/1440widths passed; gift quantity boundary also passed",
+    "photo_article_rendering": {
+      "hitotoe": 10,
+      "oza": 10,
+      "tiger": 10,
+      "widths": [
+        320,
+        360,
+        375,
+        390,
+        414,
+        600,
+        768,
+        1024,
+        1280,
+        1440
+      ],
+      "passed": true
+    },
+    "story_offer_expiry": {
+      "guides": 3,
+      "widths": 10,
+      "cases": 30,
+      "states_per_case": [
+        "fresh price and URL",
+        "expired hidden lead/cover/cards with recovery notice",
+        "restored valid offer"
+      ],
+      "passed": true
+    },
+    "tfal_recovery_widths": {
+      "count": 10,
+      "passed": true
+    },
+    "artifact_id": 16671696225,
+    "artifact_name": "monoyori-public-review-proof",
+    "evidence_lines": [
+      "2026-12-13T11:12:56.8014032Z PASS unit cost: shipping, coupon, equality, zero price, zero count, excessive discount, empty value and 3 viewport widths",
+      "2026-12-13T11:13:05.6628285Z PASS ten gift-article rendering passes",
+      "2026-12-13T11:13:13.6858211Z PASS ten refreshed water-guide rendering passes",
+      "2026-12-13T11:13:21.2683783Z PASS ten Tiger article rendering passes",
+      "2026-12-13T11:13:49.1123276Z PASS 30 fresh/expired/restored story-offer cases and 10 Tfal recovery widths",
+      "2026-12-13T11:13:49.2964656Z Error: Cloudflare account check HTTP 401",
+      "2026-12-13T11:13:49.2997783Z ##[error]Process completed with exit code 1."
+    ]
+  },
+  "publication": {
+    "attempted": true,
+    "result": "blocked",
+    "failed_step": "Verify API credentials and require a new, isolated Worker",
+    "error": "Cloudflare account check HTTP401",
+    "previous_same_error_run": 49052811490,
+    "cause": "Authentication rejected; exact reason unknown",
+    "deployed_this_run": false,
+    "public_checks": "skipped after authentication failure",
+    "host_pin_commit": "08b6a0dbd19ec5f8cdd562de6313cdb9bd234103",
+    "source_ref": "a9ac3367c695948200f052ef106a417db06b788d",
+    "existing_auth_guard_retained": true,
+    "secret_access": "Only existing Actions secrets referenced; no secret-value retrieval or display."
+  },
+  "feed": {
+    "run": 49102223624,
+    "result": "success",
+    "updated_at": "2026-12-13T20:10:26.942519+09:00",
+    "items": 1168,
+    "tfal_exact_present": false,
+    "tiger_price_yen": 4980,
+    "tiger_expires_at": "2026-12-14T19:10:26.942519+09:00",
+    "local_expiry_extension": false,
+    "worker_refreshed": false,
+    "prepublication_run_feed_updated_at": "2026-12-13T10:09:11.051603+09:00"
+  },
+  "unresolved": [
+    "Cloudflare authentication continues to reject401; current Worker and public feed not updated. No public success claimed.",
+    "Source audit identified expired static story lead information not being removed by deployed catalog.js; fixed source awaits deployment. Actual current public rendering unavailable this evening.",
+    "Actual search clicks, received GA4 visits and Monoyori external merchant clicks still unknown; morning account totals not reused as site-specific results.",
+    "Pinterest remains unconnected; no real board verified."
+  ],
+  "next_action": "Continue permissible research, fresh-feed checks and receipt reconciliation without repeating the same connection request. When existing Cloudflare authentication works, publish current pinned source through preserved safety checks, then verify public HTTP200/canonical/photos/purchase paths and mobile before social distribution. Keep all receipts.",
+  "confidence_percent": 99
+}
