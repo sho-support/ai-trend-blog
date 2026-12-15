@@ -1,0 +1,29 @@
+{
+  "date_jst": "2026-12-15",
+  "run": "user_requested_immediate_restart",
+  "manual_work_resumed": true,
+  "automation_resume_attempted": true,
+  "automation_enabled": false,
+  "blocker": "too_many_active_automations; current plan permits5 scheduled tasks,all5slots occupied",
+  "other_tasks_disabled": false,
+  "upgrade_started": false,
+  "user_choice_pending": true,
+  "buffer": {
+    "checked_at": "2026-12-15T02:52:19.807491+00:00",
+    "complete": true,
+    "receipt_reconciled": true,
+    "last_sent_at": "2026-12-11T23:06:24.914Z",
+    "posted_today": false
+  },
+  "feed_refresh": {
+    "started": true,
+    "trigger_commit": "948133641e903db7b06d43781d0fef5565b96ee0",
+    "result": "not_yet_verified"
+  },
+  "pending_source_ref": "3b08e00a01d64932271a68f230b78ab5135e9615",
+  "publication_restored": false,
+  "last_verified_cloudflare_token_status": "expired",
+  "secret_values_requested_or_displayed": false,
+  "posts_sent_this_run": 0,
+  "next_action": "Enable existing Monoyori task after user selects one other task to pause; complete fresh-feed verification and continue permitted work while publishing credential remains unresolved."
+}
