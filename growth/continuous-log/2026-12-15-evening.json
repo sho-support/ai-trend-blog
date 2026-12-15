@@ -93,9 +93,18 @@
     "initial_run": 49524144315,
     "initial_result": "All prepublication checks passed; Cloudflare user token verify expired at 2026-12-15T10:59:55Z; account check401; deployment skipped",
     "final_run": 49524376263,
-    "final_status": "in_progress",
+    "final_status": "completed",
     "workflow_commit": "c8c1f1f05b4dc225ee3598c79835eb87a2ae10e5",
-    "public_release_verified": false
+    "public_release_verified": false,
+    "final_result": "failure_authentication",
+    "prepublication_checks": "all passed including unit/gift calculators, ten-width articles and expiry/recovery",
+    "auth_diagnostics": [
+      "2026-12-15T11:01:57.4069727Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-15T11:01:57.5252310Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-15T11:01:57.5256559Z Error: Cloudflare account check HTTP 401"
+    ],
+    "deployment": "skipped",
+    "public_verification": "skipped; not claimed"
   },
   "new_articles": 0,
   "sent_posts": 0,
