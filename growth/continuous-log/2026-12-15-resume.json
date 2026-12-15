@@ -3,11 +3,11 @@
   "run": "user_requested_immediate_restart",
   "manual_work_resumed": true,
   "automation_resume_attempted": true,
-  "automation_enabled": false,
+  "automation_enabled": true,
   "blocker": "too_many_active_automations; current plan permits5 scheduled tasks,all5slots occupied",
-  "other_tasks_disabled": false,
+  "other_tasks_disabled": true,
   "upgrade_started": false,
-  "user_choice_pending": true,
+  "user_choice_pending": false,
   "buffer": {
     "checked_at": "2026-12-15T02:52:19.807491+00:00",
     "complete": true,
@@ -25,5 +25,8 @@
   "last_verified_cloudflare_token_status": "expired",
   "secret_values_requested_or_displayed": false,
   "posts_sent_this_run": 0,
-  "next_action": "Enable existing Monoyori task after user selects one other task to pause; complete fresh-feed verification and continue permitted work while publishing credential remains unresolved."
+  "next_action": "Continue Monoyori acquisition under existing scope; publishing authentication remains separately unresolved.",
+  "paused_task": "プリズムカバー定価在庫監視",
+  "authorization": "User selected the cover monitor to pause",
+  "blocker_resolved": "Freed one slot by pausing selected cover monitor; Monoyori enabled successfully"
 }
