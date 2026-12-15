@@ -100,3 +100,5 @@ jobs:
 # Recheck fresh merchant information for Monoyori: 2026-12-13 evening JST.
 
 # Monday purchase-guide refresh: 2026-12-14 JST; no cached expiry renewal.
+
+# Refresh genuinely new offers after user-requested restart: 2026-12-15 JST.
