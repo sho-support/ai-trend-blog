@@ -25,7 +25,7 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
         overflow:document.documentElement.scrollWidth>innerWidth
       }));
       if(response.status()!==200||!v.photo||v.buy!==1||!v.href.includes('hb.afl.rakuten.co.jp')||!v.source||!v.tool||v.overflow||JSON.stringify(v.rows)!==JSON.stringify(expected)
-        ||!v.text.includes('2026年12月14日')||!v.text.includes('12月28日12:59')||!v.text.includes('2027年1月6日')||!v.text.includes('楽天市場店の締切やクリスマス到着を保証する情報ではありません')||!v.text.includes('291g')||!v.text.includes('11月29日付'))throw Error(JSON.stringify({width,...v}));
+        ||!v.text.includes('2026年12月14日')||!v.text.includes('12月28日12:59')||!v.text.includes('2027年1月6日')||!v.text.includes('楽天市場店の締切やクリスマス到着を保証する情報ではありません')||!v.text.includes('合計65個・6,372円')||!v.text.includes('33人に必要な66個')||!v.text.includes('全サイズや全販売店の最安値ではありません')||!v.text.includes('291g')||!v.text.includes('11月29日付'))throw Error(JSON.stringify({width,...v}));
       results.push({width,rows:v.rows,photo:true,buy:1,news_source:true,tool:true,overflow:false,passed:true});
       if([320,390,1440].includes(width))await page.screenshot({path:'review-proof/yokumoku-20261214-'+width+'.png',fullPage:true});await page.close();
     }
