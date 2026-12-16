@@ -1,0 +1,108 @@
+{
+  "date_jst": "2026-12-17",
+  "run": "morning",
+  "instructions_and_pinterest_manifest_read": true,
+  "source_ref": "ce2680cea462ea69a419fb0c7bb6dce7b07e4bbe",
+  "publication": {
+    "run_id": 49888329083,
+    "all_prepublication_checks_passed": true,
+    "calculator_boundaries_passed": true,
+    "ten_width_article_checks_passed": true,
+    "auth": [
+      "2026-12-16T19:47:35.6920751Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-16T19:47:35.8234213Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-16T19:47:35.8238829Z Error: Cloudflare account check HTTP 401"
+    ],
+    "deployment": "skipped",
+    "public_verification": "not claimed"
+  },
+  "feed": {
+    "updated_at": "2026-12-17T04:26:21.495992+09:00",
+    "count": 1165,
+    "tfal": [],
+    "workflow_run": 49884327788,
+    "workflow_result": "success"
+  },
+  "buffer": {
+    "checked_at": "2026-12-16T22:56:44.238455+00:00",
+    "channel_id": "6aec855be29c69a1716f545b",
+    "method": "buffer_api_read_only",
+    "mutation_performed": false,
+    "window_days": 15,
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 14,
+    "effective_last_sent_at": "2026-12-11T23:06:24.914Z",
+    "effective_cooldown_active": false,
+    "posted_today_jst": false,
+    "dispatch_blocked": false,
+    "last_sent_at": "2026-12-11T23:06:24.914Z",
+    "hours_since_last_sent": 119.839,
+    "cooldown_active": false,
+    "posts": [
+      {
+        "id": "6b1c81ef6dc694db6416fd2e",
+        "status": "sent",
+        "sent_at": "2026-12-11T23:06:24.914Z",
+        "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+        "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+        "image_assets": 1
+      },
+      {
+        "id": "6b1a885f82ad3202d45a37f8",
+        "status": "sent",
+        "sent_at": "2026-12-10T11:09:20.906Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+        "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
+        "image_assets": 1
+      },
+      {
+        "id": "6b173a1e42e81a2a5864e728",
+        "status": "sent",
+        "sent_at": "2026-12-07T22:58:39.361Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130074536737382477",
+        "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
+        "image_assets": 1
+      },
+      {
+        "id": "6b1348bda9e9f3efc0df423e",
+        "status": "sent",
+        "sent_at": "2026-12-04T23:11:59.200Z",
+        "external_link": "https://x.com/2118159508677799936/status/2128990727799460281",
+        "text": "[PR] 年末の職場への手土産に。\nヨックモック サンク デリスは、シガールなど5種類の焼き菓子を詰めた40個入り。個包装で、20人へ2個ずつ配れる数量です。\n※同じ味を全員には配れません。包装・到着日を確認。\n楽天市場↓\nhttps://a.r10.to/hgjpVM\n25個入りとの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift?utm_source=x&utm_medium=social&utm_campaign=yokumoku_photo_20261205",
+        "image_assets": 1
+      },
+      {
+        "id": "6b10a4d231d76fbe66a8b5a1",
+        "status": "sent",
+        "sent_at": "2026-12-02T23:08:03.938Z",
+        "external_link": "https://x.com/2118159508677799936/status/2128264965454782707",
+        "text": "[PR] お茶のたび、飲む分だけ沸かしたい人へ。\nティファール アプレシア ロック0.8Lは、フタを外して給水・手入れができるケトル。200mLなら容量上4杯分です。\n※保温なし。色ごとの在庫・価格を確認。\n楽天市場↓\nhttps://a.r10.to/hRwaSh\n1.2Lとの容量・重さの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose?utm_source=x&utm_medium=social&utm_campaign=tfal_aprecia_photo_20261203",
+        "image_assets": 1
+      }
+    ]
+  },
+  "distribution": {
+    "sent": 0,
+    "tfal_earliest_reintroduction_jst": "2026-12-17T08:08:03.938+09:00",
+    "reason": "At morning check14days not yet elapsed for Tfal. Current matching offer and public changed content not verified; do not send based on elapsed time alone.",
+    "evening_recheck_required": true,
+    "pinterest": "Unconnected manifest; no fabricated channel or board; no repeated request"
+  },
+  "public_checks": {
+    "attempted_urls": [
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price"
+    ],
+    "result": "Search tool could not access origin. This is a tool access failure, not proof of site outage or HTTP status."
+  },
+  "new_articles": 0,
+  "revenue": null,
+  "actual_external_visits": null,
+  "next": [
+    "Evening: recheck real Buffer history and14day interval; distribute only if current product, authorized photo, public substantive content and purchase path are verified",
+    "Maintain pending additive revision; publish with existing workflow when credential restored",
+    "Continue authorized research/quality work; partial credential blocker does not disable acquisition"
+  ],
+  "secret_values_requested_or_displayed": false
+}
