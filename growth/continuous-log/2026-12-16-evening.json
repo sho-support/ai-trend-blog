@@ -1,0 +1,51 @@
+{
+  "date_jst": "2026-12-16",
+  "run": "evening",
+  "source_ref": "ce2680cea462ea69a419fb0c7bb6dce7b07e4bbe",
+  "previous_ref": "3b08e00a01d64932271a68f230b78ab5135e9615",
+  "implementation": "Integrated morning mixed-box research into existing Yokumoku story; retained photos, affiliate links, prior expiry fixes and review dates",
+  "new_articles": 0,
+  "posts_sent": 0,
+  "feed": {
+    "updated_at": "2026-12-16T13:18:06.941095+09:00",
+    "count": 1166
+  },
+  "buffer": {
+    "checked_at": "2026-12-16T10:57:49.200829+00:00",
+    "complete": true,
+    "receipt_reconciled": true,
+    "last_sent_at": "2026-12-11T23:06:24.914Z"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-16T10:57:49Z",
+    "channels": 0,
+    "sent": false
+  },
+  "validation": {
+    "run_id": 49780443458,
+    "prepublication": "All passed: calculators, category layouts, gift/water/Tiger/Yokumoku ten widths, expiry recovery",
+    "mixed_box_assertions": "65pieces6372yen;33people shortage; no all-size cheapest claim",
+    "independent_human_review": false,
+    "deployment": "skipped",
+    "public_http_canonical_photos_buy_pc_mobile": "not verified this run; publication blocked",
+    "auth": [
+      "2026-12-16T10:59:44.5730048Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-16T10:59:44.6994930Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-16T10:59:44.6997027Z Error: Cloudflare account check HTTP 401"
+    ]
+  },
+  "unresolved": [
+    "Existing Cloudflare credential expired; implemented article revision remains unpublished",
+    "Actual traffic and revenue unknown, not zero"
+  ],
+  "next": [
+    "Upon existing credential recovery deploy current fixed source and verify public result",
+    "Continue research and article quality work; partial publishing blocker does not stop entire acquisition",
+    "Only distribute publicly verified substantive eligible campaign; no duplicate receipts"
+  ],
+  "urls": [
+    "https://github.com/sho-support/sho-support.github.io/actions/runs/49780443458",
+    "https://github.com/sho-support/ai-trend-blog/blob/ce2680cea462ea69a419fb0c7bb6dce7b07e4bbe/portal-tools/product_stories.py"
+  ],
+  "secret_values_requested_or_displayed": false
+}
