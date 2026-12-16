@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T10:57:49.200829+00:00",
+  "checked_at": "2026-12-16T22:56:44.238455+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
@@ -12,7 +12,7 @@
   "posted_today_jst": false,
   "dispatch_blocked": false,
   "last_sent_at": "2026-12-11T23:06:24.914Z",
-  "hours_since_last_sent": 107.857,
+  "hours_since_last_sent": 119.839,
   "cooldown_active": false,
   "posts": [
     {
@@ -53,14 +53,6 @@
       "sent_at": "2026-12-02T23:08:03.938Z",
       "external_link": "https://x.com/2118159508677799936/status/2128264965454782707",
       "text": "[PR] お茶のたび、飲む分だけ沸かしたい人へ。\nティファール アプレシア ロック0.8Lは、フタを外して給水・手入れができるケトル。200mLなら容量上4杯分です。\n※保温なし。色ごとの在庫・価格を確認。\n楽天市場↓\nhttps://a.r10.to/hRwaSh\n1.2Lとの容量・重さの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose?utm_source=x&utm_medium=social&utm_campaign=tfal_aprecia_photo_20261203",
-      "image_assets": 1
-    },
-    {
-      "id": "6b0eaa299c19d0c0667e3836",
-      "status": "sent",
-      "sent_at": "2026-12-01T11:06:18.807Z",
-      "external_link": "https://x.com/2118159508677799936/status/2127720942692405383",
-      "text": "[PR] 映画のセリフと低音を楽しみたい人へ。\nJBL Cinema SB580は独立サブウーファー付き3.1ch。設置場所とテレビの接続端子を確認。\n※販売店は12月中旬入荷と案内。納期は注文時に確認。\n楽天↓\nhttps://a.r10.to/hXmYE8\n写真・購入条件↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-jblstore-10000189?utm_source=x&utm_medium=social&utm_campaign=jbl_sb580_photo_20261201_recovery",
       "image_assets": 1
     }
   ]
