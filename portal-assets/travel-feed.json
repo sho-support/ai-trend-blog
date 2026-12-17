@@ -1,107 +1,117 @@
 {
-  "updated_at": "2026-12-17T04:30:18.600308+09:00",
+  "updated_at": "2026-12-17T10:48:41.864659+09:00",
   "source": "https://openapi.rakuten.co.jp/engine/api/Travel/KeywordHotelSearch/20260731",
   "note": "PR・楽天トラベル公式API。宿泊日ごとの空き室・料金・会場からの距離は未確認。",
   "items": [
     {
-      "id": "travel-札幌-196705",
+      "id": "travel-札幌-27785",
       "prefecture": "北海道",
       "city": "札幌",
-      "name": "コンフォートホテルＥＲＡ札幌北口",
-      "address": "北海道札幌市北区北七条西5-17-1",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D196705",
+      "name": "ホテルコトニ札幌",
+      "address": "北海道札幌市西区琴似二条5-4-5",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27785",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-札幌-172398",
+      "id": "travel-札幌-635",
       "prefecture": "北海道",
       "city": "札幌",
-      "name": "ベッセルホテルカンパーナすすきの｜サウナ付大浴場（札幌・すすきの）",
-      "address": "北海道札幌市中央区南五条西6-16-1",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D172398",
+      "name": "ホテルグレイスリー札幌",
+      "address": "北海道札幌市中央区北4条西4丁目",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D635",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-札幌-67259",
+      "id": "travel-札幌-180702",
       "prefecture": "北海道",
       "city": "札幌",
-      "name": "クロスホテル札幌（オリックスホテルズ＆リゾーツ）",
-      "address": "北海道札幌市中央区北2条西2-23",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67259",
+      "name": "ＥＸＰＥＲＩＥＮＣＥ　ＳＡＰＰＯＲＯ",
+      "address": "北海道札幌市中央区南9条西15-2-1",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D180702",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-帯広-50752",
+      "id": "travel-帯広-28374",
       "prefecture": "北海道",
       "city": "帯広",
-      "name": "ホテルパコ帯広駅前（旧ホテルパコ帯広２）",
-      "address": "北海道帯広市大通南12丁目1-3",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D50752",
+      "name": "トイピルカ北帯広ユースホステル",
+      "address": "北海道河東郡音更町字下士幌北４線東52-8",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28374",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-帯広-141905",
+      "id": "travel-帯広-199130",
       "prefecture": "北海道",
       "city": "帯広",
-      "name": "ホテルエリアワン帯広（ホテルエリアワングループ）",
-      "address": "北海道帯広市西2条南5-10　　",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D141905",
+      "name": "ワークマンハウス帯広（２０２６年７月６日新築オープン）",
+      "address": "北海道帯広市西17条南1-25",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D199130",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-帯広-500",
+      "id": "travel-帯広-195689",
       "prefecture": "北海道",
       "city": "帯広",
-      "name": "薬湯風呂　ホテルグランテラス帯広（ＢＢＨホテルグループ）",
-      "address": "北海道帯広市西1条南11丁目2",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D500",
+      "name": "【最大８名｜貸切一軒家】帯広駅近・静かな住宅街で快適ステイ／ＲＡＫＵＮＴＯ帯広北／民泊",
+      "address": "北海道帯広市西3条北3-3-25　RAKUNTO帯広北",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D195689",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-仙台-179798",
+      "id": "travel-仙台-67862",
       "prefecture": "宮城県",
       "city": "仙台",
-      "name": "天然温泉　源氏翼の湯　スーパーホテル美田園・仙台エアポート＜仙台空港＞",
-      "address": "宮城県名取市美田園2丁目1番地の11",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D179798",
+      "name": "川内ホテル",
+      "address": "鹿児島県薩摩川内市鳥追町7-5",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67862",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-仙台-191668",
+      "id": "travel-仙台-202452",
       "prefecture": "宮城県",
       "city": "仙台",
-      "name": "スーパーホテル仙台駅東口天然温泉",
-      "address": "宮城県仙台市宮城野区名掛丁203-12",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D191668",
+      "name": "ホテル　バリバリ　仙台",
+      "address": "宮城県仙台市青葉区立町4-5",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D202452",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-仙台-187247",
+      "id": "travel-仙台-151339",
       "prefecture": "宮城県",
       "city": "仙台",
-      "name": "スーパーホテルＰｒｅｍｉｅｒ仙台国分町天然温泉",
-      "address": "宮城県仙台市青葉区国分町2-13-5",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D187247",
+      "name": "ホテルビスタ仙台",
+      "address": "宮城県仙台市宮城野区榴岡1-7-3",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D151339",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-弘前-70913",
+      "id": "travel-弘前-165592",
       "prefecture": "青森県",
       "city": "弘前",
-      "name": "ホテルルートイン弘前城東",
-      "address": "青森県弘前市城東中央5-5-6",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70913",
+      "name": "弘前ホテル",
+      "address": "青森県弘前市駅前町14-2",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D165592",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
+    },
+    {
+      "id": "travel-弘前-72783",
+      "prefecture": "青森県",
+      "city": "弘前",
+      "name": "東横ＩＮＮ弘前駅前",
+      "address": "青森県弘前市駅前１―１―１",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72783",
+      "affiliate": true,
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
       "id": "travel-弘前-14932",
@@ -111,167 +121,157 @@
       "address": "青森県弘前市土手町126",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14932",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-弘前-1506",
-      "prefecture": "青森県",
-      "city": "弘前",
-      "name": "スマイルホテル弘前",
-      "address": "青森県弘前市大字土手町73-2",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1506",
-      "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
-    },
-    {
-      "id": "travel-東京-160785",
+      "id": "travel-東京-74732",
       "prefecture": "東京都",
       "city": "東京",
-      "name": "コンフォートホテルＥＲＡ東京東神田",
-      "address": "東京都千代田区東神田1-9-10",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D160785",
+      "name": "東京ディズニーランド（Ｒ）ホテル",
+      "address": "千葉県浦安市舞浜29-1",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D74732",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-東京-78182",
+      "id": "travel-東京-74733",
       "prefecture": "東京都",
       "city": "東京",
-      "name": "サイプレスイン東京",
-      "address": "東京都葛飾区西新小岩1-2-5",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D78182",
+      "name": "東京ディズニーシー・ホテルミラコスタ（Ｒ）",
+      "address": "千葉県浦安市舞浜1-13",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D74733",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-東京-27929",
+      "id": "travel-東京-151431",
       "prefecture": "東京都",
       "city": "東京",
-      "name": "東京ベイ舞浜ホテル　ファーストリゾート",
-      "address": "千葉県浦安市舞浜1-6",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27929",
+      "name": "東京ディズニーセレブレーションホテル（Ｒ）",
+      "address": "千葉県浦安市明海7-1-1",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D151431",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-大阪-166198",
+      "id": "travel-大阪-176735",
       "prefecture": "大阪府",
       "city": "大阪",
-      "name": "ＳＡＲＡＳＡ　ＨＯＴＥＬ新大阪（サラサ　ホテル新大阪）",
-      "address": "大阪府大阪市淀川区西中島7-1-17",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D166198",
+      "name": "ザ・ライブリー大阪本町（ＴＨＥ　ＬＩＶＥＬＹ　大阪本町）",
+      "address": "大阪府大阪市中央区南本町1-5-11",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D176735",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-大阪-810",
+      "id": "travel-大阪-1215",
       "prefecture": "大阪府",
       "city": "大阪",
-      "name": "ホテルフクラシア大阪ベイ",
-      "address": "大阪府大阪市住之江区南港北1-7-50",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D810",
+      "name": "ヒルトン大阪",
+      "address": "大阪府大阪市北区梅田1-8-8",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1215",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-大阪-164999",
+      "id": "travel-大阪-161068",
       "prefecture": "大阪府",
       "city": "大阪",
-      "name": "ライズホテル大阪北新地",
-      "address": "大阪府大阪市北区堂島1丁目1-13",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D164999",
+      "name": "大阪屋＜山梨県＞",
+      "address": "山梨県南巨摩郡早川町赤沢186",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D161068",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-京都-179147",
+      "id": "travel-京都-130583",
       "prefecture": "京都府",
       "city": "京都",
-      "name": "レフ京都八条口ｂｙベッセルホテルズ｜ＲＥＦ京都八条口（京都２号店）",
-      "address": "京都府京都市南区東九条室町57番地",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D179147",
+      "name": "ケイズハウス京都",
+      "address": "京都府京都市下京区納屋町418",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130583",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-京都-147994",
+      "id": "travel-京都-178921",
       "prefecture": "京都府",
       "city": "京都",
-      "name": "ベッセルホテルカンパーナ京都五条｜サウナ付大浴場（京都１号店）",
-      "address": "京都府京都市下京区東洞院通五条下る下万寿寺町498",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D147994",
+      "name": "京都プラザホテル京都駅南",
+      "address": "京都府京都市南区東九条上御霊町52",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D178921",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-京都-181319",
+      "id": "travel-京都-80753",
       "prefecture": "京都府",
       "city": "京都",
-      "name": "コンフォートホテルＥＲＡ京都東寺",
-      "address": "京都府京都市南区西九条島町54-1",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D181319",
+      "name": "ヴィラージュ京都",
+      "address": "京都府京都市中京区壬生坊城町5",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D80753",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-佐賀-166515",
+      "id": "travel-佐賀-197823",
       "prefecture": "佐賀県",
       "city": "佐賀",
-      "name": "ガーデンテラス佐賀ホテル＆リゾート",
-      "address": "佐賀県佐賀市新栄東3-7-8",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D166515",
+      "name": "ＫＡＮＳＥＩｎｕｌｌ佐賀",
+      "address": "佐賀県佐賀市唐人2-6-23",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D197823",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-佐賀-448",
+      "id": "travel-佐賀-39335",
       "prefecture": "佐賀県",
       "city": "佐賀",
-      "name": "アパホテル〈佐賀駅南口〉",
-      "address": "佐賀県佐賀市駅前中央1-164",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D448",
+      "name": "嵯峨塩鉱泉　嵯峨塩館",
+      "address": "山梨県甲州市塩山牛奥5532",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D39335",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-佐賀-104654",
+      "id": "travel-佐賀-136806",
       "prefecture": "佐賀県",
       "city": "佐賀",
-      "name": "アパホテル〈佐賀駅前中央〉",
-      "address": "佐賀県佐賀市駅前中央2-6-14",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D104654",
+      "name": "ＨＯＴＥＬ　ＡＺ　佐賀鳥栖店",
+      "address": "佐賀県鳥栖市原町1080番地",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D136806",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-大分-70923",
+      "id": "travel-大分-153303",
       "prefecture": "大分県",
       "city": "大分",
-      "name": "ダイワロイネットホテル大分（２０２６年９月リニューアル）",
-      "address": "大分県大分市荷揚町2-3",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D70923",
+      "name": "ＨＯＴＥＬ　ＡＺ　大分三重店",
+      "address": "大分県豊後大野市三重町赤嶺1148-1",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D153303",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-大分-4847",
+      "id": "travel-大分-37364",
       "prefecture": "大分県",
       "city": "大分",
-      "name": "レンブラントホテル大分",
-      "address": "大分県大分市田室町9-20",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D4847",
+      "name": "ビジネスホテルＫＧ大分",
+      "address": "大分県大分市浜の市2丁目2-1",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D37364",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     },
     {
-      "id": "travel-大分-193114",
+      "id": "travel-大分-15972",
       "prefecture": "大分県",
       "city": "大分",
-      "name": "天然温泉　アリストンホテル大分",
-      "address": "大分県大分市金池町1-2-1",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D193114",
+      "name": "大分キャセイホテル",
+      "address": "大分県大分市賀来新川２丁目１番10号",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15972",
       "affiliate": true,
-      "expires_at": "2026-12-18T03:30:18.600308+09:00"
+      "expires_at": "2026-12-18T09:48:41.864659+09:00"
     }
   ]
 }
