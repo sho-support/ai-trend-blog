@@ -94,3 +94,5 @@ jobs:
 # Morning reconciliation 2026-12-18.
 
 # Evening receipt reconciliation 2026-12-18.
+
+# Morning reconcile 2026-12-19; do not reuse expired campaigns.
