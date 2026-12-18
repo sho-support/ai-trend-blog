@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T23:05:13.427854+00:00",
+  "checked_at": "2026-12-18T11:00:27.331164+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
@@ -12,7 +12,7 @@
   "posted_today_jst": false,
   "dispatch_blocked": false,
   "last_sent_at": "2026-12-11T23:06:24.914Z",
-  "hours_since_last_sent": 143.98,
+  "hours_since_last_sent": 155.901,
   "cooldown_active": false,
   "posts": [
     {
@@ -45,14 +45,6 @@
       "sent_at": "2026-12-04T23:11:59.200Z",
       "external_link": "https://x.com/2118159508677799936/status/2128990727799460281",
       "text": "[PR] 年末の職場への手土産に。\nヨックモック サンク デリスは、シガールなど5種類の焼き菓子を詰めた40個入り。個包装で、20人へ2個ずつ配れる数量です。\n※同じ味を全員には配れません。包装・到着日を確認。\n楽天市場↓\nhttps://a.r10.to/hgjpVM\n25個入りとの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift?utm_source=x&utm_medium=social&utm_campaign=yokumoku_photo_20261205",
-      "image_assets": 1
-    },
-    {
-      "id": "6b10a4d231d76fbe66a8b5a1",
-      "status": "sent",
-      "sent_at": "2026-12-02T23:08:03.938Z",
-      "external_link": "https://x.com/2118159508677799936/status/2128264965454782707",
-      "text": "[PR] お茶のたび、飲む分だけ沸かしたい人へ。\nティファール アプレシア ロック0.8Lは、フタを外して給水・手入れができるケトル。200mLなら容量上4杯分です。\n※保温なし。色ごとの在庫・価格を確認。\n楽天市場↓\nhttps://a.r10.to/hRwaSh\n1.2Lとの容量・重さの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose?utm_source=x&utm_medium=social&utm_campaign=tfal_aprecia_photo_20261203",
       "image_assets": 1
     }
   ]
