@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_yokumoku_headcount_20261219",
-  "status": "prepared_blocked_public_revision",
+  "status": "expired_unsent",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
   "channel_id": "6aec855be29c69a1716f545b",
   "image_source": "rakuten_affiliate_item_link_builder",
@@ -36,5 +36,8 @@
     "christmas_wrapping": "unavailable",
     "current_price_delivery_selection": "not established from extracted text",
     "public_destination": "not accessible via search tool; rendered verification not established"
-  }
+  },
+  "expired_review_date_jst": "2026-12-20",
+  "no_send_attempt_performed": true,
+  "reuse_requires": "New unique dated campaign, fresh merchant/photo/public revision checks and history reconciliation. Do not extend this expired campaign."
 }
