@@ -26,5 +26,15 @@
   ],
   "rights_rechecked_this_run": false,
   "previous_campaign": "monoyori_yokumoku_photo_20261205",
-  "previous_receipt_must_be_preserved": true
+  "previous_receipt_must_be_preserved": true,
+  "last_gate_check_jst": "2026-12-19T19:56:00+09:00",
+  "fourteen_day_gap_elapsed": true,
+  "merchant_text_checked_date": "2026-12-19",
+  "merchant_verification": {
+    "product_identity": "5types40pieces confirmed",
+    "shipping": "Hokkaido/Kyushu/Okinawa excluded from free shipping",
+    "christmas_wrapping": "unavailable",
+    "current_price_delivery_selection": "not established from extracted text",
+    "public_destination": "not accessible via search tool; rendered verification not established"
+  }
 }
