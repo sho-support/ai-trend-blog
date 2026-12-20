@@ -52,8 +52,39 @@ const fs=require('fs');
       results.push({slug:'tfal-aprecia-lock-08l-how-to-choose',width,purchase_recovery:true,overflow:false});
       await page.close();
     }
+    for(const width of widths){
+      const page=await browser.newPage({viewport:{width,height:1000}});
+      const now=Date.now();await page.clock.install({time:new Date(now)});
+      const ids=['rakuten-yokumoku-10000435','rakuten-lifedrinkcompany-10000022'];
+      const revised=JSON.parse(JSON.stringify(feed));
+      for(const item of revised.items.filter(x=>ids.includes(x.id))){
+        item.price_yen=4321;item.review_count=123;item.review_average=4.5;
+        item.url='https://item.rakuten.co.jp/'+(item.id===ids[0]?'yokumoku/1010011309010/':'lifedrinkcompany/zaosoda-500-48/')+'?test_current=1';
+      }
+      await page.route('**/portal-assets/rakuten-feed.json',route=>route.fulfill({json:revised}));
+      await page.goto('http://127.0.0.1:8770/products/?qa=1');
+      await page.waitForLoadState('networkidle');
+      const picks=page.locator('.shopper-picks');
+      const cards=picks.locator('.product-card');
+      const count=revised.items.filter(x=>ids.includes(x.id)).length;
+      if(count!==2||await cards.count()!==count||!await picks.isVisible())throw Error('Missing current homepage picks');
+      for(const id of ids){
+        const link=picks.locator('[data-buy="'+id+'"]');
+        if(await link.getAttribute('href')!==revised.items.find(x=>x.id===id).url)throw Error('Stale homepage purchase URL');
+      }
+      if(!(await picks.innerText()).includes('4,321')||!(await picks.innerText()).includes('123件'))throw Error('Stale homepage price/review');
+      await page.clock.setFixedTime(new Date(now+7*86400000));
+      await page.evaluate(()=>window.dispatchEvent(new Event('focus')));
+      if(await picks.isVisible()||await cards.count())throw Error('Expired homepage price or photo retained');
+      await page.clock.setFixedTime(new Date(now));
+      await page.evaluate(()=>window.dispatchEvent(new Event('focus')));
+      if(!await picks.isVisible()||await cards.count()!==count)throw Error('Homepage picks failed to recover');
+      if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Homepage picks overflow '+width);
+      results.push({page:'homepage-picks',width,current_price_review_link:true,expired_hidden:true,restored:true,overflow:false});
+      await page.close();
+    }
     fs.mkdirSync('review-proof',{recursive:true});
     fs.writeFileSync('review-proof/story-offer-expiry-prepublication.json',JSON.stringify(results,null,2));
-    console.log('PASS 30 fresh/expired/restored story-offer cases and 10 Tfal recovery widths');
+    console.log('PASS 30 story-offer cases, 10 Tfal recovery widths and 10 homepage-pick refresh/expiry/recovery widths');
   }finally{if(browser)await browser.close();server.kill();}
 })().catch(e=>{console.error(e);process.exit(1)});
