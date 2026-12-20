@@ -167,7 +167,7 @@ def products():
         feature='<section class="shopper-picks"><p class="eyebrow">PR / 食品と飲料</p><h2>配るお菓子と、毎日の飲み物</h2><p>個包装の焼き菓子40個入りと、500mlの炭酸水48本。写真・価格から選んで、詳しい特徴を確認できます。</p>'+cards(picks,copies)+'</section>'
         body=body.replace('<section id="departments">',feature+'<section id="departments">')
     photos=tile_seed(DEPARTMENTS,items)
-    write('products/index.html',document('モノより｜家電・PC・食品をジャンルから探す','products/',body,config={'mode':'directory'},scripts=('catalog.js',),
+    write('products/index.html',document('モノより｜家電・PC・食品をジャンルから探す','products/',body,config={'mode':'directory','pick_ids':['rakuten-yokumoku-10000435','rakuten-lifedrinkcompany-10000022']},scripts=('catalog.js',),
         description='家電、PC、ゲーム、カメラ、食品、美容などをジャンル別に紹介。商品写真と短い紹介から、気になる商品と購入先を探せます。',
         image_url=photos[0].get('image') if photos else None,initial=seed(list({x['id']:x for x in photos+picks}.values()),copies)))
     inventory.append(inventory_entry('products/',[(x['id'],x.get('image')) for x in photos]))
