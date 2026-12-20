@@ -1,0 +1,197 @@
+{
+  "date_jst": "2026-12-20",
+  "run": "evening",
+  "instructions_and_pinterest_manifest_read": true,
+  "sources": [
+    "https://github.com/sho-support/sho-support.github.io/blob/main/.github/workflows/monoyori-live.yml",
+    "https://affiliate.rakuten.co.jp/report/monthly",
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/?qa=1",
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?qa=1"
+  ],
+  "source_pin": {
+    "previous": "4919faa9f3f6691941b062c01180a18731f8ea24",
+    "current": "777b561b4ce8146a077fd8033229d362e9c19d17",
+    "branch": "fix/home-picks-expiry-20261220",
+    "main_template_rollback": false
+  },
+  "improvement": {
+    "observed": "Live homepage category directory was empty from expired offers, but static featured food/drink picks retained Dec12 prices and ratings.",
+    "implemented": "Directory render now refreshes the two configured homepage picks from current eligible feed. Current price, review and merchant URL synchronize; expired offers hide the entire feature including photographs, and valid offers restore it.",
+    "previous_editorial_changes_preserved": true
+  },
+  "live_calculator": {
+    "method": "Real browser UI with qa=1",
+    "initial_b_unit_yen": 55,
+    "b_shipping_300": "A cheaper by1.25yen per item",
+    "zero_quantity": "Comparison rejected",
+    "reset": "B55.00yen restored",
+    "article_links_present": [
+      "sparkling-water-case-cost",
+      "yokumoku-delices-gift"
+    ],
+    "acquisition_counted": false
+  },
+  "metrics": {
+    "read_at_jst": "2026-12-20 evening after prior-day noon update",
+    "source": "Authenticated Rakuten Affiliate daily table",
+    "current": {
+      "start": "2026-12-13",
+      "end": "2026-12-19",
+      "days": 7,
+      "accountwide_clicks": 29,
+      "generated_sales": 0,
+      "generated_reward_yen": 0
+    },
+    "previous": {
+      "start": "2026-12-06",
+      "end": "2026-12-12",
+      "days": 7,
+      "accountwide_clicks": 11,
+      "generated_sales": 0,
+      "generated_reward_yen": 0
+    },
+    "click_change": 18,
+    "dec20": {
+      "clicks": 2,
+      "partial_day": true,
+      "excluded_from_comparison": true
+    },
+    "attribution": "Accountwide. Self-QA and other media not separated. Cannot attribute click increase to Monoyori.",
+    "search_clicks": null,
+    "actual_site_visits": null,
+    "site_merchant_clicks": null,
+    "settled_reward": "Not reread tonight; morning2026annual already-settled Rakuten Ichiba total0yen does not represent current week settlement"
+  },
+  "feed": {
+    "run_id": 50555979221,
+    "conclusion": "success",
+    "updated_at": "2026-12-20T08:51:34.711542+09:00",
+    "items": 1153
+  },
+  "buffer": {
+    "checked_at": "2026-12-20T11:03:08.935943+00:00",
+    "channel_id": "6aec855be29c69a1716f545b",
+    "method": "buffer_api_read_only",
+    "mutation_performed": false,
+    "window_days": 15,
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 14,
+    "effective_last_sent_at": "2026-12-11T23:06:24.914Z",
+    "effective_cooldown_active": false,
+    "posted_today_jst": false,
+    "dispatch_blocked": false,
+    "last_sent_at": "2026-12-11T23:06:24.914Z",
+    "hours_since_last_sent": 203.946,
+    "cooldown_active": false,
+    "posts": [
+      {
+        "id": "6b1c81ef6dc694db6416fd2e",
+        "status": "sent",
+        "sent_at": "2026-12-11T23:06:24.914Z",
+        "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+        "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+        "image_assets": 1
+      },
+      {
+        "id": "6b1a885f82ad3202d45a37f8",
+        "status": "sent",
+        "sent_at": "2026-12-10T11:09:20.906Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+        "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
+        "image_assets": 1
+      },
+      {
+        "id": "6b173a1e42e81a2a5864e728",
+        "status": "sent",
+        "sent_at": "2026-12-07T22:58:39.361Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130074536737382477",
+        "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
+        "image_assets": 1
+      }
+    ]
+  },
+  "pinterest": {
+    "checked_at": "2026-12-20T11:03:08.935640+00:00",
+    "method": "existing_buffer_api_read_only",
+    "product_x_identity_verified": true,
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "pinterest_available": false,
+    "account_registration_history": "unknown",
+    "mutation_performed": false
+  },
+  "campaign": {
+    "campaign": "monoyori_yokumoku_headcount_20261219",
+    "status": "expired_unsent"
+  },
+  "new_articles": 0,
+  "new_posts_sent": 0,
+  "attempt_started_saved": false,
+  "send_attempt_performed": false,
+  "weekly_summary": "Already delivered in morning. No duplicate evening summary or repeated authentication/connection request.",
+  "next": [
+    "Retain pinned corrections until existing Cloudflare credential recovers.",
+    "After successful deployment, verify live canonical, current offers, images and PC/mobile rendering before a fresh campaign.",
+    "Continue substantive primary-source editorial work and distinguish attributable outbound events from accountwide affiliate clicks."
+  ],
+  "secret_values_requested_or_displayed": false,
+  "publication": {
+    "run_id": 50616954984,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/50616954984",
+    "conclusion": "failure",
+    "prepublication_steps": [
+      {
+        "name": "Build only the three portals",
+        "conclusion": "success"
+      },
+      {
+        "name": "Refresh approved public product feed without renewing old offers",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install isolated rendering tools",
+        "conclusion": "success"
+      },
+      {
+        "name": "Check every category text block before deployment",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify unit-price calculator and input boundaries",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify gift article in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify refreshed water guide in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify Tiger buying guide in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify Yokumoku year-end guide in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify story offer expiry and purchase recovery before publication",
+        "conclusion": "success"
+      }
+    ],
+    "expiry_test_result": [
+      "2026-12-20T11:06:59.7497469Z PASS 30 story-offer cases, 10 Tfal recovery widths and 10 homepage-pick refresh/expiry/recovery widths"
+    ],
+    "auth": [
+      "2026-12-20T11:07:00.2630908Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-20T11:07:00.3761499Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-20T11:07:00.3765289Z Error: Cloudflare account check HTTP 401"
+    ],
+    "deploy": "skipped",
+    "public_revision_verified": false,
+    "remaining": "Existing Cloudflare token remains expired. No claim that new homepage or editorial fixes are deployed."
+  }
+}
