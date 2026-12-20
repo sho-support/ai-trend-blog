@@ -87,6 +87,13 @@
     const signature=JSON.stringify([rows,copies,failed,completeFeed]);
     if(signature===lastSignature)return;lastSignature=signature;
     if(config.mode==='directory'){
+      const picks=document.querySelector('.shopper-picks');
+      if(picks){
+        const current=(config.pick_ids||[]).map(id=>rows.find(x=>x.id===id)).filter(Boolean);
+        const grid=picks.querySelector('#catalog-grid');
+        if(grid)grid.innerHTML=productCards(current);
+        picks.hidden=!current.length;
+      }
       document.querySelectorAll('[data-category],[data-department]').forEach((tile,index)=>{
         const selected=rows.filter(x=>tile.dataset.department?x.department===tile.dataset.department:inCategory(x,tile.dataset.category));
         tile.hidden=!selected.length;
