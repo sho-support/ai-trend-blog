@@ -1,0 +1,198 @@
+{
+  "date_jst": "2026-12-21",
+  "run": "morning",
+  "instructions_and_pinterest_manifest_read": true,
+  "source_pin": {
+    "previous": "777b561b4ce8146a077fd8033229d362e9c19d17",
+    "current": "bb7b6ee0111ae8a88a0eb5f35550f9fe5edf075c",
+    "branch": "improve/oza-consumption-20261221",
+    "main_template_rollback": false
+  },
+  "work": {
+    "new_articles": 0,
+    "existing_guides_substantially_improved": 1,
+    "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+    "changes": [
+      "Added24/48bottle consumption plan for4frequencies, with12/24,24/48,48/96,72/144days.",
+      "Explained dispatch60days remaining is not arrival60days guarantee and does not support96days storage assumption; opened bottles excluded.",
+      "Refreshed datedDec20 buyer observations readDec21; positive label disposal/home delivery and request for more labelless flavours, no invented review or usage.",
+      "Replaced outdated sale-expiry introduction with evergreen selected-flavour/order-total comparison.2370yen remains hypothetical, not claimed current offer.",
+      "Added official24bottle source while preserving photos, current merchant CTA, unit-price tool and previous editorial/homepage expiry corrections."
+    ]
+  },
+  "research": {
+    "checked_jst": "2026-12-21",
+    "primary_sources": [
+      "https://www.ld-company.com/products/detail/oza-1.html",
+      "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
+      "https://www.lifedrink.jp/Form/Product/ProductDetail.aspx?pid=OZASODA-plain-nl-500&shop=0"
+    ],
+    "verification_scope": "Manufacturer ingredients/storage/opened-bottle instructions; direct sellers24/48composition and shipping60day shelf-life. Dec20 selected buyer posts. Not all reviews or live price quotation.",
+    "older_verification_dates_preserved": {
+      "rakuten_delivery": "2026-12-07",
+      "yahoo_reviews": "2026-11-25"
+    },
+    "calculations": [
+      {
+        "frequency": "2bottles/day",
+        "bottles24_days": 12,
+        "bottles48_days": 24
+      },
+      {
+        "frequency": "1bottle/day",
+        "bottles24_days": 24,
+        "bottles48_days": 48
+      },
+      {
+        "frequency": "1bottle/2days",
+        "bottles24_days": 48,
+        "bottles48_days": 96
+      },
+      {
+        "frequency": "1bottle/3days",
+        "bottles24_days": 72,
+        "bottles48_days": 144
+      }
+    ]
+  },
+  "feed": {
+    "run_id": 50642368930,
+    "conclusion": "success",
+    "updated_at": "2026-12-21T00:14:13.103078+09:00",
+    "item_count": 1166
+  },
+  "buffer": {
+    "checked_at": "2026-12-20T22:58:25.709138+00:00",
+    "channel_id": "6aec855be29c69a1716f545b",
+    "method": "buffer_api_read_only",
+    "mutation_performed": false,
+    "window_days": 15,
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 14,
+    "effective_last_sent_at": "2026-12-11T23:06:24.914Z",
+    "effective_cooldown_active": false,
+    "posted_today_jst": false,
+    "dispatch_blocked": false,
+    "last_sent_at": "2026-12-11T23:06:24.914Z",
+    "hours_since_last_sent": 215.867,
+    "cooldown_active": false,
+    "posts": [
+      {
+        "id": "6b1c81ef6dc694db6416fd2e",
+        "status": "sent",
+        "sent_at": "2026-12-11T23:06:24.914Z",
+        "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+        "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+        "image_assets": 1
+      },
+      {
+        "id": "6b1a885f82ad3202d45a37f8",
+        "status": "sent",
+        "sent_at": "2026-12-10T11:09:20.906Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+        "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
+        "image_assets": 1
+      },
+      {
+        "id": "6b173a1e42e81a2a5864e728",
+        "status": "sent",
+        "sent_at": "2026-12-07T22:58:39.361Z",
+        "external_link": "https://x.com/2118159508677799936/status/2130074536737382477",
+        "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
+        "image_assets": 1
+      }
+    ]
+  },
+  "pinterest": {
+    "checked_at": "2026-12-20T22:58:25.708880+00:00",
+    "method": "existing_buffer_api_read_only",
+    "product_x_identity_verified": true,
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "pinterest_available": false,
+    "account_registration_history": "unknown",
+    "mutation_performed": false
+  },
+  "distribution": {
+    "new_posts_sent": 0,
+    "send_attempt_performed": false,
+    "reason": "Monday editorial work; updated article not yet publicly verified. Preserved sent receipts and expired_unsent Dec19 manifest.",
+    "no_duplicate_connection_request": true
+  },
+  "metrics": {
+    "new_revenue_measurement": false,
+    "last_measured_report": "growth/continuous-log/2026-12-20-evening.json",
+    "search_clicks": null,
+    "actual_visits": null,
+    "site_outbound_merchant_clicks": null,
+    "claim_of_sales_or_traffic_increase": false
+  },
+  "secret_values_requested_or_displayed": false,
+  "next": [
+    "Publish current tested fixed ref after existing credential recovery and verify live HTTP/canonical/current offers/photos/PC/mobile.",
+    "On next eligible distribution day select a verified live article and create a fresh unique campaign; never reuse expired manifest.",
+    "Continue the acquisition task despite partial publication blocker."
+  ],
+  "independent_human_review": false,
+  "publication": {
+    "run_id": 50691852399,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/50691852399",
+    "previous_same_source_validation_run": 50691828851,
+    "prepublication": [
+      {
+        "name": "Build only the three portals",
+        "conclusion": "success"
+      },
+      {
+        "name": "Refresh approved public product feed without renewing old offers",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install isolated rendering tools",
+        "conclusion": "success"
+      },
+      {
+        "name": "Check every category text block before deployment",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify unit-price calculator and input boundaries",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify gift article in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify refreshed water guide in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify Tiger buying guide in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify Yokumoku year-end guide in ten rendering passes before publication",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify story offer expiry and purchase recovery before publication",
+        "conclusion": "success"
+      }
+    ],
+    "auth": [
+      "2026-12-20T23:03:57.1800634Z {\"cloudflare_auth_diagnostic\":\"user\",\"http_status\":200,\"token_status\":\"expired\",\"error_codes\":[]}",
+      "2026-12-20T23:03:57.2606284Z {\"cloudflare_auth_diagnostic\":\"account\",\"http_status\":401,\"token_status\":\"unconfirmed\",\"error_codes\":[1000]}",
+      "2026-12-20T23:03:57.2613483Z Error: Cloudflare account check HTTP 401"
+    ],
+    "pass": [
+      "2026-12-20T23:02:58.8489199Z PASS ten refreshed water-guide rendering passes",
+      "2026-12-20T23:03:56.8419476Z PASS 30 story-offer cases, 10 Tfal recovery widths and 10 homepage-pick refresh/expiry/recovery widths"
+    ],
+    "deploy": "skipped",
+    "live_revision_verified": false,
+    "status": "prepublication_passed_unpublished_expired_existing_credential",
+    "public_HTTP200_canonical_PC_mobile": "New revision not deployed; not claimed verified live."
+  }
+}
