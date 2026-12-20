@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T22:58:53.215826+00:00",
+  "checked_at": "2026-12-20T11:03:08.935943+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
@@ -12,7 +12,7 @@
   "posted_today_jst": false,
   "dispatch_blocked": false,
   "last_sent_at": "2026-12-11T23:06:24.914Z",
-  "hours_since_last_sent": 191.875,
+  "hours_since_last_sent": 203.946,
   "cooldown_active": false,
   "posts": [
     {
@@ -37,14 +37,6 @@
       "sent_at": "2026-12-07T22:58:39.361Z",
       "external_link": "https://x.com/2118159508677799936/status/2130074536737382477",
       "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
-      "image_assets": 1
-    },
-    {
-      "id": "6b1348bda9e9f3efc0df423e",
-      "status": "sent",
-      "sent_at": "2026-12-04T23:11:59.200Z",
-      "external_link": "https://x.com/2118159508677799936/status/2128990727799460281",
-      "text": "[PR] 年末の職場への手土産に。\nヨックモック サンク デリスは、シガールなど5種類の焼き菓子を詰めた40個入り。個包装で、20人へ2個ずつ配れる数量です。\n※同じ味を全員には配れません。包装・到着日を確認。\n楽天市場↓\nhttps://a.r10.to/hgjpVM\n25個入りとの比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift?utm_source=x&utm_medium=social&utm_campaign=yokumoku_photo_20261205",
       "image_assets": 1
     }
   ]
