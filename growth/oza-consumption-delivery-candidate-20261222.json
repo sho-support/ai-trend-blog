@@ -1,0 +1,24 @@
+{
+  "type": "editorial_delivery_candidate",
+  "status": "blocked_pending_live_article_verification",
+  "send_enabled": false,
+  "not_a_send_manifest": true,
+  "prepared_date_jst": "2026-12-22",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+  "required_source_revision": "3c39f2728676573623ae73b401eff6831d2bb04f",
+  "previous_sent_receipt": "growth/oza-plain-photo-launch-20261208-receipt.json",
+  "previous_sent_at": "2026-12-07T22:58:39.361Z",
+  "url_14day_threshold_utc": "2026-12-21T22:58:39.361Z",
+  "photo_rights_record": "growth/oza-plain-photo-rights-20261207.json",
+  "photo_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/item-soda/ozasoda/oza-pl-pl-48.jpg?_ex=400x400",
+  "affiliate_url": "https://a.r10.to/hFnPJg",
+  "draft_text": "[PR] 毎日の割り材を、飲むペースに合わせて。\nOZA SODA プレーン500ml×48本は、2人で毎日1本ずつなら24日分。\n1人で2日に1本なら96日分になるので、24本も比較。発送時の賞味期限条件と、届いたボトルの期限を確認してください。\n楽天で味・本数・送料を確認↓\nhttps://a.r10.to/hFnPJg\n24本・48本の消費日数と単価比較↓\n{{fresh_campaign_utm_article_url}}",
+  "new_content_basis": "Dec21 article adds four consumption-pace rows and explains shipping shelf-life versus arrival guarantee; cannot claim those rows live before public check.",
+  "requirements_before_send": [
+    "Confirm required revised article actually public with new_consumption_table, HTTP200/canonical/photo and current eligible purchase CTA atPC/mobile widths.",
+    "Recheck exact photographed labelled plain48variant, current merchant page and photo availability; no current price or delivery guarantee in text.",
+    "Fresh complete Buffer history and receipt reconciliation; enforce24h,max1post/day and14dayURL rule atactualtime.",
+    "Create fresh unique dated send manifest with UTM and expiry only after allchecks; persist attempt_started before single mutation and verify sent/externalLink/image.",
+    "Never submit this candidate directly or reuse expired Dec19 campaign."
+  ]
+}
