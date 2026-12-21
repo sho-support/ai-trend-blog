@@ -20,5 +20,14 @@
     "Fresh complete Buffer history and receipt reconciliation; enforce24h,max1post/day and14dayURL rule atactualtime.",
     "Create fresh unique dated send manifest with UTM and expiry only after allchecks; persist attempt_started before single mutation and verify sent/externalLink/image.",
     "Never submit this candidate directly or reuse expired Dec19 campaign."
-  ]
+  ],
+  "last_public_check": {
+    "checked_at": "2026-12-21T23:02:54.898Z",
+    "run_id": 50920450348,
+    "new_consumption_table": false,
+    "origin_feed_updated_at": "2026-12-12T11:26:46.649405+09:00",
+    "origin_feed_expired_items": 1169,
+    "eligible_current_purchase_path_verified": false,
+    "send_enabled": false
+  }
 }
