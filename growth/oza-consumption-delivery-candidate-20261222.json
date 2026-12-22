@@ -29,5 +29,14 @@
     "origin_feed_expired_items": 1169,
     "eligible_current_purchase_path_verified": false,
     "send_enabled": false
+  },
+  "evening_research_20261222": {
+    "merchant_url": "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
+    "confirmed": "48bottles=24x2; seller indicates dispatch shelf-life60days or more. No variant checkout or current photographed-variant quotation.",
+    "sale_title_observed": "Lower-bound sale title withDec26 10:59deadline; not generalized to labelled plain variant or added to draft.",
+    "sns_guidance_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "sns_guidance_scope": "X affiliate links allowed, repetitive spam and affiliate-link replies prohibited. This read does not newly authorize any photograph.",
+    "photo_rights_status": "Existing authenticated builder provenance retained; exact asset/variant must be rechecked at send.",
+    "read_date_jst": "2026-12-22"
   }
 }
