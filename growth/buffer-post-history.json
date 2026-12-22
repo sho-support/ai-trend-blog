@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T23:00:01.162573+00:00",
+  "checked_at": "2026-12-22T11:04:48.294311+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
@@ -12,7 +12,7 @@
   "posted_today_jst": false,
   "dispatch_blocked": false,
   "last_sent_at": "2026-12-11T23:06:24.914Z",
-  "hours_since_last_sent": 239.893,
+  "hours_since_last_sent": 251.973,
   "cooldown_active": false,
   "posts": [
     {
