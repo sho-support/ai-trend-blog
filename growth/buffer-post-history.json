@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T11:04:48.294311+00:00",
+  "checked_at": "2026-12-22T23:01:18.492237+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
@@ -12,7 +12,7 @@
   "posted_today_jst": false,
   "dispatch_blocked": false,
   "last_sent_at": "2026-12-11T23:06:24.914Z",
-  "hours_since_last_sent": 251.973,
+  "hours_since_last_sent": 263.915,
   "cooldown_active": false,
   "posts": [
     {
@@ -29,14 +29,6 @@
       "sent_at": "2026-12-10T11:09:20.906Z",
       "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
       "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
-      "image_assets": 1
-    },
-    {
-      "id": "6b173a1e42e81a2a5864e728",
-      "status": "sent",
-      "sent_at": "2026-12-07T22:58:39.361Z",
-      "external_link": "https://x.com/2118159508677799936/status/2130074536737382477",
-      "text": "[PR] 年末の割り材を箱で備えたい人へ。\nOZA SODA プレーンは、水と炭酸だけの無糖炭酸水。500ml×48本で、2人が毎日1本ずつなら24日分です。\n※中身だけで約24kg。置き場所と送料を確認。\n楽天市場↓\nhttps://a.r10.to/hFnPJg\n24本との単価比較・飲み切る目安↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_plain_photo_20261208",
       "image_assets": 1
     }
   ]
