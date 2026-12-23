@@ -119,3 +119,5 @@ jobs:
 # Wednesday evening receipt reconciliation 2026-12-23; read only.
 
 # Morning read-only reconciliation after Cloudflare recovery: 2026-12-24 JST.
+
+# Reconcile the December 24 confirmed sent receipt after delivery; read only.
