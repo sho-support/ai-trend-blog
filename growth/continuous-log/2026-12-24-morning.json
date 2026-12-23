@@ -1,0 +1,667 @@
+{
+  "date_jst": "2026-12-24",
+  "run": "morning",
+  "previous_records_read": [
+    "growth/CONTINUOUS_ACQUISITION.md",
+    "growth/pinterest-launch.json",
+    "growth/continuous-log/2026-12-23-evening.json",
+    "growth/continuous-log/2026-12-24-token-recovery.json",
+    "growth/oza-plain-photo-launch-20261208-receipt.json",
+    "growth/buffer-post-history.json",
+    "growth/buffer-connection-check.json"
+  ],
+  "source_pin": {
+    "current": "ca2622d48a01c087dd383d7f573d20f54714e53c",
+    "unchanged": true,
+    "main_template_rollback": false
+  },
+  "feed": {
+    "run_id": 51383439993,
+    "job_id": 158758912599,
+    "result": "success",
+    "commit": "8bfaa54e35f1b41a5959620028471d6ed98591fd",
+    "updated_at": "2026-12-24T01:35:39.093647+09:00",
+    "count": 1165,
+    "expired_items": 0,
+    "public_http": 200
+  },
+  "publication": {
+    "run_id": 51388371373,
+    "job_id": 158776166309,
+    "result": "success",
+    "source_pin_preserved": true,
+    "public_observation": {
+      "checked_at": "2026-12-23T17:02:29.987Z",
+      "read_only": true,
+      "publication_success_claimed": false,
+      "qa_parameter": true,
+      "pages": [
+        {
+          "width": 320,
+          "path": "/products/",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+          "title": "モノより｜家電・PC・食品をジャンルから探す",
+          "overflow": false,
+          "visible_categories": 18,
+          "visible_purchase_links": [
+            {
+              "id": "rakuten-yokumoku-10000435",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            },
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            }
+          ],
+          "visible_product_photos": [
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": false
+            },
+            {
+              "loaded": false
+            },
+            {
+              "loaded": false
+            }
+          ],
+          "new_consumption_table": false,
+          "unit_article_links": []
+        },
+        {
+          "width": 320,
+          "path": "/products/stories/sparkling-water-case-cost",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+          "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+          "overflow": false,
+          "visible_categories": 0,
+          "visible_purchase_links": [
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            },
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            }
+          ],
+          "visible_product_photos": [
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            }
+          ],
+          "new_consumption_table": true,
+          "unit_article_links": []
+        },
+        {
+          "width": 320,
+          "path": "/products/tools/unit-price",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+          "overflow": false,
+          "visible_categories": 0,
+          "visible_purchase_links": [],
+          "visible_product_photos": [],
+          "new_consumption_table": false,
+          "unit_article_links": [
+            "/products/stories/sparkling-water-case-cost",
+            "/products/stories/yokumoku-delices-gift"
+          ],
+          "calculator": {
+            "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+            "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+            "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+            "zero_count": "両方の入力が揃うと単価を比較できます。",
+            "passed": true
+          }
+        },
+        {
+          "width": 390,
+          "path": "/products/",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+          "title": "モノより｜家電・PC・食品をジャンルから探す",
+          "overflow": false,
+          "visible_categories": 18,
+          "visible_purchase_links": [
+            {
+              "id": "rakuten-yokumoku-10000435",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            },
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            }
+          ],
+          "visible_product_photos": [
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": false
+            },
+            {
+              "loaded": false
+            },
+            {
+              "loaded": false
+            }
+          ],
+          "new_consumption_table": false,
+          "unit_article_links": []
+        },
+        {
+          "width": 390,
+          "path": "/products/stories/sparkling-water-case-cost",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+          "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+          "overflow": false,
+          "visible_categories": 0,
+          "visible_purchase_links": [
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            },
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            }
+          ],
+          "visible_product_photos": [
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            }
+          ],
+          "new_consumption_table": true,
+          "unit_article_links": []
+        },
+        {
+          "width": 390,
+          "path": "/products/tools/unit-price",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+          "overflow": false,
+          "visible_categories": 0,
+          "visible_purchase_links": [],
+          "visible_product_photos": [],
+          "new_consumption_table": false,
+          "unit_article_links": [
+            "/products/stories/sparkling-water-case-cost",
+            "/products/stories/yokumoku-delices-gift"
+          ],
+          "calculator": {
+            "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+            "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+            "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+            "zero_count": "両方の入力が揃うと単価を比較できます。",
+            "passed": true
+          }
+        },
+        {
+          "width": 1440,
+          "path": "/products/",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+          "title": "モノより｜家電・PC・食品をジャンルから探す",
+          "overflow": false,
+          "visible_categories": 18,
+          "visible_purchase_links": [
+            {
+              "id": "rakuten-yokumoku-10000435",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            },
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            }
+          ],
+          "visible_product_photos": [
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            },
+            {
+              "loaded": false
+            }
+          ],
+          "new_consumption_table": false,
+          "unit_article_links": []
+        },
+        {
+          "width": 1440,
+          "path": "/products/stories/sparkling-water-case-cost",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+          "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+          "overflow": false,
+          "visible_categories": 0,
+          "visible_purchase_links": [
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            },
+            {
+              "id": "rakuten-lifedrinkcompany-10000022",
+              "host": "hb.afl.rakuten.co.jp",
+              "expired_initial_offer": false
+            }
+          ],
+          "visible_product_photos": [
+            {
+              "loaded": true
+            },
+            {
+              "loaded": true
+            }
+          ],
+          "new_consumption_table": true,
+          "unit_article_links": []
+        },
+        {
+          "width": 1440,
+          "path": "/products/tools/unit-price",
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+          "overflow": false,
+          "visible_categories": 0,
+          "visible_purchase_links": [],
+          "visible_product_photos": [],
+          "new_consumption_table": false,
+          "unit_article_links": [
+            "/products/stories/sparkling-water-case-cost",
+            "/products/stories/yokumoku-delices-gift"
+          ],
+          "calculator": {
+            "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+            "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+            "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+            "zero_count": "両方の入力が揃うと単価を比較できます。",
+            "passed": true
+          }
+        }
+      ],
+      "feed": {
+        "http_status": 200,
+        "updated_at": "2026-12-24T01:35:39.093647+09:00",
+        "items": 1165,
+        "expired_items": 0
+      }
+    },
+    "pre_and_post_checks": "Feed refresh, category text, unit-price, ten-pass article renderings, expiry/recovery, Cloudflare credentials/deploy, public crawl/canonical, images/ratings/mobile, sitemap notification and evidence passed. GA tag and notification do not imply traffic or indexing."
+  },
+  "new_articles": 0,
+  "existing_article_improvements_this_run": 0,
+  "article_priority": {
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+    "reason": "Dec21 substantive new consumption angle was blocked by then-expired Cloudflare token; recovered actual live publication now confirmed. Prior OZA Dec8 was 16d+ ago and prior 14d constraint expired. More recent Hitotoe and Tiger introductions are within their respective 14-day periods at morning execution. Used previously documented exact approved OZA photograph instead of unverified product images; did not claim all other articles comprehensively cleared for unintroduced status."
+  },
+  "research": {
+    "primary_sources": [
+      "https://www.lifedrink.jp/Form/Product/ProductDetail.aspx?pid=OZASODA-plain-500&shop=0",
+      "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/"
+    ],
+    "sns_guidance": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "checked_date": "2026-12-24",
+    "confirmed": [
+      "Manufacturer direct store 24×500mL, seller 48×500mL (24×2), both dispatch with at least 60 days until best-before.",
+      "At one bottle per two days, 24 bottles=48 days and 48 bottles=96 days; dispatch threshold is not arrival freshness guarantee."
+    ],
+    "no_current_variant_price_claim": true,
+    "image_rights": "growth/oza-plain-photo-rights-20261207.json"
+  },
+  "distribution": {
+    "new_posts_sent": 1,
+    "channel": "@monoyori_sale",
+    "campaign_id": "monoyori_oza_consumption_photo_20261224",
+    "manifest": "growth/oza-consumption-photo-launch-20261224.json",
+    "receipt": "growth/oza-consumption-photo-launch-20261224-receipt.json",
+    "receipt_blob": "57e9999831159f37638043db8fdbb0dad26f040b",
+    "pre_mutation_claim_commit": "ef569db5abf3a220530d55642a71df7fbea9384f",
+    "claim_preserved_before_send": true,
+    "workflow_run": 51458843970,
+    "job_id": 159018761583,
+    "workflow_conclusion": "success",
+    "post": {
+      "id": "6b2c52cf2880381f191cc178",
+      "text": "[PR] 炭酸水、箱買いは飲み切る日数から。\nOZA SODA プレーン500ml。1人で2日に1本なら24本は48日分、48本は96日分。発送時に賞味期限60日以上との店の案内。届いた商品の期限も確認。\n楽天で味・送料を確認↓\nhttps://a.r10.to/hFnPJg\n日数・単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_consumption_photo_20261224",
+      "status": "sent",
+      "dueAt": "2026-12-23T23:01:35.199Z",
+      "sentAt": "2026-12-23T23:01:36.440Z",
+      "externalLink": "https://twitter.com/monoyori_sale/status/2135873485326963110",
+      "channelId": "6aec855be29c69a1716f545b",
+      "assets": [
+        {
+          "id": null,
+          "mimeType": "image/jpeg"
+        }
+      ]
+    },
+    "sent_jst": "2026-12-24T08:01:36.440+09:00",
+    "history_pre_send": {
+      "checked_at": "2026-12-23T23:01:31.495482+00:00",
+      "channel_id": "6aec855be29c69a1716f545b",
+      "complete": true,
+      "receipt_reconciled": true,
+      "sent_count": 8,
+      "latest_sent_at": "2026-12-11T23:06:24.914Z",
+      "mutation_performed": false
+    },
+    "post_send_history_run": 51459234569,
+    "post_send_history": {
+      "checked_at": "2026-12-23T23:02:17.111672+00:00",
+      "channel_id": "6aec855be29c69a1716f545b",
+      "method": "buffer_api_read_only",
+      "mutation_performed": false,
+      "window_days": 15,
+      "window_start": "2026-12-08T23:02:17.111672+00:00",
+      "complete": true,
+      "receipt_reconciled": true,
+      "known_receipt_count": 15,
+      "effective_last_sent_at": "2026-12-23T23:01:36.440Z",
+      "effective_cooldown_active": true,
+      "posted_today_jst": true,
+      "dispatch_blocked": true,
+      "last_sent_at": "2026-12-23T23:01:36.440Z",
+      "hours_since_last_sent": 0.011,
+      "cooldown_active": true,
+      "posts": [
+        {
+          "id": "6b2c52cf2880381f191cc178",
+          "status": "sent",
+          "sent_at": "2026-12-23T23:01:36.440Z",
+          "external_link": "https://x.com/2118159508677799936/status/2135873485326963110",
+          "text": "[PR] 炭酸水、箱買いは飲み切る日数から。\nOZA SODA プレーン500ml。1人で2日に1本なら24本は48日分、48本は96日分。発送時に賞味期限60日以上との店の案内。届いた商品の期限も確認。\n楽天で味・送料を確認↓\nhttps://a.r10.to/hFnPJg\n日数・単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_consumption_photo_20261224",
+          "image_assets": 1
+        },
+        {
+          "id": "6b1c81ef6dc694db6416fd2e",
+          "status": "sent",
+          "sent_at": "2026-12-11T23:06:24.914Z",
+          "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+          "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
+          "image_assets": 1
+        },
+        {
+          "id": "6b1a885f82ad3202d45a37f8",
+          "status": "sent",
+          "sent_at": "2026-12-10T11:09:20.906Z",
+          "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+          "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
+          "image_assets": 1
+        }
+      ]
+    },
+    "old_receipts_preserved": true,
+    "attempts": 1,
+    "no_unconditional_retry": true,
+    "weighted_length": 259,
+    "verification": "Dedicated run preflight passed all ten article widths HTTP200/canonical, cover photo, visible current purchase CTA and consumption table, no overflow, top/list routes, live unexpired approved feed, calculator shipping/zero/reset, merchant affiliate redirect and exact labelled plain 48 selection, photo HTTP200/image type and old affiliate builder rights. Post status sent, externalLink and image/jpeg; subsequent API read confirmed same post and one image. Screenshots and proof artifact saved.",
+    "proof_artifact": [
+      {
+        "id": 17716197141,
+        "name": "oza-consumption-photo-proof-20261224"
+      }
+    ],
+    "self_affiliate_redirect_qa_not_counted_as_acquisition": true,
+    "independent_human_review": false
+  },
+  "pinterest": {
+    "checked_at": "2026-12-23T23:02:17.111450+00:00",
+    "method": "existing_buffer_api_read_only",
+    "product_x_identity_verified": true,
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "pinterest_available": false,
+    "account_registration_history": "unknown",
+    "mutation_performed": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "actual_visits": null,
+    "site_merchant_clicks": null,
+    "settled_revenue": null,
+    "note": "Not retrieved this Thursday; no zero or growth inference. Site QA parameter and own affiliate path verification are not reader acquisitions."
+  },
+  "unresolved": [
+    "No connected Pinterest channel/board; no new connection request.",
+    "Some homepage lazy-load photos not loaded at observer snapshot although independent rendered photos/ratings/mobile step passed; do not claim every image loaded.",
+    "Actual external click and commission measurements remain unavailable this run."
+  ],
+  "next": [
+    "Evening: read actual history, posted_today and 24h lock; no second send today.",
+    "Friday: research high purchase intent with 2+ primary sources; one substantive article or existing article improvement as quality allows.",
+    "Next eligible X send earliest 2026-12-25 08:01:36 JST (subject to distribution weekday, fresh history, live availability, and same URL 14d gap); OZA same URL earliest 2027-01-07 08:01:36 JST and substantive new update required."
+  ],
+  "new_cost": 0,
+  "gemini_api_restarted": false,
+  "secret_values_read_or_displayed": false,
+  "other_customer_sites_or_accounts_modified": false
+}
