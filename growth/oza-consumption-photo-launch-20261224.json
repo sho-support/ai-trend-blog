@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_oza_consumption_photo_20261224",
-  "status": "reviewed_pending_one_shot",
+  "status": "published",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
   "channel_id": "6aec855be29c69a1716f545b",
   "image_source": "rakuten_affiliate_item_link_builder",
@@ -41,5 +41,10 @@
       "weighted_limit": true
     },
     "independent_human_review": false
-  }
+  },
+  "sender_status": "completed",
+  "receipt_status": "sent_externalLink_image_confirmed",
+  "sent_at": "2026-12-23T23:01:36.440Z",
+  "external_link": "https://twitter.com/monoyori_sale/status/2135873485326963110",
+  "workflow_run": 51458843970
 }
