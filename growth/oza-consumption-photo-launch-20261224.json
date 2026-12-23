@@ -1,0 +1,45 @@
+{
+  "campaign_id": "monoyori_oza_consumption_photo_20261224",
+  "status": "reviewed_pending_one_shot",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/lifedrinkcompany/cabinet/item-soda/ozasoda/oza-pl-pl-48.jpg?_ex=400x400",
+  "image_alt_text": "OZA SODA プレーン500ml。ラベル付きの透明ボトル2本を白背景に置いた販売店提供の商品写真。紹介する購入先は48本セットです。",
+  "affiliate_url": "https://a.r10.to/hFnPJg",
+  "not_before": "2026-12-23T15:00:00+00:00",
+  "expires_at": "2026-12-24T14:59:59+00:00",
+  "text": "[PR] 炭酸水、箱買いは飲み切る日数から。\nOZA SODA プレーン500ml。1人で2日に1本なら24本は48日分、48本は96日分。発送時に賞味期限60日以上との店の案内。届いた商品の期限も確認。\n楽天で味・送料を確認↓\nhttps://a.r10.to/hFnPJg\n日数・単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_consumption_photo_20261224",
+  "rights_evidence": "growth/oza-plain-photo-rights-20261207.json",
+  "receipt_path": "growth/oza-consumption-photo-launch-20261224-receipt.json",
+  "previous_sent_receipt": "growth/oza-plain-photo-launch-20261208-receipt.json",
+  "new_content_basis": "Dec21 revised table: one person every other day, 24/48 bottles = 48/96 days. Shipment threshold not guaranteed arrival shelf life. Prior Dec8 post only two-person daily consumption/storage.",
+  "sources_rechecked_jst": "2026-12-24",
+  "primary_sources": [
+    "https://www.lifedrink.jp/Form/Product/ProductDetail.aspx?pid=OZASODA-plain-500&shop=0",
+    "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/"
+  ],
+  "sns_policy": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "weighted_length": 259,
+  "checks_required": [
+    "Fresh public 10-width article and table, approved current public feed with eligible visible purchase link, unit tool; exact labelled plain 48 variant, rights matching asset and affiliate redirect",
+    "Complete current Buffer history, receipt reconciliation, JST date and 24h/14d limits, no previous attempt; single durable claim before API mutation",
+    "Sent status and external post link with image MIME confirmation; no unconditional retry"
+  ],
+  "pre_send_content_review": {
+    "checks": {
+      "disclosure": true,
+      "correct_channel": true,
+      "photo_exact": true,
+      "affiliate_exact": true,
+      "article_link": true,
+      "quantity_math": true,
+      "no_price_claim": true,
+      "no_arrival_guarantee": true,
+      "new_angle": true,
+      "weighted_limit": true
+    },
+    "independent_human_review": false
+  }
+}
