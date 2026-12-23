@@ -1,6 +1,6 @@
 {
   "type": "editorial_delivery_candidate",
-  "status": "blocked_pending_live_article_verification",
+  "status": "promoted_after_live_recovery_and_published",
   "send_enabled": false,
   "not_a_send_manifest": true,
   "prepared_date_jst": "2026-12-22",
@@ -22,13 +22,14 @@
     "Never submit this candidate directly or reuse expired Dec19 campaign."
   ],
   "last_public_check": {
-    "checked_at": "2026-12-22T11:06:26.558Z",
-    "run_id": 51041259989,
-    "new_consumption_table": false,
-    "origin_feed_updated_at": "2026-12-12T11:26:46.649405+09:00",
-    "origin_feed_expired_items": 1169,
-    "eligible_current_purchase_path_verified": false,
-    "send_enabled": false
+    "checked_at": "2026-12-23T17:02:29.987Z",
+    "run_id": 51388371373,
+    "new_consumption_table": true,
+    "origin_feed_updated_at": "2026-12-24T01:35:39.093647+09:00",
+    "origin_feed_expired_items": 0,
+    "eligible_current_purchase_path_verified": true,
+    "send_enabled": false,
+    "note": "New one-shot campaign published only after fresh dedicated ten-width and variant checks; candidate remains not a send manifest."
   },
   "evening_research_20261222": {
     "merchant_url": "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48/",
@@ -38,5 +39,9 @@
     "sns_guidance_scope": "X affiliate links allowed, repetitive spam and affiliate-link replies prohibited. This read does not newly authorize any photograph.",
     "photo_rights_status": "Existing authenticated builder provenance retained; exact asset/variant must be rechecked at send.",
     "read_date_jst": "2026-12-22"
-  }
+  },
+  "published_via_manifest": "growth/oza-consumption-photo-launch-20261224.json",
+  "published_receipt": "growth/oza-consumption-photo-launch-20261224-receipt.json",
+  "published_at": "2026-12-23T23:01:36.440Z",
+  "external_link": "https://twitter.com/monoyori_sale/status/2135873485326963110"
 }
