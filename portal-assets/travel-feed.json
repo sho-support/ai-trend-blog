@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:56:51.333216+09:00",
+  "updated_at": "2026-12-23T10:28:12.482215+09:00",
   "source": "https://openapi.rakuten.co.jp/engine/api/Travel/KeywordHotelSearch/20260731",
   "note": "PR・楽天トラベル公式API。宿泊日ごとの空き室・料金・会場からの距離は未確認。",
   "items": [
@@ -11,7 +11,7 @@
       "address": "北海道札幌市西区琴似二条5-4-5",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D27785",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-札幌-635",
@@ -21,7 +21,7 @@
       "address": "北海道札幌市中央区北4条西4丁目",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D635",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-札幌-180702",
@@ -31,17 +31,7 @@
       "address": "北海道札幌市中央区南9条西15-2-1",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D180702",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
-    },
-    {
-      "id": "travel-帯広-28374",
-      "prefecture": "北海道",
-      "city": "帯広",
-      "name": "トイピルカ北帯広ユースホステル",
-      "address": "北海道河東郡音更町字下士幌北４線東52-8",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28374",
-      "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-帯広-199130",
@@ -51,7 +41,17 @@
       "address": "北海道帯広市西17条南1-25",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D199130",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
+    },
+    {
+      "id": "travel-帯広-28374",
+      "prefecture": "北海道",
+      "city": "帯広",
+      "name": "トイピルカ北帯広ユースホステル",
+      "address": "北海道河東郡音更町字下士幌北４線東52-8",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D28374",
+      "affiliate": true,
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-帯広-195689",
@@ -61,7 +61,7 @@
       "address": "北海道帯広市西3条北3-3-25　RAKUNTO帯広北",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D195689",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-仙台-67862",
@@ -71,7 +71,7 @@
       "address": "鹿児島県薩摩川内市鳥追町7-5",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67862",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-仙台-202452",
@@ -81,7 +81,7 @@
       "address": "宮城県仙台市青葉区立町4-5",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D202452",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-仙台-151339",
@@ -91,7 +91,7 @@
       "address": "宮城県仙台市宮城野区榴岡1-7-3",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D151339",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-弘前-165592",
@@ -101,7 +101,7 @@
       "address": "青森県弘前市駅前町14-2",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D165592",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-弘前-72783",
@@ -111,7 +111,7 @@
       "address": "青森県弘前市駅前１―１―１",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D72783",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-弘前-14932",
@@ -121,7 +121,7 @@
       "address": "青森県弘前市土手町126",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D14932",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-東京-74732",
@@ -131,7 +131,7 @@
       "address": "千葉県浦安市舞浜29-1",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D74732",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-東京-74733",
@@ -141,7 +141,7 @@
       "address": "千葉県浦安市舞浜1-13",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D74733",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-東京-151431",
@@ -151,7 +151,7 @@
       "address": "千葉県浦安市明海7-1-1",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D151431",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-大阪-176735",
@@ -161,7 +161,7 @@
       "address": "大阪府大阪市中央区南本町1-5-11",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D176735",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-大阪-161068",
@@ -171,7 +171,7 @@
       "address": "山梨県南巨摩郡早川町赤沢186",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D161068",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-大阪-1215",
@@ -181,7 +181,7 @@
       "address": "大阪府大阪市北区梅田1-8-8",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D1215",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-京都-130583",
@@ -191,7 +191,7 @@
       "address": "京都府京都市下京区納屋町418",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D130583",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-京都-178921",
@@ -201,7 +201,7 @@
       "address": "京都府京都市南区東九条上御霊町52",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D178921",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-京都-179755",
@@ -211,7 +211,7 @@
       "address": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町3",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D179755",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-佐賀-197823",
@@ -221,7 +221,7 @@
       "address": "佐賀県佐賀市唐人2-6-23",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D197823",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-佐賀-39335",
@@ -231,17 +231,17 @@
       "address": "山梨県甲州市塩山牛奥5532",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D39335",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
-      "id": "travel-佐賀-136806",
+      "id": "travel-佐賀-67850",
       "prefecture": "佐賀県",
       "city": "佐賀",
-      "name": "ＨＯＴＥＬ　ＡＺ　佐賀鳥栖店",
-      "address": "佐賀県鳥栖市原町1080番地",
-      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D136806",
+      "name": "コンフォートホテル佐賀",
+      "address": "佐賀県佐賀市駅前中央1-14-38",
+      "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D67850",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-大分-153303",
@@ -251,7 +251,7 @@
       "address": "大分県豊後大野市三重町赤嶺1148-1",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D153303",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-大分-37364",
@@ -261,7 +261,7 @@
       "address": "大分県大分市浜の市2丁目2-1",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D37364",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     },
     {
       "id": "travel-大分-15972",
@@ -271,7 +271,7 @@
       "address": "大分県大分市賀来新川２丁目１番10号",
       "url": "https://hb.afl.rakuten.co.jp/hgc/58f99eed.3fee5b14.58f99eee.360b94fa/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fkw%2FJBe8h%2F%3Ff_no%3D15972",
       "affiliate": true,
-      "expires_at": "2026-12-24T00:56:51.333216+09:00"
+      "expires_at": "2026-12-24T09:28:12.482215+09:00"
     }
   ]
 }
