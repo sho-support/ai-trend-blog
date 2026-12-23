@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_oza_consumption_photo_20261224",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-23T23:01:31.495482+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b2c52cf2880381f191cc178",
+    "text": "[PR] 炭酸水、箱買いは飲み切る日数から。\nOZA SODA プレーン500ml。1人で2日に1本なら24本は48日分、48本は96日分。発送時に賞味期限60日以上との店の案内。届いた商品の期限も確認。\n楽天で味・送料を確認↓\nhttps://a.r10.to/hFnPJg\n日数・単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_consumption_photo_20261224",
+    "status": "sent",
+    "dueAt": "2026-12-23T23:01:35.199Z",
+    "sentAt": "2026-12-23T23:01:36.440Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2135873485326963110",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
