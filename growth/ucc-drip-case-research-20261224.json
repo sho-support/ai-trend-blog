@@ -1,6 +1,6 @@
 {
   "date_jst": "2026-12-24",
-  "status": "source_saved_publication_pending",
+  "status": "published_verified",
   "send_enabled": false,
   "planned_editorial_date_jst": "2026-12-25",
   "title": "UCC 職人の珈琲 36杯・216杯はどちらがお得？1杯単価と期限の比較",
@@ -139,5 +139,20 @@
   "rechecked_jst": "2026-12-25",
   "source_ref": "51f1731f815c142cb72d4b016dd032ddccaa706e",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
-  "publication_workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51683185946"
+  "publication_workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51683291213",
+  "publication_verified_at_utc": "2026-12-24T23:08:33.137Z",
+  "publication_qa": {
+    "pre_widths": 10,
+    "public_widths": 3,
+    "http_status": 200,
+    "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "photo_loaded": true,
+    "exact_affiliate_purchase_link": true,
+    "price_rows": 3,
+    "consumption_rows": 4,
+    "sources": 5,
+    "calculator_link": true,
+    "calculator_verified": true,
+    "overflow": false
+  }
 }
