@@ -1,0 +1,444 @@
+{
+  "date_jst": "2026-12-24",
+  "run": "evening",
+  "checked_at_utc": "2026-12-24T11:02:22.000Z",
+  "previous_records_read": [
+    "growth/CONTINUOUS_ACQUISITION.md",
+    "growth/pinterest-launch.json",
+    "growth/continuous-log/2026-12-24-morning.json",
+    "growth/oza-consumption-photo-launch-20261224-receipt.json",
+    "growth/buffer-post-history.json",
+    "growth/buffer-connection-check.json"
+  ],
+  "source_pin": {
+    "current": "ca2622d48a01c087dd383d7f573d20f54714e53c",
+    "unchanged": true,
+    "main_template_rollback": false
+  },
+  "feed": {
+    "run_id": 51482368498,
+    "job_id": 159097835099,
+    "result": "success",
+    "commit": "6bff17fbfe8abc23ecfa6cf4ed4997741574d392",
+    "updated_at": "2026-12-24T10:26:34.167131+09:00",
+    "count": 1165,
+    "expired_items_at_evening_read": 0,
+    "earliest_expiry": "2026-12-25T00:26:34.167Z",
+    "public_observation": {
+      "http_status": 200,
+      "updated_at": "2026-12-24T10:26:34.167131+09:00",
+      "items": 1165,
+      "expired_items": 0
+    },
+    "public_observed_at": "2026-12-24T02:14:06.233Z",
+    "workflow_url": "https://github.com/sho-support/ai-trend-blog/actions/runs/51482368498"
+  },
+  "publication": {
+    "run_id": 51489095914,
+    "job_id": 159120171354,
+    "result": "success",
+    "workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51489095914",
+    "source_pin_preserved": true,
+    "verified_at": "2026-12-24T02:14:06.233Z",
+    "public_routes": [
+      {
+        "path": "/products/",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/tents",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tents",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/items/rakuten-friend-gift-10011115",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-friend-gift-10011115",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/adjustable-dumbbells-how-to-choose",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/adjustable-dumbbells-how-to-choose",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/tent-first-buying-guide",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tent-first-buying-guide",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/sparkling-water-case-cost",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/yokumoku-delices-gift",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/tools/unit-price",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/tools/gift-quantity",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/gift-quantity",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/hitotoe-cute-selection-for-12-people",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      }
+    ],
+    "read_only_observation": [
+      {
+        "width": 320,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "photos_loaded": 23,
+        "photos_observed": 26,
+        "purchase_links": [
+          {
+            "id": "rakuten-yokumoku-10000435",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "calculator": null,
+        "unit_article_links": [],
+        "new_consumption_table": false,
+        "categories": 18
+      },
+      {
+        "width": 320,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "overflow": false,
+        "photos_loaded": 2,
+        "photos_observed": 2,
+        "purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "calculator": null,
+        "unit_article_links": [],
+        "new_consumption_table": true,
+        "categories": 0
+      },
+      {
+        "width": 320,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "overflow": false,
+        "photos_loaded": 0,
+        "photos_observed": 0,
+        "purchase_links": [],
+        "calculator": {
+          "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+          "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+          "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+          "zero_count": "両方の入力が揃うと単価を比較できます。",
+          "passed": true
+        },
+        "unit_article_links": [
+          "/products/stories/sparkling-water-case-cost",
+          "/products/stories/yokumoku-delices-gift"
+        ],
+        "new_consumption_table": false,
+        "categories": 0
+      },
+      {
+        "width": 390,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "photos_loaded": 23,
+        "photos_observed": 26,
+        "purchase_links": [
+          {
+            "id": "rakuten-yokumoku-10000435",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "calculator": null,
+        "unit_article_links": [],
+        "new_consumption_table": false,
+        "categories": 18
+      },
+      {
+        "width": 390,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "overflow": false,
+        "photos_loaded": 2,
+        "photos_observed": 2,
+        "purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "calculator": null,
+        "unit_article_links": [],
+        "new_consumption_table": true,
+        "categories": 0
+      },
+      {
+        "width": 390,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "overflow": false,
+        "photos_loaded": 0,
+        "photos_observed": 0,
+        "purchase_links": [],
+        "calculator": {
+          "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+          "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+          "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+          "zero_count": "両方の入力が揃うと単価を比較できます。",
+          "passed": true
+        },
+        "unit_article_links": [
+          "/products/stories/sparkling-water-case-cost",
+          "/products/stories/yokumoku-delices-gift"
+        ],
+        "new_consumption_table": false,
+        "categories": 0
+      },
+      {
+        "width": 1440,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "photos_loaded": 25,
+        "photos_observed": 26,
+        "purchase_links": [
+          {
+            "id": "rakuten-yokumoku-10000435",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "calculator": null,
+        "unit_article_links": [],
+        "new_consumption_table": false,
+        "categories": 18
+      },
+      {
+        "width": 1440,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "overflow": false,
+        "photos_loaded": 2,
+        "photos_observed": 2,
+        "purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "calculator": null,
+        "unit_article_links": [],
+        "new_consumption_table": true,
+        "categories": 0
+      },
+      {
+        "width": 1440,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "overflow": false,
+        "photos_loaded": 0,
+        "photos_observed": 0,
+        "purchase_links": [],
+        "calculator": {
+          "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+          "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+          "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+          "zero_count": "両方の入力が揃うと単価を比較できます。",
+          "passed": true
+        },
+        "unit_article_links": [
+          "/products/stories/sparkling-water-case-cost",
+          "/products/stories/yokumoku-delices-gift"
+        ],
+        "new_consumption_table": false,
+        "categories": 0
+      }
+    ],
+    "notes": "既存定期公開の最新成功と公開後観測を確認。夕方時点のライブfeed再取得をしたとは言わない。別の公開後画像・評価・スマホ検査も成功、観測スナップショットでトップ写真の一部未読込は遅延読込か不明。GAタグ存在・通知成功は実訪問/検索登録の証明ではない。"
+  },
+  "distribution": {
+    "buffer_read_only_run_id": 51570603685,
+    "job_id": 159388129622,
+    "result": "success",
+    "checked_at": "2026-12-24T10:58:54.661584+00:00",
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 15,
+    "posted_today_jst": true,
+    "dispatch_blocked": true,
+    "hours_since_last_sent": 11.955,
+    "effective_last_sent_at": "2026-12-23T23:01:36.440Z",
+    "latest_post": {
+      "status": "sent",
+      "id": "6b2c52cf2880381f191cc178",
+      "external_link": "https://x.com/monoyori_sale/status/2135873485326963110",
+      "image_assets": 1,
+      "receipt": "growth/oza-consumption-photo-launch-20261224-receipt.json"
+    },
+    "new_sends_evening": 0,
+    "total_sends_today": 1,
+    "reason": "朝の実投稿を夕方のAPI実時刻で照合した結果、11.955時間経過・同日1件送信済み。追加なし。既存receipt保持。"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-24T10:58:54.661315+00:00",
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "available": false,
+    "posted": false,
+    "repeat_connection_request": false
+  },
+  "editorial": {
+    "new_articles_today": 0,
+    "prepared_research": "growth/ucc-drip-case-research-20261224.json",
+    "research_commit": "12f37c4b90cfbe172407493304b2b4c80300f06c",
+    "summary": "UCC職人の珈琲スペシャルブレンド216杯・36杯。メーカー製品仕様、公式通販2容量、公式楽天店、抽出案内と日付付口コミを確認。1/2/3/4杯消費時の必要日数、1杯単価計算、出荷時期限・収納・手入れ、関連ツールと購入導線を記録。価格の取得時差を区別し現行販売条件の再確認が必要。商品写真は既存feed候補のみでSNS権利は未確認。調査記録の保存であり記事公開ではない。",
+    "next": "12/25朝に新規記事日付と価格・在庫/写真・配送を確認し、現行固定refに差分追加し公開前後検証。12/26のSNSは当日・24時間・14日制限と画像権利を再評価。"
+  },
+  "metrics": {
+    "search_clicks": null,
+    "site_visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "notes": "本日のQAとAPI照合は集客実績とみなさず、指標未取得を0としない。日曜の週次集計で実データを再確認。"
+  },
+  "unresolved": [
+    "Pinterest未接続（0件）",
+    "検索クリック・GA4訪問・サイト販売店クリック・確定報酬の今回実測未取得",
+    "トップの遅延画像含む一部の瞬時未読込みは原因未特定。既存レンダリング品質検査は成功。",
+    "UCC候補は未公開、価格と配送条件の再確認、SNS写真権利未確認"
+  ],
+  "costs": {
+    "new_costs": false,
+    "paid_ads": false,
+    "gemini_api_restart": false,
+    "secrets_retrieved_or_displayed": false,
+    "other_sites_changed": false
+  },
+  "notification": "通常日、追加通知なし。認証復旧後の既存定期公開が成功。"
+}
