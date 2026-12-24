@@ -1,9 +1,9 @@
 {
   "date_jst": "2026-12-24",
-  "status": "research_prepared_not_published",
+  "status": "source_saved_publication_pending",
   "send_enabled": false,
   "planned_editorial_date_jst": "2026-12-25",
-  "title": "UCC 職人の珈琲216杯は何日分？36杯との単価・賞味期限・収納の比較",
+  "title": "UCC 職人の珈琲 36杯・216杯はどちらがお得？1杯単価と期限の比較",
   "proposed_slug": "ucc-shokunin-drip-216-cup-cost",
   "current_public_source_ref": "ca2622d48a01c087dd383d7f573d20f54714e53c",
   "reason": "飲料単価の新しい具体的商品。固定refの商品紹介記事の既存slugに該当なし。年末年始の在宅用・職場共用の買い置きに、容量・使い切る日数と味の選び方を比較。消費量を増やす勧めではない。",
@@ -47,7 +47,13 @@
       "12月13日付：他社商品と比較して味と費用面を評価し、繰り返し購入したという声。",
       "12月11日付：価格上昇や内容量が少なくなったとの感想もある一方、他の購入先より割安に感じたとの声。値上がり・容量変更の実測ではない。"
     ],
-    "limits": "一部の投稿の要約で、全件集計・実飲・性能試験ではない。実際の価格推移と規格変更は別途一次情報が必要。"
+    "limits": "一部の投稿の要約で、全件集計・実飲・性能試験ではない。実際の価格推移と規格変更は別途一次情報が必要。",
+    "rechecked_jst": "2026-12-25",
+    "additional_observations": [
+      "12月23日付：年末家族用に量や味を評価する声。",
+      "12月22日付：コクを評価する声。",
+      "12月11日付は12月24日確認の記録のまま。"
+    ]
   },
   "feed_candidate": {
     "id": "rakuten-coffeestyleucc-10001451",
@@ -55,15 +61,15 @@
     "approved": true,
     "affiliate": true,
     "api_observed_price_yen": 6860,
-    "feed_updated_at": "2026-12-24T10:26:34.167131+09:00",
-    "expiry": "2026-12-25T09:26:34.167131+09:00",
+    "feed_updated_at": "2026-12-25T01:28:15.925313+09:00",
+    "expiry": "2026-12-26T00:28:15.925313+09:00",
     "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/coffeestyleucc/cabinet/07391886/07391889/11558416/set2304004_2509.jpg?_ex=128x128",
     "merchant_url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
     "affiliate_link_host": "hb.afl.rakuten.co.jp",
     "image_rights": "既存承認済みfeedのサイト用商品画像候補。サイズ・実商品・現行購入導線を公開前に検証。SNS転載権利は未確認、SNS用は未許可。"
   },
   "price_comparison": {
-    "basis": "確認時の別販路・取得版価格。購入総額ではない。明日の記事編集時に現行価格、送料、選択商品、ポイント条件を再確認する。古いカテゴリ取得版には7,203円、当日検索取得版と現行feedには6,860円が存在。最安値や割引と断定しない。",
+    "basis": "2026年12月25日再確認の公式通販と楽天API取得値。送料、利用できる値引き・ポイント・注文条件で変わるため総額や最安値ではない。",
     "examples": [
       {
         "offer": "公式通販36杯",
@@ -78,7 +84,7 @@
         "unit_yen": 36.94
       },
       {
-        "offer": "12/24楽天API取得時216杯",
+        "offer": "12/25楽天API取得時216杯",
         "yen": 6860,
         "count": 216,
         "unit_yen": 31.76
@@ -129,5 +135,9 @@
   "confidence": {
     "spec_and_arithmetic": "high",
     "price_and_shipping_at_purchase": "unconfirmed"
-  }
+  },
+  "rechecked_jst": "2026-12-25",
+  "source_ref": "51f1731f815c142cb72d4b016dd032ddccaa706e",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+  "publication_workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51683185946"
 }
