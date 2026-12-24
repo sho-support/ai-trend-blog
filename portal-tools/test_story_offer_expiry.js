@@ -66,9 +66,12 @@ const fs=require('fs');
       await page.waitForLoadState('networkidle');
       const picks=page.locator('.shopper-picks');
       const cards=picks.locator('.product-card');
-      const count=revised.items.filter(x=>ids.includes(x.id)).length;
-      if(count!==2||await cards.count()!==count||!await picks.isVisible())throw Error('Missing current homepage picks');
-      for(const id of ids){
+      const currentIds=ids.filter(id=>revised.items.some(x=>x.id===id&&x.approved===true&&x.affiliate===true&&Date.parse(x.expires_at)>now));
+      const count=currentIds.length;
+      if(await cards.count()!==count||await picks.isVisible()!==!!count)throw Error('Wrong current homepage picks');
+      for(const id of ids.filter(id=>!currentIds.includes(id)))if(await picks.locator('[data-buy="'+id+'"]').count())throw Error('Unavailable homepage purchase retained');
+      if(!count){await page.close();results.push({page:'homepage-picks',width,all_unavailable:true,overflow:false});continue;}
+      for(const id of currentIds){
         const link=picks.locator('[data-buy="'+id+'"]');
         if(await link.getAttribute('href')!==revised.items.find(x=>x.id===id).url)throw Error('Stale homepage purchase URL');
       }
