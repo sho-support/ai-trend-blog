@@ -1,7 +1,7 @@
 {
   "date_jst": "2026-12-25",
   "run": "morning",
-  "checked_at_utc": "2026-12-24 23:04:44 UTC",
+  "checked_at_utc": "2026-12-24 23:05:21 UTC",
   "previous_records_read": [
     "growth/CONTINUOUS_ACQUISITION.md",
     "growth/pinterest-launch.json",
@@ -45,8 +45,8 @@
     "reason": "最新feedでヨックモック40個の有効な完全一致商品が欠落。旧QAが必ず購入枠1件を要求したため既存定期公開と初回編集公開が停止。",
     "fix": "ヨックモックの本文・比較表・公式情報を保持。古い販売価格・購入ボタン・商品写真を復活させず、手土産ジャンルへ誘導。ホームの固定2商品説明を現時点の掲載条件に整合。購入枠ありなら現行完全一致URL、欠落なら通知・復帰導線と表示枠なしを厳格に検査。ホームの特集も実際の有効IDとの一致・期限切れ非表示・復帰を確認。",
     "result": "pending",
-    "workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51683185946",
-    "host_commit": "4e9e6ff10f36de70b4c08c13c1055be2293af265",
+    "workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51683291213",
+    "host_commit": "d699cf3235c7e20ca67016fddc9600782db32090",
     "public_observation_before_repair": {
       "http_status": 200,
       "updated_at": "2026-12-24T10:26:34.167131+09:00",
@@ -56,7 +56,11 @@
     "second_attempt_run_id": 51682905986,
     "second_attempt_result": "failure_before_deployment",
     "second_attempt_reason": "UCC記事10幅の表示・単価計算値の検査後、計算例リセットの非同期描画を待たずに誤判定。既存の正常な計算処理は変更せず、既存検査と同様waitForFunctionで描画待ちに修正。",
-    "run_id": 51683185946
+    "run_id": 51683291213,
+    "third_attempt_run_id": 51683185946,
+    "third_attempt_result": "failure_before_deployment",
+    "third_attempt_reason": "raw.githubusercontent.comから現行feed取得時HTTP503。一時的な取得失敗。読み取り観測もPlaywright設置前の失敗だったため不可。",
+    "third_attempt_fix": "現行feedの取得リトライを最大3回追加。23時間鮮度・期限チェックは保持。既存のレンダリングツール導入をビルドおよびfeed取得前へ移動し、取得失敗時も既存読み取り観測を可能にする。"
   },
   "editorial": {
     "new_article_source_count": 1,
