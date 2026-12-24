@@ -110,7 +110,18 @@ for story in STORIES:
         story['sources'].append(('タイガー公式：PCM-N080専用・共通取扱説明書（保温機能・手入れ、12月23日確認）','https://www.tiger-forest.com/ja/manuals/kettle-pot/pcm-n/file'))
         story['sources'][1]=('タイガー魔法瓶 楽天市場店：商品説明・12月21日/19日付口コミ（12月23日確認。旧投稿は本文の確認日参照）','https://item.rakuten.co.jp/tiger-online/pcm-a080/')
 
+STORIES.insert(0, dict(slug="ucc-shokunin-drip-216-cup-cost",
+ published="2026-12-25",
+ updated="2026-12-25",
+ checked="2026年12月25日（メーカー仕様・公式通販価格・楽天の掲載価格と配送条件、購入者投稿を確認。12月11日付の投稿のみ12月24日確認）",
+ id="rakuten-coffeestyleucc-10001451",
+ title="UCC 職人の珈琲 36杯・216杯はどちらがお得？1杯単価と期限の比較",
+ intro="1杯単価だけではなく、使い切る日数でドリップコーヒーの箱買いを判断。UCC 職人の珈琲 深いコクのスペシャルブレンド36杯・216杯の価格、送料、賞味期限を比較します。",
+ sections=[["36杯と216杯は、同じブレンドを使う量で選ぶ","UCC公式の商品仕様で、職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド36杯は1袋7g、原材料はコーヒー豆、賞味期限は製造から13か月と確認しました。公式通販の216杯はこの36杯入りを6個まとめたセット。両方とも同じ味です。メーカーは深いコクのある味わいとミルクとの相性を説明しています。好みは人によるため、初めてなら36杯入りなど少量で確かめ、すでに好みが合う家庭で216杯を検討するのが編集上の判断です。このページは36杯・216杯の比較で、他の容量や全店舗の最安値を調べたものではありません。"],["6箱まとめると商品代はどう変わる？","2026年12月25日確認の公式通販では36杯1箱1,547円、216杯セット7,980円（いずれも税込）。36杯を6箱買う商品代は9,282円で、216杯セットとの差は1,302円です。一方、楽天のUCC公式店の掲載フィードでは同日6,860円（取得時点）でした。別販路なので送料・適用クーポン・選択条件を揃えて比較します。現在の楽天価格は上部の販売情報を、確定した支払額は販売店で確認してください。ポイントは現金値引きとして計算に入れていません。"],["1杯35円以内を目標にするなら、216杯で7,560円以下","これは予算から逆算する目安です。216×35＝7,560円なので、商品代・送料から実際に使える値引きを引いた総額が7,560円以内なら、1杯35円以内になります。例えば商品代が6,860円なら、追加送料などが700円まで（値引きなし）の計算。表示価格が変わった場合は下の単価計算ツールを使ってください。公式通販の送料無料基準は税込4,500円以上、楽天店のページ表示は3,980円以上ですが、届け先や注文条件によって確認が必要です。楽天商品説明では置き配不可のため、受け取れる日も確認します。到着日や値引きの継続は保証しません。"],["買い置きの注意点：期限は受取日から13か月ではない","公式通販・楽天公式店の説明では、賞味期限は製造から13か月で、一部商品等を除き発送時に期限の4分の1以上が残る商品を届ける案内です。製造から13か月を4で割ると約3.25か月ですが、到着時点の残り日数がそれだけあると保証する意味ではありません。1日2杯分使う家庭では216杯は108日分。最低残存条件だけで足りると決めず、届いた期限・在庫・置き場所を照合します。直射日光や高温多湿を避け、未開封の袋で保管します。"],["良い点：カップごとに淹れられる。注意点：味と使う頻度","メーカーのフック式ワンドリップの案内では、カップに掛けて少量の湯で約20秒蒸らし、数回に分けて約140mL注ぐ方法を紹介しています。専用コーヒーマシンがなくても、対応するカップと湯があれば1杯ずつ準備できます。低いカップではフィルターが浸かることがあるため、メーカーの淹れ方を参考にしてください。216杯は同じ味が36杯×6箱なので、普段選ばない味なら単価だけで大量購入しない方が無駄を減らせます。"],["購入者の声：年末の家族用、味の好み、価格の見方","楽天公式店の商品ページで2026年12月25日に確認した12月23日付の購入者投稿には、年末の家族用として量や味を評価した声、12月22日付にはコクを評価する声がありました。12月24日に確認した12月11日付の投稿には、価格が上がった、量が減ったと感じながらも価値を評価した声がありました。価格や容量の変更を当サイトが確認した事実ではありません。いずれも一部の投稿の要約で、全件集計や当サイトによる試飲ではありません。好みや価格は現在の表示と購入条件をあわせて判断してください。"]],
+ sources=[["メーカー公式：スペシャルブレンド36杯の仕様","https://www.ucc.co.jp/product/regular/drip/meister/meister-special-blend-drip-36p.html"],["UCC公式通販：36杯の価格・配送条件","https://store.ucc.co.jp/item/SHO0700005.html"],["UCC公式通販：216杯セットの価格・保存条件","https://store.ucc.co.jp/category/BRAND_3/SET2304004.html"],["楽天市場 UCC公式店：216杯の販売条件・購入者投稿","https://item.rakuten.co.jp/coffeestyleucc/set2304004/"],["UCC公式：ワンドリップ（フック式）の淹れ方","https://www.ucc.co.jp/enjoy/brew/onedrip_03.html"]]))
+
 SHOPPER_SUMMARIES = {
+ "ucc-shokunin-drip-216-cup-cost": ("同じブレンドを216杯。普段から飲む家庭のまとめ買い候補", "1杯7g、36杯×6個。カップごとに淹れられ、容量あたりの価格を比べやすい商品です。", "初めての味や消費がゆっくりな場合は36杯も比較。届く期限・送料・置き場所を確認。"),
  'tiger-wakuko-pcm-n080-morning-cups': ('朝の2杯を、使う分だけ。タイガー わく子0.8L', '外せるフタと広い口。給水と内側の手入れを重視する人の候補です。200mLなら容量上4杯分。', '写真はブロンドベージュ。色・送料・配送予定を購入先で確認してください。'),
  'hitotoe-cute-selection-for-12-people': ('色と味を選べる焼き菓子を、12人へ2種類ずつ', '26個入りはケーキ12個とクッキー14個。各1個ずつ配るなら、1箱で揃いクッキー2個が残ります。', '箱サイズごとの価格・在庫・送料を購入先で選択。写真はシリーズの紹介用です。'),
  'tfal-aprecia-lock-08l-how-to-choose': ('飲む分だけ沸かしたい人へ、0.8Lのコンパクトなケトル', 'フタを取り外して給水・手入れができるアプレシア ロック。200mLなら容量上4杯分です。', '温度調節・保温はありません。選んだ色の価格と送料・納期を購入先で確認。'),
@@ -145,7 +156,7 @@ def story_index(items,copies,prefix='stories/'):
 def build_stories(items,copies,document,write):
     by_id={x['id']:x for x in items if live(x)};inventory=[]
     hub='products/stories/index.html'
-    write(hub,document('商品紹介ブログ・買う前の比較ガイド｜モノより',hub,'<h1>商品紹介ブログ・比較ガイド</h1>'+story_index(items,copies,prefix=''),depth=2,description='お菓子の手土産、炭酸水の1本単価、可変式ダンベルの口コミ。買う前に比較したい条件を写真付きで紹介します。'))
+    write(hub,document('商品紹介ブログ・買う前の比較ガイド｜モノより',hub,'<h1>商品紹介ブログ・比較ガイド</h1>'+story_index(items,copies,prefix=''),depth=2,description='お菓子の手土産、炭酸水の1本単価、ドリップコーヒーの1杯単価、可変式ダンベルの口コミ。買う前に比較したい条件を写真付きで紹介します。'))
     inventory.append(inventory_entry(hub,STORIES))
     for s in STORIES:
         x=by_id.get(s['id']);path='products/stories/'+s['slug']+'.html'
@@ -158,7 +169,7 @@ def build_stories(items,copies,document,write):
             offer_price='箱サイズを選んで価格を確認' if s['slug']=='hitotoe-cute-selection-for-12-people' else price_text(x['price_yen'],copies[x['id']])
             body+='<section class="story-purchase" aria-label="紹介商品のポイント"><h2>'+e(lead)+'</h2><p>'+e(benefit)+'</p><p class="detail-price" data-story-offer-price="'+('selection' if s['slug']=='hitotoe-cute-selection-for-12-people' else 'exact')+'">'+e(offer_price)+'</p><a class="buy-button" href="'+e(x['url'],quote=True)+'" data-buy="'+e(x['id'],quote=True)+'" target="_blank" rel="noopener noreferrer sponsored">楽天市場でこの商品の価格・在庫を見る ↗</a><p class="small-text">'+e(caution)+' 価格は取得時点。送料と選択条件は購入先で確認。</p></section>'
         else:
-            alternatives = {'tfal-aprecia-lock-08l-how-to-choose': ('../electric-kettles.html', '電気ケトルの現在の掲載商品を比較する →')}
+            alternatives = {'ucc-shokunin-drip-216-cup-cost': ('../coffee.html', 'コーヒーの現在の掲載商品を比較する →'), 'tfal-aprecia-lock-08l-how-to-choose': ('../electric-kettles.html', '電気ケトルの現在の掲載商品を比較する →')}
             body+='<section class="story-unavailable" aria-label="現在の販売情報"><h2>現在この販売店の価格・在庫を確認できません</h2><p>売り切れを意味するものではありません。古い価格や購入ボタンは表示せず、以下のメーカー仕様に基づく比較記事は引き続き読めます。</p>'
             if s['slug'] in alternatives:
                 href,label=alternatives[s['slug']]
@@ -167,6 +178,8 @@ def build_stories(items,copies,document,write):
                 body+='<p><a class="text-link" data-current-kettle-alternative href="tiger-wakuko-pcm-n080-morning-cups.html">同じ0.8Lで選び直す：タイガー わく子の写真・価格・購入先を見る →</a></p><p class="small-text">別の商品です。本体二重構造や給湯ロックを重視する人向けの比較候補。温度調節・保温はありません。メーカー仕様と購入条件はリンク先で確認できます。</p>'
             body+='</section>'
         body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
+        if s['slug']=='ucc-shokunin-drip-216-cup-cost':
+            body+="<section class=\"ucc-price-comparison\"><h2>36杯・216杯の1杯単価（2026年12月25日の記録）</h2><p>税込の商品代のみ。送料・クーポン・ポイントは含めず、同一ブレンドの容量で割った比較です。異なる販売経路の価格は現在の注文総額を保証しません。</p><div style=\"max-width:100%;overflow-x:auto\"><table><caption>商品代÷杯数、小数第2位まで表示</caption><thead><tr><th scope=\"col\">販売先・容量</th><th scope=\"col\">商品代</th><th scope=\"col\">1杯単価</th></tr></thead><tbody><tr><th scope=\"row\">UCC公式通販 36杯</th><td>1,547円</td><td>42.97円</td></tr><tr><th scope=\"row\">UCC公式通販 216杯</th><td>7,980円</td><td>36.94円</td></tr><tr><th scope=\"row\">楽天UCC公式店 216杯（掲載フィード）</th><td>6,860円</td><td>31.76円</td></tr></tbody></table></div></section><section class=\"ucc-consumption-plan\"><h2>何日で使い切る？普段の家庭消費量から比較</h2><p>同じペースで1袋ずつ使う仮定です。来客や既存在庫は含めません。飲む回数を増やす提案ではなく、現在の使用頻度から購入量を判断するための表です。</p><div style=\"max-width:100%;overflow-x:auto\"><table><caption>杯数÷1日の使用袋数（賞味期限を保証しない計算例）</caption><thead><tr><th scope=\"col\">家庭で1日に使う量</th><th scope=\"col\">36杯</th><th scope=\"col\">216杯</th></tr></thead><tbody><tr><th scope=\"row\">1袋</th><td>36日分</td><td>216日分</td></tr><tr><th scope=\"row\">2袋</th><td>18日分</td><td>108日分</td></tr><tr><th scope=\"row\">3袋</th><td>12日分</td><td>72日分</td></tr><tr><th scope=\"row\">4袋</th><td>9日分</td><td>54日分</td></tr></tbody></table></div></section>"
         if s['slug']=='sparkling-water-case-cost':
             rows=[]
             for shipping in (0,300,5000):
@@ -209,6 +222,8 @@ def build_stories(items,copies,document,write):
             body+='<p><a href="../tools/gift-quantity.html">配る人数から総個数・箱数・予算を計算する →</a></p><p><a href="yokumoku-delices-gift.html">関連記事：ヨックモック25個・40個入りの個数と包装を比べる →</a></p><p><a href="../items/rakuten-friend-gift-10011115.html">商品写真・4サイズの内訳と販売条件を確認する →</a></p>'
         if s['slug']=='tiger-wakuko-pcm-n080-morning-cups':
             body+='<p><a href="tfal-aprecia-lock-08l-how-to-choose.html">関連記事：アプレシア0.8Lと1.2Lの容量・重さを比べる →</a></p><p><a href="../electric-kettles.html">電気ケトルの写真と現在の販売情報を比較する →</a></p>'
+        if s['slug']=='ucc-shokunin-drip-216-cup-cost':
+            body+='<p><a href="../coffee.html">コーヒーの写真・現在の販売情報を見る →</a></p><p><a href="tiger-wakuko-pcm-n080-morning-cups.html">関連記事：朝の2杯を沸かす電気ケトルの選び方 →</a></p><p><a href="sparkling-water-case-cost.html">関連記事：炭酸水のまとめ買いも単価と消費日数で比較する →</a></p>'
         # A live product block supplies the exact seller link and the standard expiry guard.
         body+='<p><a href="../dumbbells.html">4商品の写真・口コミ・価格を比較する →</a></p>' if s['slug']=='adjustable-dumbbells-how-to-choose' else ''
         offer_items=([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x]) if x else []
