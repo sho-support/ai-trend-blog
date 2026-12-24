@@ -35,6 +35,7 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
     for(const [key,value] of Object.entries({'a-price':'1547','a-ship':'0','a-discount':'0','a-count':'36','b-price':'7980','b-ship':'0','b-discount':'0','b-count':'216'}))await page.locator('#'+key).fill(value);
     if(!(await page.locator('#result-a').innerText()).includes('42.97')||!(await page.locator('#result-b').innerText()).includes('36.94')||!(await page.locator('#unit-verdict').innerText()).includes('候補B'))throw Error('Coffee calculator mismatch');
     await page.getByRole('button',{name:'計算例に戻す'}).click();
+    await page.waitForFunction(()=>document.getElementById('result-b').innerText.includes('55.00'));
     if(!(await page.locator('#result-b').innerText()).includes('55.00'))throw Error('Calculator reset mismatch');
     res=await page.goto(base+'/products/coffee'+ext+'?qa=1');if(res.status()!==200)throw Error('Coffee shelf link inaccessible');
     await page.close();
