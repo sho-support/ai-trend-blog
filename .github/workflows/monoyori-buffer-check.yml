@@ -123,3 +123,5 @@ jobs:
 # Reconcile the December 24 confirmed sent receipt after delivery; read only.
 
 # 2026-12-24 evening actual-time receipt reconciliation; read-only, preserve sent receipt.
+
+# 2026-12-25 morning actual-time receipt reconciliation; read-only, no send.
