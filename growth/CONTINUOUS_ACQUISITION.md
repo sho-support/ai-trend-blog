@@ -161,3 +161,8 @@
 - 12月21日の消費日数表が公開され、1人が2日に1本なら24本48日分・48本96日分、発送時の賞味期限条件と到着後保証の違いを紹介。メーカー公式24本と楽天販売店48本を12月24日に再確認。過去12月8日の写真権利記録から、同じプレーンラベル付き48本の実商品写真・楽天短縮リンクを使った。API写真の転載許可を推定せず、現在価格の断定なし。
 - 新manifest growth/oza-consumption-photo-launch-20261224.json と固有receipt growth/oza-consumption-photo-launch-20261224-receipt.json。実行51458843970で10幅の公開記事・新表・写真・購入/ツール・現行feed・販売先・選択肢・写真の検査を通過。独立した人による購買意欲検査ではない。30日API履歴・既存receipt照合・同日/24h/14日制限を確認し、claim commit ef569db5abf3a220530d55642a71df7fbea9384f で attempt_started を保存してから一度だけ送信。8:01:36 JST status sent・externalLink・image/jpegを確認。https://x.com/monoyori_sale/status/2135873485326963110 。旧receiptは保持。候補growth/oza-consumption-delivery-candidate-20261222.jsonは送信不可のまま完了記録へ更新。
 - 配信後の読取照合51459234569では最新receipt一致、posted_today_jst=true、dispatch_blocked=true。今日は夕方も2件目を送らない。Pinterestは引き続き0件、未投稿、同じ接続依頼はしない。日付別記録 growth/continuous-log/2026-12-24-morning.json 。
+
+## 2026-12-24 夜：復旧後の定期公開確認と次回調査
+- 既存feed更新51482368498・公開51489095914は成功。10:26 JSTに更新した1,165商品、夜にGitHub上の期限確認でも失効0。公開時の観測は11:14 JSTでfeed HTTP200、記事一覧・主要記事・単価ツールのcanonical、履歴のある期限保護・購入導線・PCスマホ検査を確認。固定ref ca2622d48a01c087dd383d7f573d20f54714e53c を保持。実測流入や検索登録済みとは別。
+- 読み取り専用Buffer実行51570603685は19:58 JSTに最新OZA receiptとAPI一致、status sent、画像1件、同日投稿済み・11.955時間経過。2件目送信なし。Pinterest0件、未接続の同じ依頼なし。
+- 次の編集候補（未公開）は growth/ucc-drip-case-research-20261224.json。UCC職人の珈琲スペシャルブレンド36杯・216杯の公式仕様、公式通販2容量、楽天公式店の出荷時期限と12月の日付付口コミを調査。消費ペース・単価・保管・期限を比較する。取得版の価格が異なるため12月25日に現行条件と写真・購入先を再確認し、現行固定refから差分編集。SNS写真転載権利は未確認。記事の新規追加はまだ0本、投稿も追加していない。詳細は growth/continuous-log/2026-12-24-evening.json 。
