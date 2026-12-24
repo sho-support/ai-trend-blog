@@ -1,0 +1,133 @@
+{
+  "date_jst": "2026-12-24",
+  "status": "research_prepared_not_published",
+  "send_enabled": false,
+  "planned_editorial_date_jst": "2026-12-25",
+  "title": "UCC 職人の珈琲216杯は何日分？36杯との単価・賞味期限・収納の比較",
+  "proposed_slug": "ucc-shokunin-drip-216-cup-cost",
+  "current_public_source_ref": "ca2622d48a01c087dd383d7f573d20f54714e53c",
+  "reason": "飲料単価の新しい具体的商品。固定refの商品紹介記事の既存slugに該当なし。年末年始の在宅用・職場共用の買い置きに、容量・使い切る日数と味の選び方を比較。消費量を増やす勧めではない。",
+  "primary_sources": [
+    {
+      "url": "https://www.ucc.co.jp/product/regular/drip/meister/meister-special-blend-drip-36p.html",
+      "confirmed": "メーカー36杯7g/杯、オープン価格、製造日から賞味期限13か月、コクのある味でミルクにも合うとのメーカー説明。",
+      "retrieval": "today"
+    },
+    {
+      "url": "https://store.ucc.co.jp/item/SHO0700005.html",
+      "confirmed": "公式通販36杯の商品表示1,547円、税込4,500円以上送料無料との案内。出荷時期限の条件は4分の1以上、一部除外。",
+      "retrieval": "5日前の取得版・価格は編集時再確認"
+    },
+    {
+      "url": "https://store.ucc.co.jp/category/BRAND_3/SET2304004.html",
+      "confirmed": "公式通販216杯（36杯×6箱）、7g/杯、商品表示7,980円。製造日から13か月、通常商品は出荷時に残り4分の1以上、直射日光・高温多湿を避ける。",
+      "retrieval": "規格・期限条件は当日取得版にも一致、価格は1週間前の取得版で再確認必須"
+    },
+    {
+      "url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+      "confirmed": "メーカー楽天公式販売店。品番set2304004、7g×216杯・13か月・通常出荷時残り4分の1以上、置き配不可の案内。購入者の2026-12-22、12-13、12-11投稿も確認。",
+      "retrieval": "昨日取得版"
+    },
+    {
+      "url": "https://www.ucc.co.jp/enjoy/brew/onedrip_03.html",
+      "confirmed": "メーカーのフック型の基本手順。少量で蒸らして分けて注ぐ、背の低いカップの場合は浸漬する方法も提示。約140mlは抽出時の手順であり飲用量の推奨ではない。",
+      "retrieval": "today"
+    },
+    {
+      "url": "https://www.ucc.co.jp/enjoy/brew/onedrip_01.html",
+      "confirmed": "職人の珈琲シリーズはフック型に分類。",
+      "retrieval": "today"
+    }
+  ],
+  "buyer_reviews": {
+    "checked_jst": "2026-12-24",
+    "source": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+    "notes": [
+      "12月22日付：味の深みを気に入った購入者の声。",
+      "12月13日付：他社商品と比較して味と費用面を評価し、繰り返し購入したという声。",
+      "12月11日付：価格上昇や内容量が少なくなったとの感想もある一方、他の購入先より割安に感じたとの声。値上がり・容量変更の実測ではない。"
+    ],
+    "limits": "一部の投稿の要約で、全件集計・実飲・性能試験ではない。実際の価格推移と規格変更は別途一次情報が必要。"
+  },
+  "feed_candidate": {
+    "id": "rakuten-coffeestyleucc-10001451",
+    "kind": "coffee",
+    "approved": true,
+    "affiliate": true,
+    "api_observed_price_yen": 6860,
+    "feed_updated_at": "2026-12-24T10:26:34.167131+09:00",
+    "expiry": "2026-12-25T09:26:34.167131+09:00",
+    "image": "https://thumbnail.image.rakuten.co.jp/@0_mall/coffeestyleucc/cabinet/07391886/07391889/11558416/set2304004_2509.jpg?_ex=128x128",
+    "merchant_url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+    "affiliate_link_host": "hb.afl.rakuten.co.jp",
+    "image_rights": "既存承認済みfeedのサイト用商品画像候補。サイズ・実商品・現行購入導線を公開前に検証。SNS転載権利は未確認、SNS用は未許可。"
+  },
+  "price_comparison": {
+    "basis": "確認時の別販路・取得版価格。購入総額ではない。明日の記事編集時に現行価格、送料、選択商品、ポイント条件を再確認する。古いカテゴリ取得版には7,203円、当日検索取得版と現行feedには6,860円が存在。最安値や割引と断定しない。",
+    "examples": [
+      {
+        "offer": "公式通販36杯",
+        "yen": 1547,
+        "count": 36,
+        "unit_yen": 42.97
+      },
+      {
+        "offer": "公式通販216杯",
+        "yen": 7980,
+        "count": 216,
+        "unit_yen": 36.94
+      },
+      {
+        "offer": "12/24楽天API取得時216杯",
+        "yen": 6860,
+        "count": 216,
+        "unit_yen": 31.76
+      }
+    ],
+    "notes": "同一36杯の6箱単純計算は9,282円、216杯7,980円と商品代だけで1,302円差。別々の注文の送料・ポイント・購入条件は別計算。正味支払額を単価ツールで比較。"
+  },
+  "consumption_table": [
+    {
+      "existing_household_cups_per_day": 1,
+      "days_36": 36,
+      "days_216": 216
+    },
+    {
+      "existing_household_cups_per_day": 2,
+      "days_36": 18,
+      "days_216": 108
+    },
+    {
+      "existing_household_cups_per_day": 3,
+      "days_36": 12,
+      "days_216": 72
+    },
+    {
+      "existing_household_cups_per_day": 4,
+      "days_36": 9,
+      "days_216": 54
+    }
+  ],
+  "draft_sections": [
+    "コーヒー器具を新たに用意しなくても1袋ずつ淹れられる。メーカーは深みのある味を好む人やミルクを加える用途に合うと説明。実飲はしていない。カップと湯を用意し、袋の手順に沿う。",
+    "216杯は36杯箱6個。単価だけでなく今の消費ペース・家族と共有するか・収納を確認。毎日1杯なら216日分、2杯なら108日分、3杯なら72日分。通常発送時の期限残りは製造日から13か月の4分の1以上であり、到着から13か月ではない。最低条件を単純に月換算すると約3.25か月だが、108日を保証しない。届いた商品の期限と買い置きの残数を照らす。",
+    "36杯を先に選ぶと好みを確認しやすい。216杯の単価が低く見えても、味が合わなかったり保管場所を取ったりする条件を考慮。直射日光・高温多湿を避けて保管。",
+    "公式・楽天店の商品代の違いに送料・適用可能な割引を加え、1杯の単価を無料計算ツールで確認。楽天購入導線は当日の同一商品の有効な既存feedから設定。"
+  ],
+  "related_paths": [
+    "/products/tools/unit-price",
+    "/products/stories/sparkling-water-case-cost",
+    "/products/stories/tiger-wakuko-pcm-n080-morning-cups"
+  ],
+  "publish_requirements": [
+    "12/25の既存ログと新規記事数を確認し、1日1本を超えない",
+    "製品価格・配送条件・画像・商品リンク確認、API写真のSNS権利は別に確認",
+    "現行固定refから差分編集・既存記事保持",
+    "記事本文などの公開前検査と公開後HTTP200、canonical、購入導線、写真、PC・スマホ",
+    "Pinterest接続確認へ進むのは実在channel/board確認後のみ"
+  ],
+  "confidence": {
+    "spec_and_arithmetic": "high",
+    "price_and_shipping_at_purchase": "unconfirmed"
+  }
+}
