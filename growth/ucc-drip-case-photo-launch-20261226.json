@@ -1,6 +1,6 @@
 {
   "campaign_id": "monoyori_ucc_drip_case_photo_20261226",
-  "status": "ready_for_gated_single_attempt",
+  "status": "published",
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
   "merchant_url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
   "channel_id": "6aec855be29c69a1716f545b",
@@ -42,7 +42,20 @@
       "no_arrival_guarantee": true,
       "weighted_limit": true
     },
-    "affiliate_redirect": "must_verify_in_workflow",
+    "affiliate_redirect": "verified exact same merchant URL HTTP200 in workflow 51861318361",
     "independent_human_review": false
+  },
+  "send_enabled": false,
+  "receipt_blob": "a8abd31ff82b5f97aa7e15a504b3aba89d85874d",
+  "actual_publication": {
+    "status": "sent",
+    "external_link": "https://x.com/monoyori_sale/status/2136598753368776900",
+    "sent_at": "2026-12-25T23:03:33.767Z",
+    "sent_at_jst": "2026-12-26T08:03:33.767+09:00",
+    "image_mime": "image/jpeg",
+    "workflow_run": 51861318361,
+    "job_id": 160336735289,
+    "public_proof_verified": true,
+    "pre_mutation_claim": true
   }
 }
