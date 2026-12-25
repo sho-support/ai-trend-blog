@@ -1,0 +1,574 @@
+{
+  "date_jst": "2026-12-25",
+  "run": "evening",
+  "weekday": "Friday",
+  "started_at_jst": "2026-12-25T19:59:49+09:00",
+  "completed_at_jst": "2026-12-25T20:06:28+09:00",
+  "scope": {
+    "site": "モノより",
+    "urls": [
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price"
+    ],
+    "account": "@monoyori_sale",
+    "cost_new": 0,
+    "paid_advertising": false,
+    "gemini_api_restarted": false,
+    "secret_values_accessed": false,
+    "other_customer_accounts_touched": false
+  },
+  "handover": {
+    "instructions_read": "growth/CONTINUOUS_ACQUISITION.md",
+    "morning_log": "growth/continuous-log/2026-12-25-morning.json",
+    "pinterest_manifest_read": "growth/pinterest-launch.json",
+    "receipts_preserved": true,
+    "latest_oza_receipt": "growth/oza-consumption-photo-launch-20261224-receipt.json",
+    "source_workflow": "sho-support/sho-support.github.io main:.github/workflows/monoyori-live.yml",
+    "source_workflow_blob": "0c3c67360457e05c0c1ffebdace0ff68c38a72b9",
+    "fixed_ref": "51f1731f815c142cb72d4b016dd032ddccaa706e",
+    "rollback": false
+  },
+  "editorial": {
+    "new_articles_today": 1,
+    "new_articles_this_run": 0,
+    "existing_articles_changed_this_run": 0,
+    "morning_article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "reason": "金曜日。本日は朝のUCC新記事1本を公開済み。新規1本/日制限を守り、公開後検査と次回の正しい実写真・リンクの準備を実行。"
+  },
+  "feed": {
+    "workflow_run": 51700549918,
+    "job": 159820640381,
+    "success": true,
+    "feed_commit": "30b16b686b8cd609e8c54c211b95c42f29711ea9",
+    "blob_sha": "93e89b0b0cae10cb2d36cede761bc129eef28509",
+    "updated_at_jst": "2026-12-25T10:18:39.419474+09:00",
+    "items": 1165,
+    "expired_at_evening_check": 0,
+    "earliest_expiry_jst": "2026-12-26T09:18:39.419474+09:00",
+    "ucc": {
+      "id": "rakuten-coffeestyleucc-10001451",
+      "price_yen": 6860,
+      "exact_approved_live_offer": true
+    },
+    "other_exact_items": [
+      {
+        "id": "rakuten-tiger-online-10003897",
+        "price_yen": 4980,
+        "expires_at": "2026-12-26T09:18:39.419474+09:00"
+      },
+      {
+        "id": "rakuten-friend-gift-10011115",
+        "price_yen": 1650,
+        "expires_at": "2026-12-26T09:18:39.419474+09:00"
+      },
+      {
+        "id": "rakuten-lifedrinkcompany-10000022",
+        "price_yen": 2370,
+        "expires_at": "2026-12-26T09:18:39.419474+09:00"
+      },
+      {
+        "id": "rakuten-coffeestyleucc-10001451",
+        "price_yen": 6860,
+        "expires_at": "2026-12-26T09:18:39.419474+09:00"
+      }
+    ],
+    "yokumoku_exact_40_item_absent": true
+  },
+  "publication": {
+    "workflow_run": 51706698975,
+    "job": 159840708526,
+    "success": true,
+    "host_workflow_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/51706698975",
+    "source_pin_unchanged": true,
+    "observation_at_jst": "2026-12-25T11:09:30.691+09:00",
+    "http_feed": {
+      "http_status": 200,
+      "updated_at": "2026-12-25T10:18:39.419474+09:00",
+      "items": 1165,
+      "expired_items": 0
+    },
+    "pre_publication": {
+      "mode": "pre",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+      "feed_item_live": true,
+      "widths": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 360,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 414,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 600,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        }
+      ],
+      "hub_link": true,
+      "calculator_link": true,
+      "calculator_coffee_values": true,
+      "calculator_reset": true,
+      "coffee_shelf_http": 200
+    },
+    "post_publication": {
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+      "feed_item_live": true,
+      "widths": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": true,
+          "exact_offer": true,
+          "unavailable": false,
+          "cards": 1,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        }
+      ],
+      "hub_link": true,
+      "calculator_link": true,
+      "calculator_coffee_values": true,
+      "calculator_reset": true,
+      "coffee_shelf_http": 200
+    },
+    "primary_routes": [
+      {
+        "path": "/products/",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/tents",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tents",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/items/rakuten-friend-gift-10011115",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/items/rakuten-friend-gift-10011115",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/adjustable-dumbbells-how-to-choose",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/adjustable-dumbbells-how-to-choose",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/tent-first-buying-guide",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tent-first-buying-guide",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/sparkling-water-case-cost",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "gift_guide": true,
+        "width": 390,
+        "rows": 4,
+        "photo": false,
+        "buy": 0,
+        "unavailable": true,
+        "tool": true,
+        "overflow": false
+      },
+      {
+        "gift_guide": true,
+        "width": 1440,
+        "rows": 4,
+        "photo": false,
+        "buy": 0,
+        "unavailable": true,
+        "tool": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/yokumoku-delices-gift",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/yokumoku-delices-gift",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/tools/unit-price",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/tools/gift-quantity",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/gift-quantity",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tfal-aprecia-lock-08l-how-to-choose",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      },
+      {
+        "path": "/products/stories/hitotoe-cute-selection-for-12-people",
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people",
+        "blocked": false,
+        "noindex": false,
+        "analytics": true,
+        "overflow": false
+      }
+    ],
+    "top_image_observation": "一部画像は観測時未読込。遅延読込等の可能性。全画像正常と断定しない。",
+    "yokumoku_safe_fallback": "正確な40個IDがfeedにないため、購入枠/写真は出さず本文・公式リンク・単価ツールを維持（390/1440px）。売切れ未確認。"
+  },
+  "evening_browser": {
+    "checked_on": "2026-12-25 20:04 JST頃",
+    "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost?qa=1",
+    "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "title": "UCC 職人の珈琲 36杯・216杯はどちらがお得？1杯単価と期限の比較｜モノより",
+    "article_width": 1363,
+    "overflow": false,
+    "main_images": [
+      {
+        "loaded": true,
+        "natural_width": 500
+      },
+      {
+        "loaded": true,
+        "natural_width": 300
+      }
+    ],
+    "exact_merchant_purchase_link_present": true,
+    "visible_review": {
+      "rating": 4.84,
+      "count": 314,
+      "observed_merchant_rating_matches": true
+    },
+    "price_yen": 6860,
+    "unit_tool_actual_navigation": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+    "calculator": {
+      "a": {
+        "price": 1547,
+        "quantity": 36,
+        "unit": 42.97
+      },
+      "b": {
+        "price": 7980,
+        "quantity": 216,
+        "unit": 36.94
+      },
+      "difference": 6.03,
+      "reset_a": 60,
+      "reset_b": 55,
+      "reset_difference": 5,
+      "related_article_links": 3,
+      "passed": true
+    },
+    "affiliate_clicks_for_qa": false,
+    "analytics_note": "自分の確認・QAは集客実績と扱わない。ブラウザーではHTTPステータスは直接取得せず、HTTP200は定期公開runの観測値。"
+  },
+  "buffer": {
+    "workflow_run": 51774451731,
+    "job": 160059279565,
+    "workflow_url": "https://github.com/sho-support/ai-trend-blog/actions/runs/51774451731",
+    "success": true,
+    "checked_at": "2026-12-25T11:00:59.126758+00:00",
+    "read_only": true,
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipts": 15,
+    "latest_sent_at": "2026-12-23T23:01:36.440Z",
+    "latest_post": "https://x.com/monoyori_sale/status/2135873485326963110",
+    "latest_status": "sent",
+    "latest_image_assets": 1,
+    "hours_since_last_sent": 35.99,
+    "posted_today_jst": false,
+    "cooldown_active": false,
+    "posts_sent_this_run": 0,
+    "reason": "金曜日は編集日、新規記事の初回紹介は土曜日。24時間制限の解除は確認済みだが、今夜は送信しない。"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-25T11:00:59.126499+00:00",
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "available": false,
+    "posted": false,
+    "repeat_connection_request": false,
+    "metricool_new_registration": false
+  },
+  "action_completed": {
+    "rights_record": "growth/ucc-drip-photo-rights-20261225.json",
+    "rights_commit": "ef7b4ec98596fc18ba77f523fbca8d70b93e8fe1",
+    "delivery_candidate": "growth/ucc-drip-sns-candidate-20261226.json",
+    "candidate_commit": "807db62df416aa8a0c8d7880b98aa8129d9147d5",
+    "doc_append_commit": "6f398bb281839e5aac7e4b769fa82bfdadff4e7b",
+    "image_visual_review": "生成ページの実プレビューで白背景の緑色36杯入り箱が6個並び、UCC公式店ロゴが表示。価格・割引・到着日の文字は見えない。",
+    "photo_permission_basis": "既存楽天アフィリエイトのログイン済み公式商品リンク作成画面に当該商品URLを入力し、画像のみを選択。生成HTMLの画像リンク内pcパラメータを復号して当該画像のURLを確認。SNS向け公式説明はリンク作成ページ掲載画像の使用とアフィリエイトリンクの併用を認める。サイト用の商品API画像の利用許可からは推定していない。",
+    "short_affiliate_url_generated": true,
+    "short_redirect_verified": false,
+    "send_enabled": false,
+    "conservative_x_weight": 226
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commissions": null,
+    "note": "今回の実測データ未取得。0とは見なさない。GAタグやサイトマップ通知は受信・検索登録の証明ではない。"
+  },
+  "unresolved": [
+    "Pinterestは既存Bufferに未接続。アカウントと実在ボード確認まで投稿なし。",
+    "明日公開状態・現行feed・当該販売店と正確な商品・SNS使用条件および公式短縮URLの遷移を再検査。",
+    "ヨックモック40個の完全一致IDなし。安全な購入枠非表示を維持。",
+    "日曜に検索クリック、訪問、販売店クリック、確定報酬を区別して可能な実測を取得する。"
+  ],
+  "next_actions": [
+    "土曜日に実時刻・同日1件/24時間/14日制限と最新Buffer API・receiptの照合、現行の公開UCCと購入先・写真・短縮リンクを検証。全部合格した場合のみ固有manifest/receipt、attempt_started永続保存、一度の送信、status sent/externalLink/image 確認。",
+    "接続後のみPinterestの実在channel/boardに対応。未接続の同じ依頼を繰り返さない。",
+    "1日1本の新記事制限継続。有償広告・新規費用なし。"
+  ],
+  "sources": [
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+    "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+    "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+    "https://ucc.co.jp/product/regular/drip/meister/meister-special-blend-drip-36p.html",
+    "https://store.ucc.co.jp/category/BRAND_3/SET2304004.html",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "https://affiliate.rakuten.co.jp/guides/begin/",
+    "https://github.com/sho-support/ai-trend-blog/actions/runs/51700549918",
+    "https://github.com/sho-support/sho-support.github.io/actions/runs/51706698975",
+    "https://github.com/sho-support/ai-trend-blog/actions/runs/51774451731"
+  ],
+  "confidence_percent": 100,
+  "confidence_scope": "実際に確認した実行結果・公開画面・生成素材・候補の保存について。未来の価格、売上、投稿成功、流入は未確認。"
+}
