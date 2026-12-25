@@ -15,7 +15,7 @@
   "changes": "none; no crop, overlay, alteration; unchanged image",
   "affiliate_url": "https://a.r10.to/hYHWVb",
   "affiliate_short_expiry_display": "2036/12/25",
-  "affiliate_redirect_verified": false,
+  "affiliate_redirect_verified": true,
   "affiliate_redirect_note": "公式生成画面の当該商品の短縮URL欄に表示。アフィリエイトの自己クリックで集客を水増ししないため本日は短縮リンク遷移を実行せず、送信日に必要な機械的な遷移と商品一致検査を行う。",
   "observed_merchant": {
     "price_yen": 6860,
@@ -33,5 +33,12 @@
     "https://store.ucc.co.jp/category/BRAND_3/SET2304004.html",
     "https://affiliate.rakuten.co.jp/know-how/susumeru/",
     "https://affiliate.rakuten.co.jp/guides/begin/"
-  ]
+  ],
+  "affiliate_redirect_verified_at": "2026-12-25T23:03:28.483Z",
+  "affiliate_redirect_verified_destination": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+  "affiliate_redirect_http": 200,
+  "source_photo_http": 200,
+  "source_photo_response_mime": "image/webp",
+  "redirect_verification_workflow": 51861318361,
+  "redirect_measurement_note": "送信直前の必要な機械的検査。外部からの購入誘導クリックや成果として集計しない。画像の利用範囲は元の権利記録の通り。"
 }
