@@ -125,3 +125,5 @@ jobs:
 # 2026-12-24 evening actual-time receipt reconciliation; read-only, preserve sent receipt.
 
 # 2026-12-25 morning actual-time receipt reconciliation; read-only, no send.
+
+# 2026-12-25 evening actual-time history and channel check; read-only, no send.
