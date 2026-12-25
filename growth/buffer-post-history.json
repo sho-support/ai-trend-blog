@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-25T11:00:59.126758+00:00",
+  "checked_at": "2026-12-25T22:58:17.883695+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
   "window_days": 15,
-  "window_start": "2026-12-10T11:00:59.126758+00:00",
+  "window_start": "2026-12-10T22:58:17.883695+00:00",
   "complete": true,
   "receipt_reconciled": true,
   "known_receipt_count": 15,
@@ -13,7 +13,7 @@
   "posted_today_jst": false,
   "dispatch_blocked": false,
   "last_sent_at": "2026-12-23T23:01:36.440Z",
-  "hours_since_last_sent": 35.99,
+  "hours_since_last_sent": 47.945,
   "cooldown_active": false,
   "posts": [
     {
@@ -30,14 +30,6 @@
       "sent_at": "2026-12-11T23:06:24.914Z",
       "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
       "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
-      "image_assets": 1
-    },
-    {
-      "id": "6b1a885f82ad3202d45a37f8",
-      "status": "sent",
-      "sent_at": "2026-12-10T11:09:20.906Z",
-      "external_link": "https://x.com/2118159508677799936/status/2130983197403980017",
-      "text": "[PR] 12人のお茶菓子に。\nひととえ「キュートセレクション」26個入りは、ケーキ12個＋クッキー14個。各1個ずつ配れて、クッキー2個余り。\n全員同じ味にはできません。写真はシリーズの盛り付け例。\n楽天で箱・到着日を確認↓\nhttps://a.r10.to/hgcBVr\n箱数と予算の比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/hitotoe-cute-selection-for-12-people?utm_source=x&utm_medium=social&utm_campaign=hitotoe_guide_photo_20261210",
       "image_assets": 1
     }
   ]
