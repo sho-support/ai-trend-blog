@@ -129,3 +129,5 @@ jobs:
 # 2026-12-25 evening actual-time history and channel check; read-only, no send.
 
 # 2026-12-26 morning actual-time history and channel check; read-only.
+
+# 2026-12-26 morning post-UCC send read-only receipt reconciliation; no send.
