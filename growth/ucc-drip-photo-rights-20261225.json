@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-25T20:05:00+09:00",
+  "product": "UCC 職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド 216杯分（36杯×6箱）",
+  "merchant_url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+  "merchant_item_number": "set2304004",
+  "rakuten_item_id": "10001451",
+  "builder_url": "https://affiliate.rakuten.co.jp/link/pc/item?type=item&me_id=1376556&item_id=10001451&l-id=af_header_cta_link",
+  "policy_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "policy_additional_url": "https://affiliate.rakuten.co.jp/guides/begin/",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/coffeestyleucc/cabinet/07391886/07391889/11558416/set2304004_2509.jpg?_ex=400x400",
+  "image_alt_text": "UCC 職人の珈琲 深いコクのスペシャルブレンド36杯入りの緑色の箱6個、白背景、UCC公式店ロゴ。楽天の当該商品リンク作成画面で確認した提供写真。",
+  "authorization_basis": "既存楽天アフィリエイトのログイン済み公式商品リンク作成画面に当該商品URLを入力し、画像のみを選択。生成HTMLの画像リンク内pcパラメータを復号して当該画像のURLを確認。SNS向け公式説明はリンク作成ページ掲載画像の使用とアフィリエイトリンクの併用を認める。サイト用の商品API画像の利用許可からは推定していない。",
+  "visual_review": "生成ページの実プレビューで白背景の緑色36杯入り箱が6個並び、UCC公式店ロゴが表示。価格・割引・到着日の文字は見えない。",
+  "changes": "none; no crop, overlay, alteration; unchanged image",
+  "affiliate_url": "https://a.r10.to/hYHWVb",
+  "affiliate_short_expiry_display": "2036/12/25",
+  "affiliate_redirect_verified": false,
+  "affiliate_redirect_note": "公式生成画面の当該商品の短縮URL欄に表示。アフィリエイトの自己クリックで集客を水増ししないため本日は短縮リンク遷移を実行せず、送信日に必要な機械的な遷移と商品一致検査を行う。",
+  "observed_merchant": {
+    "price_yen": 6860,
+    "review_rating": 4.84,
+    "review_count": 314,
+    "contents": "7g×216杯（36杯×6個）",
+    "best_before": "製造日より13ヶ月。原則発送時点で賞味期限の4分の1以上残る品を出荷（一部・アウトレット等除く）",
+    "shipping": "離島等追加送料の可能性。置き配不可",
+    "temporary_point_promotion": "2026-12-25 23:59 JST終了表示、投稿原稿では言及しない"
+  },
+  "scope": "Xの当該商品を紹介する際に、生成された同一商品のアフィリエイトリンクと併用する場合の素材。画像加工・リンク欠落・他SNSの無条件転載許可ではない。送信日には画像・販売条件・アフィリエイト対象を再確認。",
+  "sources": [
+    "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+    "https://ucc.co.jp/product/regular/drip/meister/meister-special-blend-drip-36p.html",
+    "https://store.ucc.co.jp/category/BRAND_3/SET2304004.html",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "https://affiliate.rakuten.co.jp/guides/begin/"
+  ]
+}
