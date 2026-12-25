@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_ucc_drip_case_photo_20261226",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-25T23:03:29.081233+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b2ef6441190b2fe84c7a68b",
+    "text": "[PR] UCC 職人の珈琲 深いコクのスペシャルブレンド。\n36杯×6箱＝216杯。家族で1日2袋使うなら108日分。味・届いた賞味期限・置き場所も確認。\n楽天で価格・送料を確認↓\nhttps://a.r10.to/hYHWVb\n36杯との単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost?utm_source=x&utm_medium=social&utm_campaign=ucc_drip_case_photo_20261226",
+    "status": "sent",
+    "dueAt": "2026-12-25T23:03:32.727Z",
+    "sentAt": "2026-12-25T23:03:33.767Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2136598753368776900",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
