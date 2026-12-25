@@ -1,0 +1,56 @@
+{
+  "prepared_at": "2026-12-25T20:05:00+09:00",
+  "target_jst": "2026-12-26",
+  "campaign_candidate_id": "monoyori_ucc_drip_case_photo_20261226",
+  "state": "prepared_not_sent",
+  "send_enabled": false,
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+  "merchant_url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+  "affiliate_url": "https://a.r10.to/hYHWVb",
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/coffeestyleucc/cabinet/07391886/07391889/11558416/set2304004_2509.jpg?_ex=400x400",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_rights_record": "growth/ucc-drip-photo-rights-20261225.json",
+  "image_alt_text": "UCC 職人の珈琲 深いコクのスペシャルブレンド36杯入りの緑色の箱6個、白背景、UCC公式店ロゴ。楽天の当該商品リンク作成画面で確認した提供写真。",
+  "unchanged_photo": true,
+  "text": "[PR] UCC 職人の珈琲 深いコクのスペシャルブレンド。\n36杯×6箱＝216杯。家族で1日2袋使うなら108日分。味・届いた賞味期限・置き場所も確認。\n楽天で価格・送料を確認↓\nhttps://a.r10.to/hYHWVb\n36杯との単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost?utm_source=x&utm_medium=social&utm_campaign=ucc_drip_case_photo_20261226",
+  "conservative_x_weight": 226,
+  "article_relevance": "新規公開記事。36杯と216杯の使い切り日数・単価の比較。1日2袋なら216÷2=108日。受取期限保証・値引き・実飲の主張なし。",
+  "source_checked_jst": "2026-12-25",
+  "primary_sources": [
+    "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
+    "https://ucc.co.jp/product/regular/drip/meister/meister-special-blend-drip-36p.html",
+    "https://store.ucc.co.jp/category/BRAND_3/SET2304004.html"
+  ],
+  "publication_verified": {
+    "desktop_browser_width": 1363,
+    "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "article_photo_loaded": true,
+    "affiliate_path_present": true,
+    "calculator_verified": true,
+    "calc_36_yen": 42.97,
+    "calc_216_yen": 36.94,
+    "calc_diff_yen": 6.03,
+    "latest_host_run": 51706698975,
+    "mobile_previously_verified_widths": [
+      320,
+      390
+    ]
+  },
+  "buffer_snapshot": {
+    "checked_at": "2026-12-25T20:00:59+09:00",
+    "receipt_reconciled": true,
+    "complete": true,
+    "last_sent_jst": "2026-12-24T08:01:36+09:00",
+    "hours_since_last_sent": 35.99,
+    "posted_today_jst": false,
+    "article_seen_in_current_history": false,
+    "pinterest_channels": 0
+  },
+  "limitations": [
+    "2026-12-25は金曜・新規記事1本を朝に公開済み。本候補は送信manifestではない。投稿なし、receiptなし。",
+    "短縮URLは公式生成画面で確認しただけでリダイレクト未検証。",
+    "販売店の価格・送料・在庫・対象可否、画像と短縮URLの同一商品遷移、現行feedと公開記事、最新履歴とreceiptを送信日に再確認。",
+    "Xへの直接リンクとUTM付き記事、[PR]、写真を無加工で併用。期限・価格保証、偽の体験、条件終了済みのポイントを記載しない。",
+    "新しい固有manifest/receipt、日付・24時間・14日制限の実時刻判定、attempt_started永続化と一回のみ送信、status=sent/externalLink/image検証。無条件再送禁止。"
+  ]
+}
