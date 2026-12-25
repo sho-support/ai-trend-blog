@@ -2,7 +2,7 @@
   "prepared_at": "2026-12-25T20:05:00+09:00",
   "target_jst": "2026-12-26",
   "campaign_candidate_id": "monoyori_ucc_drip_case_photo_20261226",
-  "state": "prepared_not_sent",
+  "state": "completed_published",
   "send_enabled": false,
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
   "merchant_url": "https://item.rakuten.co.jp/coffeestyleucc/set2304004/",
@@ -52,5 +52,14 @@
     "販売店の価格・送料・在庫・対象可否、画像と短縮URLの同一商品遷移、現行feedと公開記事、最新履歴とreceiptを送信日に再確認。",
     "Xへの直接リンクとUTM付き記事、[PR]、写真を無加工で併用。期限・価格保証、偽の体験、条件終了済みのポイントを記載しない。",
     "新しい固有manifest/receipt、日付・24時間・14日制限の実時刻判定、attempt_started永続化と一回のみ送信、status=sent/externalLink/image検証。無条件再送禁止。"
-  ]
+  ],
+  "completed_at_jst": "2026-12-26T08:03:33.767+09:00",
+  "receipt_path": "growth/ucc-drip-case-photo-launch-20261226-receipt.json",
+  "publication": {
+    "status": "sent",
+    "external_link": "https://x.com/monoyori_sale/status/2136598753368776900",
+    "image_mime": "image/jpeg",
+    "workflow_run": 51861318361
+  },
+  "completion_note": "実行で同一商品の短縮URL遷移、商品数量、写真、公開記事、単価、履歴とreceiptを確認。attempt_startedを永続化して1回だけ送信。再送禁止。"
 }
