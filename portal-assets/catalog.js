@@ -216,7 +216,7 @@
     const item=feed.find(x=>x.id===link.dataset.buy);
     if(!live(item)){event.preventDefault();render();return;}
     link.dataset.itemId=item.id;
-    const placement=config.mode==='product'?(item.id===config.id?'detail':'related'):'list';
+    const placement=config.mode==='story'?(link.closest('.story-purchase')?'story_lead':'story_card'):config.mode==='product'?(item.id===config.id?'detail':'related'):'list';
     C.track(link,{portal_kind:'product',category:item.kind,source:item.source||'rakuten',placement});
   });
   document.addEventListener('error',event=>{
