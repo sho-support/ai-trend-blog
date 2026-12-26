@@ -133,3 +133,5 @@ jobs:
 # 2026-12-26 morning post-UCC send read-only receipt reconciliation; no send.
 
 # 2026-12-26 evening actual-time receipt reconciliation; read-only, no send.
+
+# 2026-12-27 Sunday weekly read-only history and channel reconciliation; no send.
