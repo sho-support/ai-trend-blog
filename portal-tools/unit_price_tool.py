@@ -8,7 +8,7 @@ BODY = r'''
 <p class="eyebrow">MONOYORI / SHOPPING TOOL</p>
 <h1>送料込み単価比較｜1本・1個あたり、どちらがお得？</h1>
 <p>飲料の箱買い、個包装のお菓子、日用品のまとめ買いに。商品代・送料・値引き・数量を入れると、支払総額と1個あたりを比較できます。</p>
-<p class="small-text">初期値は計算例です。特定商品の現在価格・販売条件を示すものではありません。入力内容はサーバーに送信しません。</p>
+<p class="small-text">初期値は計算例です。特定商品の現在価格・販売条件を示すものではありません。入力内容はサーバーに送信しません。</p><section id="unit-preset-note" class="unit-option" hidden aria-label="記事の計算例"><h2>36杯と216杯を比較</h2><p>2026年12月25日に確認したUCC公式通販の商品代（36杯1,547円／216杯7,980円）を初期入力しています。現在価格ではありません。1個を1杯として、送料と実際の注文金額を入力し直してください。</p><p><a href="../stories/ucc-shokunin-drip-216-cup-cost">元の記事の価格・消費日数・購入先に戻る →</a></p></section>
 <form id="unit-form">
 <div class="unit-panels">
 <section class="unit-option"><h2>候補A</h2>
@@ -40,6 +40,11 @@ BODY = r'''
 const yen=n=>n.toLocaleString('ja-JP',{minimumFractionDigits:2,maximumFractionDigits:2});
 function option(prefix){const fields=['price','ship','discount','count'].map(x=>document.getElementById(prefix+'-'+x));if(fields.some(x=>!x.value.trim()||!x.validity.valid))return null;const [p,s,d,n]=fields.map(x=>Number(x.value));if(d>p+s)return null;return {total:p+s-d,n,unit:(p+s-d)/n};}
 function draw(){const a=option('a'),b=option('b');for(const [prefix,v] of [['a',a],['b',b]]){const out=document.getElementById('result-'+prefix);out.replaceChildren();if(!v){out.textContent='入力を確認してください。数量は1以上、値引きは商品代＋送料以下にします。';continue;}const strong=document.createElement('strong');strong.textContent='1個あたり '+yen(v.unit)+'円';out.append(strong,document.createTextNode('支払総額 '+v.total.toLocaleString('ja-JP')+'円 / '+v.n.toLocaleString('ja-JP')+'個'));}if(!a||!b){verdict.textContent='両方の入力が揃うと単価を比較できます。';return;}const cross=a.total*b.n-b.total*a.n;if(cross===0){verdict.textContent='1個あたりの単価は同じです。必要な個数と支払総額で選びましょう。';}else{const difference=Math.abs(cross)/(a.n*b.n),label=difference<0.01?'0.01円未満':yen(difference)+'円';verdict.textContent='候補'+(cross>0?'B':'A')+'が、1個あたり '+label+'安い計算です。';}}
+if(new URLSearchParams(location.search).get('preset')==='ucc-36-216'){
+  const preset={'a-price':1547,'a-ship':0,'a-discount':0,'a-count':36,'b-price':7980,'b-ship':0,'b-discount':0,'b-count':216};
+  for(const [id,value] of Object.entries(preset)){const input=document.getElementById(id);input.defaultValue=String(value);input.value=String(value);}
+  document.getElementById('unit-preset-note').hidden=false;
+}
 form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',draw);form.addEventListener('reset',()=>setTimeout(draw,0));draw();})();
 </script>
 '''
