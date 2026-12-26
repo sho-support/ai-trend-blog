@@ -1,0 +1,754 @@
+{
+  "date_jst": "2026-12-27",
+  "run": "morning",
+  "weekday": "Sunday",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "x": "@monoyori_sale",
+    "no_added_cost": true,
+    "no_paid_ads": true,
+    "no_gemini_restart": true,
+    "secret_values_read_or_displayed": false,
+    "other_customer_sites_or_accounts_modified": false
+  },
+  "handover": {
+    "policy": "growth/CONTINUOUS_ACQUISITION.md",
+    "pinterest": "growth/pinterest-launch.json",
+    "previous": "growth/continuous-log/2026-12-26-evening.json",
+    "previous_week": "growth/continuous-log/2026-12-20-morning.json",
+    "receipts_preserved": true,
+    "known_receipts_reconciled": 16
+  },
+  "weekly_period": {
+    "previous": "2026-12-13–19",
+    "current": "2026-12-20–26",
+    "settled_comparable_previous": "2026-12-13–18",
+    "settled_comparable_current": "2026-12-20–25",
+    "note": "December 26 report remains subject to updates up to noon JST; December 27 partial day excluded."
+  },
+  "metrics": {
+    "rakuten_affiliate_accountwide": {
+      "authenticated_ui_read": true,
+      "monthly_report_url": "https://affiliate.rakuten.co.jp/report/monthly",
+      "previous_daily_clicks": [
+        0,
+        0,
+        0,
+        0,
+        26,
+        2,
+        1
+      ],
+      "current_daily_clicks": [
+        2,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      "equal_settled_six_days": {
+        "previous": 28,
+        "current": 7,
+        "change": -21,
+        "change_percent": -75
+      },
+      "provisional_seven_days": {
+        "previous": 29,
+        "current": 9,
+        "change": -20,
+        "change_percent": -68.9655
+      },
+      "current_period_sales_count": 0,
+      "current_period_sales_yen": 0,
+      "current_period_generated_reward_yen": 0,
+      "december_accountwide_clicks_to_observation": 66,
+      "dec27_partial_clicks": 1,
+      "attribution": "Includes whole Rakuten Affiliate account, potential self checks, other sources; cannot identify Monoyori-only merchant clicks or genuine external visitor activity. Dec17 spike 26 clicks has no verified cause. Do not equate clicks or test activity with traffic growth."
+    },
+    "confirmed_reward": {
+      "report_url": "https://affiliate.rakuten.co.jp/report/reward?reward_type=fixed&date=2026-01",
+      "scope": "Authenticated Rakuten Ichiba annual 2026 fixed reward report (account-wide, not current week settlement or Monoyori-only)",
+      "confirmed_sales_yen": 0,
+      "confirmed_reward_yen": 0,
+      "monoyori_only": null
+    },
+    "search_clicks": {
+      "value": null,
+      "reason": "GSC Wizard payment_required; direct Search Console login wall. No new contract / no repeated auth request."
+    },
+    "visits": {
+      "value": null,
+      "reason": "GA4 overview payment_required; direct Google Analytics login wall. No authenticated actual report for exact Monoyori property."
+    },
+    "monoyori_merchant_clicks": {
+      "value": null,
+      "reason": "GA4 event data not available; no data reception claimed."
+    },
+    "pinterest_outbound_clicks": null
+  },
+  "weekly_work": {
+    "new_articles": 1,
+    "substantial_existing_guides_improved": 2,
+    "article_list_count": 8,
+    "articles": [
+      {
+        "date": "2026-12-21",
+        "kind": "existing improvement",
+        "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "work": "Consumption time for 24/48 bottles, updated buyer reviews, shelf-life/conditions."
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "existing improvement",
+        "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups",
+        "work": "Clarified no powered keep-warm and maintenance guidance, dated buyer observations."
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "new",
+        "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+        "work": "36/216 cup unit price, time to consume, shelf life and storage; manufacturer/seller sources."
+      }
+    ],
+    "verified_x_posts": [
+      {
+        "date": "2026-12-24",
+        "status": "sent",
+        "images": 1,
+        "external_link": "https://x.com/monoyori_sale/status/2135873485326963110"
+      },
+      {
+        "date": "2026-12-26",
+        "status": "sent",
+        "images": 1,
+        "external_link": "https://x.com/monoyori_sale/status/2136598753368776900"
+      }
+    ],
+    "cloudflare_token_recovered": "2026-12-24-token-recovery.json",
+    "previous_qa_improvements": "Tiny nonzero unit price differences shown honestly; automatic observation after publication failure; purchase offer expiry/recovery checks."
+  },
+  "feed": {
+    "run_id": 51969663156,
+    "job_id": 160681428182,
+    "conclusion": "success",
+    "commit": "f57cfe54e279142ced7a9ae14ebf53dad0b7accc",
+    "updated_at_jst": "2026-12-27T00:41:02.533202+09:00",
+    "items": 1167,
+    "expired_at_observation": 0,
+    "expiry_jst": "2026-12-27T23:41:02+09:00",
+    "oza_exact_feed_price_yen": 2550,
+    "ucc_exact_offer_missing": true,
+    "yokumoku_exact_offer_missing": true,
+    "offer_absence_not_sold_out": true,
+    "scheduled_host_run": 51971796691,
+    "scheduled_host_job": 160688188875,
+    "scheduled_host_conclusion": "success",
+    "public_observation": {
+      "checked_at_utc": "2026-12-26T23:11:36.036Z",
+      "http_status": 200,
+      "updated_at": "2026-12-27T00:41:02.533202+09:00",
+      "items": 1167,
+      "expired_items": 0
+    }
+  },
+  "buffer": {
+    "read_only_run_id": 52021422064,
+    "job_id": 160846454355,
+    "checked_at_jst": "2026-12-27T07:57:25+09:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "known_receipts": 16,
+    "last_sent_at_jst": "2026-12-26T08:03:33+09:00",
+    "hours_since_last_at_check": 23.898,
+    "posted_today": false,
+    "send_attempt_performed": false,
+    "new_posts": 0,
+    "reason": "Sunday measurement day; no posting."
+  },
+  "pinterest": {
+    "buffer_connected_channels": 2,
+    "pinterest_channels": 0,
+    "initial_pin_prepared_only": true,
+    "sent": false,
+    "actual_external_clicks": null,
+    "no_repeated_connection_request": true
+  },
+  "improvement": {
+    "source_previous": "51f1731f815c142cb72d4b016dd032ddccaa706e",
+    "branch": "improve/weekly-measurement-20261227",
+    "source_current": "01bf3732b053d976b5c50cc2c10a079614b51d8b",
+    "old_main_rollback": false,
+    "host_commit": "3aef516fde73c65c59c739bab714762b3caf5c60",
+    "run_id": 52022678308,
+    "job_id": 160850430046,
+    "changes": [
+      "Tab-scoped QA exclusion persists through ordinary Monoyori product links. Gtag wrapper excludes QA tab, does not assert receipt of actual user events.",
+      "Local simulation distinguishes article lead vs related card portal_outbound_click placement, retains guide_slug/product ID/host, no full affiliate URL.",
+      "UCC comparison table links to dated manufacturer price preset; calculator opens 1,547/36 and 7,980/216, identifies historic not live prices, permits adjustment, returns to article, preserves usual default.",
+      "All article QA hub navigation now carries explicit qa=1; past self-check contamination possible but not measured."
+    ],
+    "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "calculator_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?preset=ucc-36-216",
+    "new_articles_today": 0,
+    "publication_result": "success",
+    "prepublication_first_attempt": {
+      "source_pin": "57c72aaa13d4e684025f380a1e9c8e6352ff7ee5",
+      "host_commit": "7d209f87c6e6683122fe263aea7c8867a3708408",
+      "run_id": 52022234565,
+      "job_id": 160849022384,
+      "result": "failure before deployment",
+      "reason": "Local Python static server lacks Worker clean URL routing; new test opened clean route as local path. Public was not changed by failed attempt.",
+      "recovery": "Updated test to verify intended canonical href, resolve identical .html only in local and keep public route checks; pin advanced only."
+    },
+    "publication_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52022678308",
+    "verified_pre_and_public": [
+      {
+        "mode": "pre",
+        "widths": [
+          {
+            "width": 320,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 390,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 1440,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          }
+        ],
+        "simulated_local_event": {
+          "tested": true,
+          "events": [
+            {
+              "placement": "story_lead",
+              "guide_slug": "sparkling-water-case-cost",
+              "destination_host": "hb.afl.rakuten.co.jp",
+              "item_id": "rakuten-lifedrinkcompany-10000022",
+              "has_full_url": false
+            },
+            {
+              "placement": "story_card",
+              "guide_slug": "sparkling-water-case-cost",
+              "destination_host": "hb.afl.rakuten.co.jp",
+              "item_id": "rakuten-lifedrinkcompany-10000022",
+              "has_full_url": false
+            }
+          ]
+        },
+        "analytics_received_claimed": false,
+        "real_merchant_click_performed": false
+      },
+      {
+        "mode": "public",
+        "widths": [
+          {
+            "width": 320,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 390,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 1440,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          }
+        ],
+        "simulated_local_event": null,
+        "analytics_received_claimed": false,
+        "real_merchant_click_performed": false
+      }
+    ]
+  },
+  "unresolved": [
+    "Monoyori-specific search/visit/outbound/confirmed reward data unavailable; not zero.",
+    "Pinterest is not connected to Buffer; no posts claimed.",
+    "Current UCC and Yokumoku exact offers absent from feed; retain safe no-offer state and category alternative; not a sold-out claim. Recheck on next feed."
+  ],
+  "next": [
+    "2026-12-28: recheck Taiyo toilet-roll comparison primary sources, exact offers/price/ship conditions, rights and duplicate coverage; publish at most one article if adequately sourced or materially improve existing guide.",
+    "Follow only verified feed and pinned source; no rollback.",
+    "Tuesday verify latest history and receipts before a qualifying post; never retry automatically, max one per day and rolling24h/14d.",
+    "Next Sunday compare same settled days and isolate actual Monoyori traffic if available; no additional cost or recurrent auth requests."
+  ],
+  "weekly_summary": {
+    "report_once": "morning_weekly_summary_returned_at_end_of_this_run; evening do not duplicate",
+    "date": "2026-12-27",
+    "confidence_percent": 95,
+    "scope": "Actual authenticated account-wide Rakuten results, successful workflow and confirmed Buffer receipts; site-specific attribution unknown."
+  },
+  "next_candidate_feed_recheck": {
+    "source": "growth/taiyo-toilet-roll-length-research-20261226.json",
+    "checked_again": "2026-12-27",
+    "both_exact_ids_present": true,
+    "offers": [
+      {
+        "id": "rakuten-keyroom-hida-10000779",
+        "price_yen": 3288,
+        "expiry": "2026-12-27T23:41:02.533202+09:00",
+        "review_count": 0,
+        "photo_in_authorized_feed": true
+      },
+      {
+        "id": "rakuten-keyroom-hida-10000329",
+        "price_yen": 3738,
+        "expiry": "2026-12-27T23:41:02.533202+09:00",
+        "review_count": 17,
+        "photo_in_authorized_feed": true
+      }
+    ],
+    "calculated_yen_per_100m": [
+      137,
+      129.79
+    ],
+    "not_current_beyond_feed_expiry": true,
+    "published": false,
+    "sns_image_permission_not_confirmed": true
+  },
+  "public_verification": {
+    "ucc": [
+      {
+        "mode": "pre",
+        "feed_item_live": false,
+        "widths": [
+          {
+            "width": 320,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 360,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 375,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 390,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 414,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 600,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 768,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 1024,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 1280,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 1440,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          }
+        ],
+        "hub_link": true,
+        "calculator_link": true,
+        "calculator_coffee_values": true,
+        "calculator_reset": true,
+        "coffee_shelf_http": 200
+      },
+      {
+        "mode": "public",
+        "feed_item_live": false,
+        "widths": [
+          {
+            "width": 320,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 390,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          },
+          {
+            "width": 1440,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+            "photo": false,
+            "exact_offer": false,
+            "unavailable": true,
+            "cards": 0,
+            "price_rows": 3,
+            "consumption_rows": 4,
+            "sources": 5,
+            "tool": true,
+            "related": true,
+            "overflow": false
+          }
+        ],
+        "hub_link": true,
+        "calculator_link": true,
+        "calculator_coffee_values": true,
+        "calculator_reset": true,
+        "coffee_shelf_http": 200
+      }
+    ],
+    "pages": [
+      {
+        "width": 320,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "visible_purchase_links": 1,
+        "photos_observed": 23,
+        "photos_loaded": 21
+      },
+      {
+        "width": 320,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "overflow": false,
+        "visible_purchase_links": 2,
+        "photos_observed": 2,
+        "photos_loaded": 2
+      },
+      {
+        "width": 320,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "overflow": false,
+        "visible_purchase_links": 0,
+        "photos_observed": 0,
+        "photos_loaded": 0
+      },
+      {
+        "width": 390,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "visible_purchase_links": 1,
+        "photos_observed": 23,
+        "photos_loaded": 21
+      },
+      {
+        "width": 390,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "overflow": false,
+        "visible_purchase_links": 2,
+        "photos_observed": 2,
+        "photos_loaded": 2
+      },
+      {
+        "width": 390,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "overflow": false,
+        "visible_purchase_links": 0,
+        "photos_observed": 0,
+        "photos_loaded": 0
+      },
+      {
+        "width": 1440,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "visible_purchase_links": 1,
+        "photos_observed": 23,
+        "photos_loaded": 23
+      },
+      {
+        "width": 1440,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "overflow": false,
+        "visible_purchase_links": 2,
+        "photos_observed": 2,
+        "photos_loaded": 2
+      },
+      {
+        "width": 1440,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "overflow": false,
+        "visible_purchase_links": 0,
+        "photos_observed": 0,
+        "photos_loaded": 0
+      }
+    ],
+    "limitations": "UCC exact photo and purchase card hidden because exact feed offer missing; category HTTP200. Top mobile viewport 21/23 images loaded at observation; all 23/23 desktop. No claim all mobile images loaded or search indexed."
+  },
+  "finished_at_jst": "2026-12-27T08:12:00+09:00"
+}
