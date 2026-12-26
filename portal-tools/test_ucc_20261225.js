@@ -28,7 +28,7 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
       await page.close();
     }
     const page=await browser.newPage({viewport:{width:390,height:900}});
-    let res=await page.goto(base+'/products/stories/');
+    let res=await page.goto(base+'/products/stories/?qa=1');
     if(res.status()!==200||await page.locator('a[href="'+slug+'.html"]').count()!==1)throw Error('Missing story index link');
     res=await page.goto(base+'/products/tools/unit-price'+ext+'?qa=1');
     if(res.status()!==200||await page.locator('a[href="../stories/'+slug+'"]').count()!==1)throw Error('Missing calculator link');
