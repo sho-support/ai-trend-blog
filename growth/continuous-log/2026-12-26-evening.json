@@ -1,0 +1,94 @@
+{
+  "date_jst": "2026-12-26",
+  "session": "evening",
+  "weekday": "土",
+  "morning_log": "growth/continuous-log/2026-12-26-morning.json",
+  "summary": "既存公開・feed・SNS読取履歴と単価計算/導線の検証を実行し、次の生活用品記事の一次調査を保存。同日朝のUCC配信済みにつき追加送信なし。新規記事0、公開変更0。",
+  "publication": {
+    "host_repository": "sho-support/sho-support.github.io",
+    "workflow": ".github/workflows/monoyori-live.yml",
+    "pinned_ref": "51f1731f815c142cb72d4b016dd032ddccaa706e",
+    "host_main": "d699cf3235c7e20ca67016fddc9600782db32090",
+    "pin_changed": false,
+    "run": "https://github.com/sho-support/sho-support.github.io/actions/runs/51880888897",
+    "job_id": 160399733383,
+    "conclusion": "success",
+    "public_observation_jst": "2026-12-26T11:02:37+09:00",
+    "notes": "公開成功の独立観測、固定refを維持。既存mainテンプレートへの巻き戻しなし。"
+  },
+  "feed": {
+    "run_id": 51875407554,
+    "job_id": 160382079474,
+    "conclusion": "success",
+    "checked_steps": "必要な更新・新規API取得の根拠と公開検査ステップ成功",
+    "snapshot_commit": "097ab21be25b2cca4143bcd45777b157dc5f7574",
+    "updated_at": "2026-12-26T10:09:01.112492+09:00",
+    "item_count": 1166,
+    "expired_at_evening_git_check": 0,
+    "public_http": 200,
+    "public_matches_count_timestamp": true,
+    "ucc_exact_offer_price_yen": 7203,
+    "ucc_offer_expires_at": "2026-12-27T09:09:01.112492+09:00",
+    "oza_price_yen": 2370,
+    "yokumoku_exact_offer_present": false,
+    "yokumoku_availability_claimed": false
+  },
+  "urls": {
+    "top": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "ucc": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+    "unit_tool": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+    "x": "https://x.com/monoyori_sale/status/2136598753368776900"
+  },
+  "verification": {
+    "workflow_qa": "UCC公開前10幅・公開後320/390/1440px、HTTP200・canonical・購入カード完全一致1・写真・価格3行/消費日数4行・一次リンク5件・横溢れなし・計算・再描画・リセット。主要トップ/OZA/単価ツール3幅のHTTP200/canonical/購入リンク/横溢れなし。トップの写真読込は320/390pxで22/24、1440pxで24/24。全写真読込との断定なし。",
+    "evening_actual_browser": "UCCページ1363px、canonical一致、本文写真2枚読込、横溢れなし。公開feedの完全一致楽天購入枠7,203円、記録済み6,860円の日付区別、消費表4行、ツール導線、記事一覧8本。購入先リンクのDOM確認で実購買クリックなし。",
+    "unit_calculation": "実ブラウザーで A=1547/36=42.97、B=7203/216=33.35、差9.63（丸め前計算）。B送料357円で総額7560、35.00円/杯、差7.97。通常例B送料300円でAが1.25円安い→リセット後60対55円・送料0を実操作で再確認。関連UCC/OZA/ヨックモック3本に導線。公開workflowでも0入力不可確認。"
+  },
+  "social": {
+    "read_only_history_run": "https://github.com/sho-support/ai-trend-blog/actions/runs/51938251049",
+    "job_id": 160582640034,
+    "check_at": "2026-12-26T20:01:33+09:00",
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 16,
+    "last_sent_at": "2026-12-26T08:03:33+09:00",
+    "hours_since": 11.966,
+    "latest_status": "sent",
+    "latest_image_assets": 1,
+    "latest_external_link": "https://x.com/2118159508677799936/status/2136598753368776900",
+    "receipt": "growth/ucc-drip-case-photo-launch-20261226-receipt.json",
+    "receipt_changed": false,
+    "posted_today_jst": true,
+    "dispatch_blocked": true,
+    "sent_this_session": 0,
+    "sent_today": 1,
+    "pinterest": {
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pin_sent": false,
+      "same_connection_request_repeated": false
+    }
+  },
+  "research": {
+    "path": "growth/taiyo-toilet-roll-length-research-20261226.json",
+    "commit": "810ec4c4f6ab00e54d4f838ddda873dfb95dd4a7",
+    "decision": "100m/120m 24ロールを比較する次回生活用品記事の一次調査。メーカー2件・販売店2件・日付付購入者投稿の確認、2件の有効な承認済みfeedを照合。100m単価137円/129.79円、送料で逆転する条件はB追加207円以下（A追加0円の条件）。",
+    "publication": false,
+    "sns_rights": "未確認。API画像許可と混同しない。次の編集日、価格・配送条件等を再確認。"
+  },
+  "measurement": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission": null,
+    "reason": "土曜の本セッションは実測集客・確定報酬の取得を実施していない。0扱いせず、自分の確認を含めない。日曜日の週次評価で区別する。"
+  },
+  "unresolved": [
+    "Pinterest未接続・未投稿（既知の接続依頼は繰り返さない）",
+    "ヨックモック完全一致offer欠落。売り切れとは断定せず、購入枠安全非表示を維持。",
+    "トップモバイル観測の全写真ロードは未確認（22/24）。記事写真・主要購入導線は正常。継続観測。",
+    "検索クリック、訪問、販売店クリック、確定報酬は未取得。"
+  ],
+  "next": "2026-12-27(日)は実取得可能な4指標と週次比較、改善を実施。次の月水金編集日には保存した生活用品候補の価格・一次情報・重複・画像・購入導線を再検証して質を満たす場合だけ公開。火木土は最新履歴と公開確認・固有receipt・一日最大1件を満たす候補のみ。新規費用・広告・Gemini API再開なし。"
+}
