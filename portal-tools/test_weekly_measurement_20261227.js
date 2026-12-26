@@ -35,8 +35,13 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
       await page.getByRole('button',{name:'計算例に戻す'}).click();
       await page.waitForFunction(()=>document.getElementById('b-ship').value==='0'&&document.getElementById('result-b').innerText.includes('36.94'));
       await page.screenshot({path:'review-proof/weekly-unit-'+(publicRun?'public':'pre')+'-'+width+'.png',fullPage:true});
-      response=await page.goto(await page.locator('#unit-preset-note a').evaluate(a=>a.href));
-      assert(response.status()===200&&await page.evaluate(()=>window.MONOYORI_QA===true&&(window.dataLayer||[]).length===0),'Return route QA not retained');
+      const returnUrl=new URL(await page.locator('#unit-preset-note a').evaluate(a=>a.href));
+      assert(returnUrl.pathname==='/products/stories/ucc-shokunin-drip-216-cup-cost'&&returnUrl.hash==='#main','Incorrect return route');
+      // The local Python server has no clean-URL Worker routing. Resolve the identical HTML file only for local checks.
+      if(!publicRun)returnUrl.pathname+='.html';
+      response=await page.goto(returnUrl.href);
+      assert(response&&response.status()===200,'Return route HTTP '+(response?.status()));
+      assert(await page.evaluate(()=>window.MONOYORI_QA===true&&(window.dataLayer||[]).length===0),'Return route QA not retained');
       results.push({width,http_status:200,qa_tab_persists:true,canonical:state.canonical,overflow:false,preset_values:values,unit_cost_yen:[42.97,36.94],shipping_break_even_yen:1302,reversal:true,reset:true,article_return:true});
       await context.close();
     }
