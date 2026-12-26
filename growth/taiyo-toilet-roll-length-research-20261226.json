@@ -1,0 +1,96 @@
+{
+  "date_jst": "2026-12-26",
+  "purpose": "次の月水金編集日向けの購入判断記事の一次調査。公開・SNS送信ではない。",
+  "state": "research_only",
+  "send_enabled": false,
+  "publication_performed": false,
+  "proposed_title": "トイレットペーパー100mと120m、24ロールならどちらが割安？長さ・切り取り・置き場所を比較",
+  "confirmed_sources": [
+    {
+      "url": "https://www.taiyo-paper.co.jp/products/item/%E3%82%BF%E3%82%A4%E3%83%A8%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0-12r100m/",
+      "role": "メーカー製品情報",
+      "confirmed_on": "2026-12-26",
+      "facts": "タイヨードリーム12R(100m)、商品コード1953、JAN4975296127013、幅107mm、100m、芯あり、ソフトシングル、再生紙100%、エンボス・ミシン目あり。メーカー出荷ケース入数と小売セット入数は別。"
+    },
+    {
+      "url": "https://www.taiyo-paper.co.jp/products/item/s-6r120m/",
+      "role": "メーカー製品情報",
+      "confirmed_on": "2026-12-26",
+      "facts": "S 6R(120m)、商品コード1925、JAN4975296127440、幅107mm、120m、芯あり、ソフトシングル、再生紙100%、エンボスあり・ミシン目なし。メーカー出荷ケース入数と小売セット入数は別。"
+    },
+    {
+      "url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000867/",
+      "role": "販売店の商品説明",
+      "confirmed_on": "2026-12-26",
+      "facts": "100m×24ロール（12×2）。幅107mm、再生紙100%、シングル、エンボス・ミシン目あり。沖縄配送不可。価格・クーポン等は注文時確認。"
+    },
+    {
+      "url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+      "role": "販売店の商品説明・購入者投稿",
+      "confirmed_on": "2026-12-26",
+      "facts": "120m×24ロール（6×4）。幅107mm、再生紙100%、シングル、エンボス、ミシン目なし。沖縄配送不可。"
+    }
+  ],
+  "feed": {
+    "updated_at": "2026-12-26T10:09:01.112492+09:00",
+    "expires_at": "2026-12-27T09:09:01.112492+09:00",
+    "snapshot_commit": "097ab21be25b2cca4143bcd45777b157dc5f7574",
+    "offers": [
+      {
+        "id": "rakuten-keyroom-hida-10000779",
+        "price_yen": 3288,
+        "rolls": 24,
+        "meters_per_roll": 100,
+        "total_meters": 2400,
+        "yen_per_roll": 137,
+        "yen_per_100m": 137,
+        "review_count": 0,
+        "approved": true,
+        "affiliate": true,
+        "feed_image_present": true
+      },
+      {
+        "id": "rakuten-keyroom-hida-10000329",
+        "price_yen": 3738,
+        "rolls": 24,
+        "meters_per_roll": 120,
+        "total_meters": 2880,
+        "yen_per_roll": 155.75,
+        "yen_per_100m": 129.7916666667,
+        "review_count": 17,
+        "review_average": 4.47,
+        "approved": true,
+        "affiliate": true,
+        "feed_image_present": true
+      }
+    ]
+  },
+  "calculation": {
+    "scope": "取得時価格のみ。送料・ポイント・割引・配送条件は未反映。",
+    "extra_meters": 480,
+    "extra_price_yen": 450,
+    "extra_length_pct": 20,
+    "per_100m_difference_yen": 7.2083333333,
+    "per_100m_saving_pct": 5.2615571776,
+    "break_even_B_total_yen_when_A_total_is_3288": 3945.6,
+    "extra_cost_for_B_to_remain_cheaper_assuming_A_extra_cost_zero": "207円以下（整数、208円で逆転）。Aにも追加費用があれば計算し直す。",
+    "calculation_method": "総支払額÷(巻数×1巻長さ)×100。既存ツールには総メートル2400/2880を数量欄に入力（1個表示は1mとして読む）。記事には丸め前の100m単価を表示。"
+  },
+  "review": {
+    "source": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+    "post_date": "2026-05-30",
+    "confirmed_on": "2026-12-26",
+    "paraphrase": "個包装がなく包装ゴミが少ない点を評価する一方、紙質はやや硬めと感じた旨の個人投稿。",
+    "limitations": "利用者一人の主観で、実際の硬さ、詰まりにくさ、全口コミの傾向、性能を検証したものではない。100mは今回のfeed口コミ0件、個別口コミを捏造しない。"
+  },
+  "useful_tradeoffs": [
+    "100mは1巻・総額の支払が小さい。ミシン目あり。120mは同じ24巻で480m多く、取得時の100m単価が低い。ミシン目なし。",
+    "切りやすさ、紙の触感、ホルダーに収まる最大直径、保管スペースを確認。直径と実使用未確認、長持ちの実感を保証しない。",
+    "販売値・送料・配送対象地域・有効期限と購入カードの完全一致IDを編集日に再照合し、失効/欠落時はカードを非表示にする。"
+  ],
+  "next_actions": [
+    "次の月水金編集日までに同テーマ未掲載・既存固定ref・当日新規追加件数を再確認。メーカー2ページと販売店2ページ、最新feed、有効な写真/商品購入導線を再確認。古い価格を現在価格として使わない。",
+    "サイト写真は承認済みfeedで完全一致を確認。SNSへの転載許諾は未確認で、別途正式に確認するか独自の比較図を使う。",
+    "現行固定refから差分で本文、比較表、注意点、関連記事、単価ツール、適切な商品カード、公開前後PC/スマホ検証を追加する。"
+  ]
+}
