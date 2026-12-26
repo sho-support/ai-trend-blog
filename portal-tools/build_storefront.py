@@ -54,14 +54,18 @@ def document(title, path, body, brand='products', depth=1, config=None, scripts=
     schema='<script type="application/ld+json">'+JS({'@context':'https://schema.org','@graph':[webpage]+list(structured)})+'</script>'
     robots='<meta name="robots" content="noindex,follow">' if noindex else ''
     includes = ''.join(f'<script defer src="{prefix}portal-assets/{script}"></script>' for script in ('commerce.js',)+tuple(scripts))
+    # A diagnostic visit must stay excluded after following ordinary internal links.
+    # Scope the tab-only flag to Monoyori product pages; do not change customer or other portals.
+    qa_guard = """<script>window.MONOYORI_QA=(()=>{let qa=new URLSearchParams(location.search).has('qa');try{if(qa)sessionStorage.setItem('monoyori.qa','1');qa=qa||sessionStorage.getItem('monoyori.qa')==='1';}catch(_){}return qa;})();</script>""" if brand == 'products' else ''
+    qa_extra = '!window.MONOYORI_QA&&' if brand == 'products' else ''
     return f'''<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(description)}">{robots}
 <link rel="canonical" href="{BASE}/{path}"><meta property="og:title" content="{E(title)}"><meta property="og:url" content="{BASE}/{path}">
 <meta property="og:type" content="website"><meta name="theme-color" content="#ffffff">{social}{schema}
 <link rel="stylesheet" href="{prefix}portal-assets/storefront.css">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5ZDLF30CS"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{if(!['localhost','127.0.0.1','terminal.local'].includes(location.hostname)&&!new URLSearchParams(location.search).has('qa'))dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-J5ZDLF30CS');</script>
+{qa_guard}<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5ZDLF30CS"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{if({qa_extra}!['localhost','127.0.0.1','terminal.local'].includes(location.hostname)&&!new URLSearchParams(location.search).has('qa'))dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','G-J5ZDLF30CS');</script>
 </head><body><a class="skip-link" href="#main">本文へ</a>{header(brand,depth)}
 <main id="main" class="page">{body}</main>
 <footer class="site-footer"><div><a href="{prefix}deals/about.html">運営・広告方針</a><a href="{prefix}deals/privacy.html">プライバシー</a></div>
