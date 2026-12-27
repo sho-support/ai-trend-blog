@@ -120,6 +120,28 @@ STORIES.insert(0, dict(slug="ucc-shokunin-drip-216-cup-cost",
  sections=[["36杯と216杯は、同じブレンドを使う量で選ぶ","UCC公式の商品仕様で、職人の珈琲 ワンドリップコーヒー 深いコクのスペシャルブレンド36杯は1袋7g、原材料はコーヒー豆、賞味期限は製造から13か月と確認しました。公式通販の216杯はこの36杯入りを6個まとめたセット。両方とも同じ味です。メーカーは深いコクのある味わいとミルクとの相性を説明しています。好みは人によるため、初めてなら36杯入りなど少量で確かめ、すでに好みが合う家庭で216杯を検討するのが編集上の判断です。このページは36杯・216杯の比較で、他の容量や全店舗の最安値を調べたものではありません。"],["6箱まとめると商品代はどう変わる？","2026年12月25日確認の公式通販では36杯1箱1,547円、216杯セット7,980円（いずれも税込）。36杯を6箱買う商品代は9,282円で、216杯セットとの差は1,302円です。一方、楽天のUCC公式店の掲載フィードでは同日6,860円（取得時点）でした。別販路なので送料・適用クーポン・選択条件を揃えて比較します。現在の楽天価格は上部の販売情報を、確定した支払額は販売店で確認してください。ポイントは現金値引きとして計算に入れていません。"],["1杯35円以内を目標にするなら、216杯で7,560円以下","これは予算から逆算する目安です。216×35＝7,560円なので、商品代・送料から実際に使える値引きを引いた総額が7,560円以内なら、1杯35円以内になります。例えば商品代が6,860円なら、追加送料などが700円まで（値引きなし）の計算。表示価格が変わった場合は下の単価計算ツールを使ってください。公式通販の送料無料基準は税込4,500円以上、楽天店のページ表示は3,980円以上ですが、届け先や注文条件によって確認が必要です。楽天商品説明では置き配不可のため、受け取れる日も確認します。到着日や値引きの継続は保証しません。"],["買い置きの注意点：期限は受取日から13か月ではない","公式通販・楽天公式店の説明では、賞味期限は製造から13か月で、一部商品等を除き発送時に期限の4分の1以上が残る商品を届ける案内です。製造から13か月を4で割ると約3.25か月ですが、到着時点の残り日数がそれだけあると保証する意味ではありません。1日2杯分使う家庭では216杯は108日分。最低残存条件だけで足りると決めず、届いた期限・在庫・置き場所を照合します。直射日光や高温多湿を避け、未開封の袋で保管します。"],["良い点：カップごとに淹れられる。注意点：味と使う頻度","メーカーのフック式ワンドリップの案内では、カップに掛けて少量の湯で約20秒蒸らし、数回に分けて約140mL注ぐ方法を紹介しています。専用コーヒーマシンがなくても、対応するカップと湯があれば1杯ずつ準備できます。低いカップではフィルターが浸かることがあるため、メーカーの淹れ方を参考にしてください。216杯は同じ味が36杯×6箱なので、普段選ばない味なら単価だけで大量購入しない方が無駄を減らせます。"],["購入者の声：年末の家族用、味の好み、価格の見方","楽天公式店の商品ページで2026年12月25日に確認した12月23日付の購入者投稿には、年末の家族用として量や味を評価した声、12月22日付にはコクを評価する声がありました。12月24日に確認した12月11日付の投稿には、価格が上がった、量が減ったと感じながらも価値を評価した声がありました。価格や容量の変更を当サイトが確認した事実ではありません。いずれも一部の投稿の要約で、全件集計や当サイトによる試飲ではありません。好みや価格は現在の表示と購入条件をあわせて判断してください。"]],
  sources=[["メーカー公式：スペシャルブレンド36杯の仕様","https://www.ucc.co.jp/product/regular/drip/meister/meister-special-blend-drip-36p.html"],["UCC公式通販：36杯の価格・配送条件","https://store.ucc.co.jp/item/SHO0700005.html"],["UCC公式通販：216杯セットの価格・保存条件","https://store.ucc.co.jp/category/BRAND_3/SET2304004.html"],["楽天市場 UCC公式店：216杯の販売条件・購入者投稿","https://item.rakuten.co.jp/coffeestyleucc/set2304004/"],["UCC公式：ワンドリップ（フック式）の淹れ方","https://www.ucc.co.jp/enjoy/brew/onedrip_03.html"]]))
 
+
+# Source-based comparison of two exact 24-roll retail sets, checked 2026-12-28.
+TAIYO_SLUG = 'taiyo-toilet-paper-100m-120m'
+TAIYO_IDS = ('rakuten-keyroom-hida-10000779','rakuten-keyroom-hida-10000329')
+STORIES.insert(0, dict(slug=TAIYO_SLUG, id=TAIYO_IDS[1], published='2026-12-28', updated='2026-12-28',
+ checked='2026年12月28日（メーカー2製品・販売店2商品・120mの購入者投稿・楽天公式API参考価格を確認）',
+ title='トイレットペーパー100mと120m、24巻ならどちらが割安？太洋紙業の長さ・単価比較',
+ intro='年末の買い置きに、同じ24巻でも総延長は2,400mと2,880m。太洋紙業の芯ありシングルを、100mあたりの価格、ミシン目の有無、保管場所で比べます。',
+ sections=[
+ ('ミシン目ありを選ぶか、同じ巻数で480m多く買うか','メーカーのタイヨードリーム12R(100m)とS 6R(120m)は、どちらも紙幅107mm・再生紙100％・芯あり・ソフトシングル・エンボス加工です。100mはミシン目あり、120mはなし。一定の長さで切り取りたい人は100m、同じ24巻でより多くの長さを確保したい人は120mが候補です。触感の優劣は仕様だけでは断定できません。メーカー出荷ケースの入数とは別に、今回の楽天店は100mを12巻×2袋、120mを6巻×4袋として販売しています。'),
+ ('単価より、まず今回支払える総額','12月28日取得の参考商品代は100m×24巻3,288円、120m×24巻3,738円。120mは450円多く支払う一方で長さが20％増えるので、送料・値引きなしなら100m単価は約5.3％低くなります。商品代を3,288円以内に抑えたい、ミシン目が必要、初めて紙質を試したいという場合は120mの単価だけで購入を決めない方がよいでしょう。少量セットや近所の店も同じ品質・総延長で比較してください。全店舗の最安値ではありません。'),
+ ('置き場所とホルダーの確認点','24巻という巻数は同じでも、長さ・巻き径・袋サイズは同じとは限りません。今回の小売24巻セットの外箱寸法や1巻の直径は確認できていません。メーカーのケース寸法は別の入数なので転用しません。手持ちホルダーの対応径、袋を置く棚、受取時の置き場所を確認してから購入してください。紙の重ね方や幅、使う長さが異なるものは単価だけで判断しません。'),
+ ('購入者の声：包装と紙質','120mの同一楽天販売ページでは、2026年5月30日付の投稿が個別包装でないためごみが少ない点を評価しつつ、紙質は少し硬めと感じたと述べています。2024年4月11日付の投稿では、巻の長さとシンプルな包装を評価していました。いずれも2026年12月28日確認の一部の個人の感想で、全件集計や当サイトの実使用ではありません。100mの24巻セットは今回のAPI取得時に口コミ0件で、同じ紙質と断定したり、別容量の口コミを混用したりしません。'),
+ ('注文前に、送料と年末の受取予定を確認','両方の販売店商品説明には沖縄への配送不可の案内があります。送料無料表示があっても届け先・注文条件を確認してください。年末の到着日・在庫・ポイントの継続は保証できません。クーポンは実際に使える値引きだけを計算に含め、ポイントは現金の支払額から差し引きません。')],
+ sources=[
+ ('太洋紙業：タイヨードリーム12R(100m) 仕様','https://www.taiyo-paper.co.jp/products/item/%E3%82%BF%E3%82%A4%E3%83%A8%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0-12r100m/'),
+ ('太洋紙業：S 6R(120m) 仕様','https://www.taiyo-paper.co.jp/products/item/s-6r120m/'),
+ ('keyroom 楽天市場：100m×24巻・配送条件','https://item.rakuten.co.jp/keyroom-hida/keyroom-10000867/'),
+ ('keyroom 楽天市場：120m×24巻・配送条件','https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/'),
+ ('120m×24巻の購入者投稿（2026年5月30日・2024年4月11日付、12月28日確認）','https://review.rakuten.co.jp/item/1/394793_10000329/1.1/')
+ ]))
+
 SHOPPER_SUMMARIES = {
  "ucc-shokunin-drip-216-cup-cost": ("同じブレンドを216杯。普段から飲む家庭のまとめ買い候補", "1杯7g、36杯×6個。カップごとに淹れられ、容量あたりの価格を比べやすい商品です。", "初めての味や消費がゆっくりな場合は36杯も比較。届く期限・送料・置き場所を確認。"),
  'tiger-wakuko-pcm-n080-morning-cups': ('朝の2杯を、使う分だけ。タイガー わく子0.8L', '外せるフタと広い口。給水と内側の手入れを重視する人の候補です。200mLなら容量上4杯分。', '写真はブロンドベージュ。色・送料・配送予定を購入先で確認してください。'),
@@ -149,6 +171,7 @@ def story_index(items,copies,prefix='stories/'):
     out=[]
     for s in STORIES:
         x=by_id.get(s['id'])
+        if s['slug']==TAIYO_SLUG and not x: x=by_id.get(TAIYO_IDS[0])
         photo=story_photo(s,x,copies[x['id']]) if x else ''
         out.append('<a class="story-card" href="'+prefix+s['slug']+'.html">'+photo+'<h3>'+e(s['title'])+'</h3><p>'+e(s['intro'])+'</p><p>商品紹介記事を読む →</p></a>')
     return '<section class="story-index"><p class="eyebrow">SHOPPING JOURNAL</p><h2>写真から気になった、その先へ。</h2><p>商品の特徴と買う前の確認点を紹介します。</p><div class="story-grid">'+''.join(out)+'</div></section>'
@@ -156,10 +179,26 @@ def story_index(items,copies,prefix='stories/'):
 def build_stories(items,copies,document,write):
     by_id={x['id']:x for x in items if live(x)};inventory=[]
     hub='products/stories/index.html'
-    write(hub,document('商品紹介ブログ・買う前の比較ガイド｜モノより',hub,'<h1>商品紹介ブログ・比較ガイド</h1>'+story_index(items,copies,prefix=''),depth=2,description='お菓子の手土産、炭酸水の1本単価、ドリップコーヒーの1杯単価、可変式ダンベルの口コミ。買う前に比較したい条件を写真付きで紹介します。'))
+    write(hub,document('商品紹介ブログ・買う前の比較ガイド｜モノより',hub,'<h1>商品紹介ブログ・比較ガイド</h1>'+story_index(items,copies,prefix=''),depth=2,description='お菓子の手土産、炭酸水の1本単価、ドリップコーヒーの1杯単価、トイレットペーパーの100m単価、可変式ダンベルの口コミ。買う前に比較したい条件を写真付きで紹介します。'))
     inventory.append(inventory_entry(hub,STORIES))
     for s in STORIES:
         x=by_id.get(s['id']);path='products/stories/'+s['slug']+'.html'
+        if s['slug']==TAIYO_SLUG:
+            # Both exact retail offers are independently filtered by the existing expiry guard.
+            # At build time and after live feed refresh no unrelated products may replace them.
+            offers=[by_id[i] for i in TAIYO_IDS if i in by_id]
+            cover_item=x or (offers[0] if offers else None)
+            body='<article class="product-story"><p><a href="../">モノより</a> / 商品紹介ブログ</p><p class="eyebrow">SHOPPING JOURNAL · PR</p><h1>'+e(s['title'])+'</h1><p>'+e(s['intro'])+'</p><p class="small-text">2026-12-28公開／商品情報確認：'+e(s['checked'])+'。実使用レビューではありません。</p>'
+            body+='<section class="taiyo-current-offers"><h2>選ぶなら？ 太洋紙業の24巻セット</h2><p>100mはミシン目あり・支払額を抑えたい人、120mは同じ24巻で総延長を増やしたい人の候補。販売店の写真と取得時の価格です。掲載がない商品は現在の販売情報を確認できないため表示していません（売り切れとは限りません）。</p>'+cards(offers,copies).replace('href="items/','href="../items/')+'<p class="small-text">PR｜掲載価格・送料・在庫・配送日は販売店で確認。</p><p><a href="../tissues.html">ティッシュ・トイレットペーパーの掲載商品へ →</a></p></section>'
+            body+='<section class="taiyo-length-table"><h2>100mあたりで比較（2026年12月28日 API参考価格）</h2><p>同じ24巻・税込の商品代のみ。送料・適用値引き・ポイントを含めない取得時点の記録で、現在価格の保証ではありません。スマホは表を横にスクロールできます。</p><div style="max-width:100%;overflow-x:auto"><table style="min-width:480px"><caption>100m単価＝商品代÷総延長×100</caption><thead><tr><th scope="col">24巻セット</th><th scope="col">総延長</th><th scope="col">商品代</th><th scope="col">1巻単価</th><th scope="col">100m単価</th></tr></thead><tbody><tr><th scope="row">100m（12巻×2袋）</th><td>2,400m</td><td>3,288円</td><td>137.00円</td><td>137.00円</td></tr><tr><th scope="row">120m（6巻×4袋）</th><td>2,880m</td><td>3,738円</td><td>155.75円</td><td>129.79円</td></tr></tbody></table></div><p>1巻単価だけでは100mが安く見えますが、100m換算では120mが7.21円安い計算です。例えば100m側の追加費用が0円、値引きも0円なら、120m側の追加送料が207円以下で120mが割安、208円から100mが割安です。どちらも送料・値引きがある場合は総額を入力し直してください。</p><p class="story-detail-link"><a href="../tools/unit-price.html?basis=100m">送料込み100m単価を計算する →</a><br>候補Aに2,400m、候補Bに2,880mと最新の注文金額を入力（ツール初期値は仮の例です）。</p></section>'
+            body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
+            share_url=os.getenv('URL','https://sho-support.github.io/ai-trend-blog').rstrip('/')+'/'+path.removesuffix('.html')+'?utm_source=x&utm_medium=social&utm_campaign=reader_share'
+            body+='<p><a class="text-link" data-story-share href="https://twitter.com/intent/tweet?'+e(urlencode({'text':'[PR] '+s['title'],'url':share_url}),quote=True)+'" target="_blank" rel="noopener noreferrer">この記事をXでシェア ↗</a> · <a href="./">商品紹介ブログ一覧</a></p>'
+            body+='<section><h2>確認した情報源</h2><ul>'+''.join('<li><a href="'+e(u,quote=True)+'" target="_blank" rel="noopener noreferrer">'+e(t)+'</a></li>' for t,u in s['sources'])+'</ul></section><section><h2>関連記事</h2><p><a href="sparkling-water-case-cost.html">炭酸水のまとめ買いも送料・消費日数から比較 →</a></p><p><a href="ucc-shokunin-drip-216-cup-cost.html">ドリップコーヒー36杯と216杯の購入量比較 →</a></p></section></article>'
+            write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=cover_item.get('image') if cover_item else None,config={'mode':'story','kind':'tissues','ids':list(TAIYO_IDS)},scripts=('catalog.js',),initial={'items':offers,'copies':copies},structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s['published'],'dateModified':s['updated'],'author':{'@type':'Organization','name':'モノより'}}]))
+            inventory.append(inventory_entry(path,s))
+            continue
+
         cover=story_photo(s,x,copies[x['id']],eager=True,large=True) if x else ''
         body='<article class="product-story"><p><a href="../">モノより</a> / 商品紹介ブログ</p><p class="eyebrow">SHOPPING JOURNAL · PR</p><h1>'+e(s['title'])+'</h1><p>'+e(s['intro'])+'</p><p class="small-text">'+e(s.get('published','2026-11-15'))+'公開／商品情報確認：'+e(s.get('checked','2026年11月14日'))+'。実食・実機使用レビューではありません。</p><div class="story-cover">'+cover+'</div>'
         if x and s['slug']=='hitotoe-cute-selection-for-12-people':
