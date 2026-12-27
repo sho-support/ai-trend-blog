@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-26T22:57:25.272000+00:00",
+  "checked_at": "2026-12-27T11:01:09.094975+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
   "window_days": 15,
-  "window_start": "2026-12-11T22:57:25.272000+00:00",
+  "window_start": "2026-12-12T11:01:09.094975+00:00",
   "complete": true,
   "receipt_reconciled": true,
   "known_receipt_count": 16,
   "effective_last_sent_at": "2026-12-25T23:03:33.767Z",
-  "effective_cooldown_active": true,
+  "effective_cooldown_active": false,
   "posted_today_jst": false,
-  "dispatch_blocked": true,
+  "dispatch_blocked": false,
   "last_sent_at": "2026-12-25T23:03:33.767Z",
-  "hours_since_last_sent": 23.898,
-  "cooldown_active": true,
+  "hours_since_last_sent": 35.96,
+  "cooldown_active": false,
   "posts": [
     {
       "id": "6b2ef6441190b2fe84c7a68b",
@@ -30,14 +30,6 @@
       "sent_at": "2026-12-23T23:01:36.440Z",
       "external_link": "https://x.com/2118159508677799936/status/2135873485326963110",
       "text": "[PR] 炭酸水、箱買いは飲み切る日数から。\nOZA SODA プレーン500ml。1人で2日に1本なら24本は48日分、48本は96日分。発送時に賞味期限60日以上との店の案内。届いた商品の期限も確認。\n楽天で味・送料を確認↓\nhttps://a.r10.to/hFnPJg\n日数・単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_consumption_photo_20261224",
-      "image_assets": 1
-    },
-    {
-      "id": "6b1c81ef6dc694db6416fd2e",
-      "status": "sent",
-      "sent_at": "2026-12-11T23:06:24.914Z",
-      "external_link": "https://x.com/2118159508677799936/status/2131526040983912621",
-      "text": "[PR] 朝のお茶を2人分、飲む分だけ。\nタイガー「わく子」PCM-N080は0.8L。フタを外して給水・手入れができ、左右の窓で水量を確認できます。\n※約60秒は140mL・水温/室温23℃の条件。満水の目安は約4分。\n楽天で色・価格を確認↓\nhttps://a.r10.to/h52DZH\n容量と注意点↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/tiger-wakuko-pcm-n080-morning-cups?utm_source=x&utm_medium=social&utm_campaign=tiger_wakuko_photo_20261212",
       "image_assets": 1
     }
   ]
