@@ -1,0 +1,1730 @@
+{
+  "date_jst": "2026-12-28",
+  "session": "morning",
+  "weekday": "月",
+  "purpose": "既存の定期feed・公開・配信履歴を点検し、生活用品の購入判断記事1本を公開。100m単価比較への往復導線を整える。",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_today": 1,
+    "x_sent_today": 0,
+    "pinterest_sent_today": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-27-evening.json",
+      "growth/ucc-drip-case-photo-launch-20261226-receipt.json",
+      "growth/taiyo-toilet-roll-length-research-20261226.json",
+      "growth/buffer-post-history.json",
+      "growth/buffer-connection-check.json"
+    ],
+    "receipt_preserved": true,
+    "old_main_template_used": false
+  },
+  "existing_feed": {
+    "run": 52135166509,
+    "job": 161210927533,
+    "conclusion": "success",
+    "commit": "006719139ff649da3563daf5a1b1e75be1cd6729",
+    "last_updated_jst": "2026-12-28 01:08:20",
+    "rows": 1167,
+    "expired_at_morning_check": 0,
+    "expiry_jst": "2026-12-29 00:08:20",
+    "exact_offers": {
+      "OZA_yen": 2550,
+      "UCC": null,
+      "Yokumoku": null,
+      "Taiyo_100m_24roll_yen": 3288,
+      "Taiyo_120m_24roll_yen": 3738
+    },
+    "note": "完全一致の欠落は売切れと断定しない。安全な非表示を維持。"
+  },
+  "scheduled_publication": {
+    "run": 52139873284,
+    "job": 161226065876,
+    "conclusion": "success",
+    "previous_pin": "cf51d9844e123f2bf5905303eb92de07c8769253",
+    "steps_passed": 29,
+    "previous_public_observation": {
+      "feed_http_status": 200,
+      "rows": 1167,
+      "expired_items": 0,
+      "top_and_oza_and_tool_http_status": 200,
+      "canonical": true,
+      "widths": [
+        320,
+        390,
+        1440
+      ],
+      "mobile_top_photos": "21/23",
+      "desktop_top_photos": "23/23",
+      "oza_photos": "2/2",
+      "ucc_exact_offer_present": false,
+      "ucc_safe_fallback": true
+    }
+  },
+  "article": {
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+    "slug": "taiyo-toilet-paper-100m-120m",
+    "title": "トイレットペーパー100mと120m、24巻ならどちらが割安？太洋紙業の長さ・単価比較",
+    "checked_jst": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://www.taiyo-paper.co.jp/products/item/%E3%82%BF%E3%82%A4%E3%83%A8%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0-12r100m/",
+        "verified": "100m、幅107mm、再生紙100%、芯ありシングル、エンボス・ミシン目あり、12×6はメーカーケース入数"
+      },
+      {
+        "url": "https://www.taiyo-paper.co.jp/products/item/s-6r120m/",
+        "verified": "120m、幅107mm、再生紙100%、芯ありシングル、エンボスあり・ミシン目なし、6×8はメーカーケース入数"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000867/",
+        "verified": "100m×24巻（12巻×2袋）、沖縄配送不可"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+        "verified": "120m×24巻（6巻×4袋）、沖縄配送不可"
+      },
+      {
+        "url": "https://review.rakuten.co.jp/item/1/394793_10000329/1.1/",
+        "verified": "2026-05-30包装ごみ・少し硬めの感想、2024-04-11長さ・シンプルな包装の感想。全件集計や実使用ではない。"
+      }
+    ],
+    "offers": [
+      {
+        "id": "rakuten-keyroom-hida-10000779",
+        "rolls": 24,
+        "meters_per_roll": 100,
+        "meters": 2400,
+        "api_price_yen": 3288,
+        "yen_per_roll": 137,
+        "yen_per_100m": 137,
+        "review_count": 0,
+        "approved_site_photo": true
+      },
+      {
+        "id": "rakuten-keyroom-hida-10000329",
+        "rolls": 24,
+        "meters_per_roll": 120,
+        "meters": 2880,
+        "api_price_yen": 3738,
+        "yen_per_roll": 155.75,
+        "yen_per_100m": 129.79,
+        "review_count": 17,
+        "review_average": 4.47,
+        "approved_site_photo": true
+      }
+    ],
+    "photo_rights": "サイト用のみ既存楽天API承認済み、SNS転載許諾は未確認・使用なし。",
+    "calculation": "商品代のみ、送料/値引き/ポイント除外、価格時点付き。差450円/480m、120mの100m単価約5.3%低い。A送料等0円ならB送料207円以下でB割安、208円からA割安。",
+    "caveats": "配送先、ホルダー径、外箱寸法未確認、置き場所、ミシン目、初回試す量、送料・実適用値引き、在庫・年末配送、将来ポイントの不使用。実使用を装わない。",
+    "links": [
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tissues",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?basis=100m",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+      "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost"
+    ],
+    "source_branch": "improve/taiyo-roll-length-20261228",
+    "previous_pin": "cf51d9844e123f2bf5905303eb92de07c8769253",
+    "new_pin": "af6244a92824a683d0b0de7d7a68c0273556df93",
+    "host_commit": "983891eb141773e169c59c4c4d0d866bbf95b9db",
+    "deployment": {
+      "run": 52185978470,
+      "job": 161374284910,
+      "conclusion": "success",
+      "steps": 31,
+      "all_success": true,
+      "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52185978470",
+      "initial_attempt": {
+        "run": 52185501786,
+        "job": 161372716972,
+        "host_commit": "f2e152ce30f6f719e83b3be8b7ab86ed997732a0",
+        "conclusion": "failure",
+        "failed_step": "Verify Taiyo roll comparison, current offers and calculator before publication",
+        "cause": "新規テスト用NODE_PATH設定の不足によりPlaywrightモジュール未検出。デプロイ前に停止し、旧公開サイトは維持。",
+        "fix": "既存の隔離済みPlaywright環境と同じNODE_PATHを事前・事後両方へ追加。テスト内容・固定refは維持。2回目31段階成功。"
+      }
+    },
+    "proof": [
+      {
+        "mode": "pre",
+        "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+        "expected_current_ids": [
+          "rakuten-keyroom-hida-10000779",
+          "rakuten-keyroom-hida-10000329"
+        ],
+        "results": [
+          {
+            "width": 320,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 360,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 375,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 390,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 414,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 600,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 768,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1024,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1280,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1440,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          }
+        ],
+        "links": [
+          "/products/",
+          "/products/stories/",
+          "/products/tissues.html"
+        ],
+        "expiry": {
+          "one_expired_hidden": true,
+          "both_expired_hidden": true,
+          "recovery": true
+        },
+        "real_merchant_click_performed": false,
+        "analytics_received_claimed": false
+      },
+      {
+        "mode": "public",
+        "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+        "expected_current_ids": [
+          "rakuten-keyroom-hida-10000779",
+          "rakuten-keyroom-hida-10000329"
+        ],
+        "results": [
+          {
+            "width": 320,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 390,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1440,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 5,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              137,
+              129.79
+            ],
+            "boundary": [
+              207,
+              208
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          }
+        ],
+        "links": [
+          "/products/",
+          "/products/stories/",
+          "/products/tissues"
+        ],
+        "expiry": null,
+        "real_merchant_click_performed": false,
+        "analytics_received_claimed": false
+      }
+    ],
+    "public_sitemap_http_200_and_url": true,
+    "public_indexation_verified": false,
+    "photographs_visual_inspection": "Chromium実描画・画像decode・naturalWidth・画面横幅・購入href照合を自動検査。保存した画面画像の目視検査までは未実施。",
+    "story_count": 9
+  },
+  "buffer": {
+    "read_only_run": 52184743125,
+    "job": 161370314513,
+    "checked_at": "2026-12-27T22:59:09.996289+00:00",
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 16,
+    "posted_today_jst": false,
+    "hours_since_last_sent": 47.927,
+    "dispatch_blocked": false,
+    "latest_post": {
+      "sent_at": "2026-12-25T23:03:33.767Z",
+      "status": "sent",
+      "external_link": "https://x.com/2118159508677799936/status/2136598753368776900",
+      "image_assets": 1
+    },
+    "sent": 0,
+    "reason": "月曜は記事編集日。追加送信なし。",
+    "pinterest": {
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "available": false,
+      "sent": 0,
+      "reason": "正しいアカウント・ボード未接続、再依頼しない。"
+    }
+  },
+  "measurement": {
+    "search_clicks": null,
+    "visits": null,
+    "site_merchant_clicks": null,
+    "monoyori_confirmed_reward_yen": null,
+    "reason": "本日は取得なし。昨日の楽天アカウント全体29→9クリック（12/13–19対12/20–26）、発生報酬0円・当サイト帰属不明の記録を引継ぐ。QAは集客に含めない。GSC Wizard課金・認証再依頼なし。"
+  },
+  "unresolved": [
+    "検索・訪問・販売店クリック・モノより単独確定報酬は未取得。",
+    "Pinterest接続0件。",
+    "Taiyo SNS写真の転載権利未確認。",
+    "UCC/ヨックモック完全一致商品がfeedにないので安全な代替カテゴリ導線を維持。",
+    "トップの観測写真読み込みは公開320/390/1440px各22/24。全写真の読み込み完了や目視検査は未確認（新規記事は各幅2/2）。"
+  ],
+  "next": "夕方も同日追加は1本まで。翌火曜日は公開済み未紹介記事の優先順位を照合し、最新Buffer履歴と24時間・1日1件・再紹介14日制限を満たす場合のみ、固有manifest、送信前attempt_started、receipt付きで画像権利を確認した比較図等と記事UTMを投稿する。Pinterestは接続確認まで送信しない。",
+  "reporting": "通常日につき週次まで通知しない。重大障害・認証切れ・費用判断のみ報告。",
+  "checked_jst": "2026-12-28 08:13 JST (公開観測)",
+  "public_current_observation": {
+    "checked_at": "2026-12-27T23:13:35.615Z",
+    "read_only": true,
+    "publication_success_claimed": false,
+    "qa_parameter": true,
+    "pages": [
+      {
+        "width": 320,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "title": "モノより｜家電・PC・食品をジャンルから探す",
+        "overflow": false,
+        "visible_categories": 18,
+        "visible_purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "visible_product_photos": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": false
+          },
+          {
+            "loaded": false
+          }
+        ],
+        "new_consumption_table": false,
+        "unit_article_links": []
+      },
+      {
+        "width": 320,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+        "overflow": false,
+        "visible_categories": 0,
+        "visible_purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "visible_product_photos": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          }
+        ],
+        "new_consumption_table": true,
+        "unit_article_links": []
+      },
+      {
+        "width": 320,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+        "overflow": false,
+        "visible_categories": 0,
+        "visible_purchase_links": [],
+        "visible_product_photos": [],
+        "new_consumption_table": false,
+        "unit_article_links": [
+          "/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "/products/stories/taiyo-toilet-paper-100m-120m",
+          "/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "/products/stories/sparkling-water-case-cost",
+          "/products/stories/yokumoku-delices-gift"
+        ],
+        "calculator": {
+          "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+          "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+          "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+          "zero_count": "両方の入力が揃うと単価を比較できます。",
+          "passed": true
+        }
+      },
+      {
+        "width": 390,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "title": "モノより｜家電・PC・食品をジャンルから探す",
+        "overflow": false,
+        "visible_categories": 18,
+        "visible_purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "visible_product_photos": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": false
+          },
+          {
+            "loaded": false
+          }
+        ],
+        "new_consumption_table": false,
+        "unit_article_links": []
+      },
+      {
+        "width": 390,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+        "overflow": false,
+        "visible_categories": 0,
+        "visible_purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "visible_product_photos": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          }
+        ],
+        "new_consumption_table": true,
+        "unit_article_links": []
+      },
+      {
+        "width": 390,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+        "overflow": false,
+        "visible_categories": 0,
+        "visible_purchase_links": [],
+        "visible_product_photos": [],
+        "new_consumption_table": false,
+        "unit_article_links": [
+          "/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "/products/stories/taiyo-toilet-paper-100m-120m",
+          "/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "/products/stories/sparkling-water-case-cost",
+          "/products/stories/yokumoku-delices-gift"
+        ],
+        "calculator": {
+          "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+          "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+          "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+          "zero_count": "両方の入力が揃うと単価を比較できます。",
+          "passed": true
+        }
+      },
+      {
+        "width": 1440,
+        "path": "/products/",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "title": "モノより｜家電・PC・食品をジャンルから探す",
+        "overflow": false,
+        "visible_categories": 18,
+        "visible_purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "visible_product_photos": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          },
+          {
+            "loaded": false
+          },
+          {
+            "loaded": false
+          }
+        ],
+        "new_consumption_table": false,
+        "unit_article_links": []
+      },
+      {
+        "width": 1440,
+        "path": "/products/stories/sparkling-water-case-cost",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+        "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+        "overflow": false,
+        "visible_categories": 0,
+        "visible_purchase_links": [
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          },
+          {
+            "id": "rakuten-lifedrinkcompany-10000022",
+            "host": "hb.afl.rakuten.co.jp",
+            "expired_initial_offer": false
+          }
+        ],
+        "visible_product_photos": [
+          {
+            "loaded": true
+          },
+          {
+            "loaded": true
+          }
+        ],
+        "new_consumption_table": true,
+        "unit_article_links": []
+      },
+      {
+        "width": 1440,
+        "path": "/products/tools/unit-price",
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+        "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+        "overflow": false,
+        "visible_categories": 0,
+        "visible_purchase_links": [],
+        "visible_product_photos": [],
+        "new_consumption_table": false,
+        "unit_article_links": [
+          "/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "/products/stories/taiyo-toilet-paper-100m-120m",
+          "/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "/products/stories/sparkling-water-case-cost",
+          "/products/stories/yokumoku-delices-gift"
+        ],
+        "calculator": {
+          "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+          "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+          "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+          "zero_count": "両方の入力が揃うと単価を比較できます。",
+          "passed": true
+        }
+      }
+    ],
+    "feed": {
+      "http_status": 200,
+      "updated_at": "2026-12-28T01:08:20.261689+09:00",
+      "items": 1167,
+      "expired_items": 0
+    }
+  },
+  "public_existing_calculator_proof": [
+    {
+      "mode": "pre",
+      "widths": [
+        {
+          "width": 320,
+          "http_status": 200,
+          "qa_tab_persists": true,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "preset_values": [
+            1547,
+            0,
+            0,
+            36,
+            7980,
+            0,
+            0,
+            216
+          ],
+          "unit_cost_yen": [
+            42.97,
+            36.94
+          ],
+          "shipping_break_even_yen": 1302,
+          "reversal": true,
+          "reset": true,
+          "article_return": true
+        },
+        {
+          "width": 390,
+          "http_status": 200,
+          "qa_tab_persists": true,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "preset_values": [
+            1547,
+            0,
+            0,
+            36,
+            7980,
+            0,
+            0,
+            216
+          ],
+          "unit_cost_yen": [
+            42.97,
+            36.94
+          ],
+          "shipping_break_even_yen": 1302,
+          "reversal": true,
+          "reset": true,
+          "article_return": true
+        },
+        {
+          "width": 1440,
+          "http_status": 200,
+          "qa_tab_persists": true,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "preset_values": [
+            1547,
+            0,
+            0,
+            36,
+            7980,
+            0,
+            0,
+            216
+          ],
+          "unit_cost_yen": [
+            42.97,
+            36.94
+          ],
+          "shipping_break_even_yen": 1302,
+          "reversal": true,
+          "reset": true,
+          "article_return": true
+        }
+      ],
+      "length_mode": [
+        {
+          "width": 320,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 360,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 375,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 390,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 414,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 600,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 768,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 1024,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 1280,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 1440,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        }
+      ],
+      "simulated_local_event": {
+        "tested": true,
+        "events": [
+          {
+            "placement": "story_lead",
+            "guide_slug": "sparkling-water-case-cost",
+            "destination_host": "hb.afl.rakuten.co.jp",
+            "item_id": "rakuten-lifedrinkcompany-10000022",
+            "has_full_url": false
+          },
+          {
+            "placement": "story_card",
+            "guide_slug": "sparkling-water-case-cost",
+            "destination_host": "hb.afl.rakuten.co.jp",
+            "item_id": "rakuten-lifedrinkcompany-10000022",
+            "has_full_url": false
+          }
+        ]
+      },
+      "analytics_received_claimed": false,
+      "real_merchant_click_performed": false
+    },
+    {
+      "mode": "public",
+      "widths": [
+        {
+          "width": 320,
+          "http_status": 200,
+          "qa_tab_persists": true,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "preset_values": [
+            1547,
+            0,
+            0,
+            36,
+            7980,
+            0,
+            0,
+            216
+          ],
+          "unit_cost_yen": [
+            42.97,
+            36.94
+          ],
+          "shipping_break_even_yen": 1302,
+          "reversal": true,
+          "reset": true,
+          "article_return": true
+        },
+        {
+          "width": 390,
+          "http_status": 200,
+          "qa_tab_persists": true,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "preset_values": [
+            1547,
+            0,
+            0,
+            36,
+            7980,
+            0,
+            0,
+            216
+          ],
+          "unit_cost_yen": [
+            42.97,
+            36.94
+          ],
+          "shipping_break_even_yen": 1302,
+          "reversal": true,
+          "reset": true,
+          "article_return": true
+        },
+        {
+          "width": 1440,
+          "http_status": 200,
+          "qa_tab_persists": true,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "preset_values": [
+            1547,
+            0,
+            0,
+            36,
+            7980,
+            0,
+            0,
+            216
+          ],
+          "unit_cost_yen": [
+            42.97,
+            36.94
+          ],
+          "shipping_break_even_yen": 1302,
+          "reversal": true,
+          "reset": true,
+          "article_return": true
+        }
+      ],
+      "length_mode": [
+        {
+          "width": 320,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 390,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        },
+        {
+          "width": 1440,
+          "http_status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+          "overflow": false,
+          "qa_tab_persists": true,
+          "generic_sample_yen_per_100m": [
+            125,
+            121.53
+          ],
+          "sample_tie_shipping": 100,
+          "sample_reversal": 101,
+          "dated_inputs_yen_per_100m": [
+            137,
+            129.79
+          ],
+          "dated_shipping_boundary": [
+            207,
+            208
+          ],
+          "invalid_zero": true,
+          "invalid_discount": true,
+          "reset": true,
+          "generic_return": true
+        }
+      ],
+      "simulated_local_event": null,
+      "analytics_received_claimed": false,
+      "real_merchant_click_performed": false
+    }
+  ],
+  "public_existing_ucc_proof": [
+    {
+      "mode": "pre",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+      "feed_item_live": false,
+      "widths": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 360,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 375,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 414,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 600,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 768,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1024,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1280,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        }
+      ],
+      "hub_link": true,
+      "calculator_link": true,
+      "calculator_coffee_values": true,
+      "calculator_reset": true,
+      "coffee_shelf_http": 200
+    },
+    {
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+      "feed_item_live": false,
+      "widths": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost",
+          "photo": false,
+          "exact_offer": false,
+          "unavailable": true,
+          "cards": 0,
+          "price_rows": 3,
+          "consumption_rows": 4,
+          "sources": 5,
+          "tool": true,
+          "related": true,
+          "overflow": false
+        }
+      ],
+      "hub_link": true,
+      "calculator_link": true,
+      "calculator_coffee_values": true,
+      "calculator_reset": true,
+      "coffee_shelf_http": 200
+    }
+  ]
+}
