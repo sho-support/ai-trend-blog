@@ -1,0 +1,753 @@
+{
+  "date_jst": "2026-12-27",
+  "session": "evening",
+  "weekday": "日",
+  "purpose": "日曜週次の正午後再集計・単価比較ツールの実質改善・公開後検証。朝の要約と重複通知しない。",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_today": 0,
+    "x_sent_today": 0,
+    "pinterest_sent_today": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-27-morning.json",
+      "growth/ucc-drip-case-photo-launch-20261226-receipt.json",
+      "growth/taiyo-toilet-roll-length-research-20261226.json"
+    ],
+    "receipt_preserved": true,
+    "old_main_template_used": false
+  },
+  "weekly_measurement": {
+    "source": "https://affiliate.rakuten.co.jp/report/monthly",
+    "method": "本人の既存認証済み月次レポートを正午後に再読込し日別行を集計。アカウント全体、当サイト単独ではない。自己確認・他媒体を分離できない。",
+    "previous": {
+      "period": "2026-12-13〜19",
+      "daily_clicks": [
+        0,
+        0,
+        0,
+        0,
+        26,
+        2,
+        1
+      ],
+      "clicks": 29,
+      "generated_sales_count": 0,
+      "generated_reward_yen": 0
+    },
+    "current": {
+      "period": "2026-12-20〜26",
+      "daily_clicks": [
+        2,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2
+      ],
+      "clicks": 9,
+      "generated_sales_count": 0,
+      "generated_reward_yen": 0
+    },
+    "difference_clicks": -20,
+    "change_percent": -68.96551724,
+    "partial_2026_12_27_clicks_excluded": 1,
+    "month_accountwide_clicks_at_observation": 66,
+    "confirmed_reward": {
+      "source": "https://affiliate.rakuten.co.jp/report/reward?reward_type=fixed&date=2026-01",
+      "observed": "2026-12-27 朝（夜再取得なし）",
+      "period": "2026年楽天市場・アカウント全体",
+      "confirmed_sales_yen": 0,
+      "confirmed_reward_yen": 0,
+      "monoyori_attribution": "不明"
+    },
+    "search_clicks": null,
+    "visits": null,
+    "site_merchant_clicks": null,
+    "monoyori_confirmed_reward_yen": null,
+    "unavailable_reason": "朝にGSC Wizard payment_required、直接GSC/GA4ログイン画面。夜は同じ課金・認証依頼を繰り返さず未取得を0としない。楽天全体の減少を本サイトの減少と断定しない。",
+    "weekly_morning_summary_already_sent": true
+  },
+  "existing_feed": {
+    "run": 52033172260,
+    "job": 160884248141,
+    "conclusion": "success",
+    "commit": "f625902086117ce7a32d60060b7b0dbb09509a59",
+    "last_updated_jst": "2026-12-27 09:43:14",
+    "rows": 1167,
+    "expired_at_evening_check": 0,
+    "expiry_jst": "2026-12-28 08:43:14",
+    "exact_offers": {
+      "OZA_yen": 2550,
+      "UCC": null,
+      "Yokumoku": null,
+      "Taiyo_100m_24roll_yen": 3288,
+      "Taiyo_120m_24roll_yen": 3738
+    },
+    "note": "欠落は売切れと断定しない。安全な非表示を維持。"
+  },
+  "scheduled_publication": {
+    "run": 52036034628,
+    "job": 160893580091,
+    "conclusion": "success",
+    "steps_passed": 29
+  },
+  "improvement": {
+    "goal": "巻数ではなく総延長でトイレットペーパー等を送料込み比較できるモード。新記事ではない。",
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?basis=100m",
+    "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+    "details": [
+      "標準計算から100mモードへ・標準に戻る導線。1本/1個・UCCプリセット維持。",
+      "総延長(m)を入力し送料・割引込みの100m当たり金額を表示。24×100=2400m、24×120=2880mの比較例。特定商品の販売価格ではないと明示、紙幅・種類・使い方も比較する。",
+      "仮の3000円/2400mと3500円/2880mは125.00対121.53円。B送料100円で同額・101円で逆転。",
+      "観測価格3288円/2400mと3738円/2880mは137.00対129.79円。A追加費用0のときB送料207円以下でB割安、208円でA割安。価格・物流条件の保証ではない。"
+    ],
+    "source_branch": "improve/unit-price-length-20261227",
+    "previous_pin": "01bf3732b053d976b5c50cc2c10a079614b51d8b",
+    "implementation_commit": "ed15eb47c727e329ca33eb51190ad6fe3984ae06",
+    "new_pin": "cf51d9844e123f2bf5905303eb92de07c8769253",
+    "host_commit": "ad5116c9037cd9cb186daa9f98690492d7ab58cc",
+    "deployment": {
+      "run": 52098799862,
+      "job": 161094609140,
+      "conclusion": "success",
+      "all_success": true,
+      "steps": 29,
+      "source": "https://github.com/sho-support/sho-support.github.io/actions/runs/52098799862"
+    },
+    "proof": [
+      {
+        "mode": "pre",
+        "widths": [
+          {
+            "width": 320,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 390,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 1440,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          }
+        ],
+        "length_mode": [
+          {
+            "width": 320,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 360,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 375,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 390,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 414,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 600,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 768,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 1024,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 1280,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 1440,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          }
+        ],
+        "simulated_local_event": {
+          "tested": true,
+          "events": [
+            {
+              "placement": "story_lead",
+              "guide_slug": "sparkling-water-case-cost",
+              "destination_host": "hb.afl.rakuten.co.jp",
+              "item_id": "rakuten-lifedrinkcompany-10000022",
+              "has_full_url": false
+            },
+            {
+              "placement": "story_card",
+              "guide_slug": "sparkling-water-case-cost",
+              "destination_host": "hb.afl.rakuten.co.jp",
+              "item_id": "rakuten-lifedrinkcompany-10000022",
+              "has_full_url": false
+            }
+          ]
+        },
+        "analytics_received_claimed": false,
+        "real_merchant_click_performed": false
+      },
+      {
+        "mode": "public",
+        "widths": [
+          {
+            "width": 320,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 390,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          },
+          {
+            "width": 1440,
+            "http_status": 200,
+            "qa_tab_persists": true,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "preset_values": [
+              1547,
+              0,
+              0,
+              36,
+              7980,
+              0,
+              0,
+              216
+            ],
+            "unit_cost_yen": [
+              42.97,
+              36.94
+            ],
+            "shipping_break_even_yen": 1302,
+            "reversal": true,
+            "reset": true,
+            "article_return": true
+          }
+        ],
+        "length_mode": [
+          {
+            "width": 320,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 390,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          },
+          {
+            "width": 1440,
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+            "overflow": false,
+            "qa_tab_persists": true,
+            "generic_sample_yen_per_100m": [
+              125,
+              121.53
+            ],
+            "sample_tie_shipping": 100,
+            "sample_reversal": 101,
+            "dated_inputs_yen_per_100m": [
+              137,
+              129.79
+            ],
+            "dated_shipping_boundary": [
+              207,
+              208
+            ],
+            "invalid_zero": true,
+            "invalid_discount": true,
+            "reset": true,
+            "generic_return": true
+          }
+        ],
+        "simulated_local_event": null,
+        "analytics_received_claimed": false,
+        "real_merchant_click_performed": false
+      }
+    ],
+    "read_only_live_observation": {
+      "observed_jst": "2026-12-27 20:06:25",
+      "feed": {
+        "http_status": 200,
+        "updated_at": "2026-12-27T09:43:14.208000+09:00",
+        "items": 1167,
+        "expired_items": 0
+      },
+      "all_pages_200_no_overflow": true,
+      "photo_observation": "商品トップ320/390幅21/23、1440幅23/23読込。モバイル2枚は観測時未読込、全画像正常と断定しない。OZA記事は各幅2/2写真と購入2リンク。",
+      "ucc": [
+        {
+          "mode": "pre",
+          "feed_item_live": false,
+          "widths": 10,
+          "all_http200": true,
+          "all_no_overflow": true,
+          "unavailable_safe_notice": true,
+          "calculator_link": true,
+          "coffee_shelf_http": 200
+        },
+        {
+          "mode": "public",
+          "feed_item_live": false,
+          "widths": 3,
+          "all_http200": true,
+          "all_no_overflow": true,
+          "unavailable_safe_notice": true,
+          "calculator_link": true,
+          "coffee_shelf_http": 200
+        }
+      ],
+      "caveat": "検証操作は実訪問・購入クリックに算入しない。サイトマップ通知は登録済みではなく、GAタグは受信確認ではない。"
+    }
+  },
+  "buffer": {
+    "workflow_run": 52098500559,
+    "job": 161093684777,
+    "check_commit": "85243d932218878184855a2ac227be03547f0687",
+    "checked_at": "2026-12-27T11:01:09.094975+00:00",
+    "complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 16,
+    "last_sent_at_jst": "2026-12-26 08:03:33",
+    "last_status": "sent",
+    "last_external_link": "https://x.com/monoyori_sale/status/2136598753368776900",
+    "image_assets": 1,
+    "hours_since_last_sent": 35.96,
+    "posted_today_jst": false,
+    "cooldown_active": false,
+    "send_performed": false,
+    "reason": "日曜、週次改善に集中。既存receipt維持。",
+    "pinterest": {
+      "checked_at": "2026-12-27T11:01:09.094742+00:00",
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pinterest_available": false,
+      "posted": false,
+      "same_connection_request_repeated": false
+    }
+  },
+  "next_candidate": {
+    "source_record": "growth/taiyo-toilet-roll-length-research-20261226.json",
+    "not_published": true,
+    "not_sent": true,
+    "primary_sources": [
+      {
+        "url": "https://www.taiyo-paper.co.jp/products/item/%E3%82%BF%E3%82%A4%E3%83%A8%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0-12r100m/",
+        "status_20261227": "今回webで再取得できず。12/26確認記録は保持し明日再確認。"
+      },
+      {
+        "url": "https://www.taiyo-paper.co.jp/products/item/s-6r120m/",
+        "status_20261227": "閲覧可。120m・107mm・シングル・芯あり・ミシン目なし・再生紙100%のメーカー仕様。"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000867/",
+        "status_20261227": "閲覧可、100m×24巻の販売単位。"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+        "status_20261227": "閲覧可、120m×24巻の販売単位。"
+      }
+    ],
+    "feed_exact_links_match": true,
+    "approved_site_photo_both": true,
+    "review_summary_on_feed": {
+      "100m": {
+        "count": 0
+      },
+      "120m": {
+        "count": 17,
+        "average": 4.47
+      }
+    },
+    "sns_image_rights_verified": false,
+    "plan": "12/28に一次情報、日付つき口コミ、価格・送料・写真、同一商品購入先と記事重複を再調査。100mモードへの導線を組み込み、品質条件が整えば新規1本のみ公開。記事数稼ぎ・架空口コミ・実使用・安売りの捏造禁止。次回配信は曜日と実際の履歴・公開・画像権利を再確認。"
+  },
+  "unresolved": [
+    "モノより固有の検索クリック・訪問・販売店外部クリック・確定報酬の実値",
+    "Pinterest未接続",
+    "UCC/ヨックモック完全一致offer欠落（売切れ未確認）",
+    "商品トップのモバイル写真2枚は観測時未読込",
+    "100mメーカー頁の夜の再取得失敗"
+  ],
+  "reporting": {
+    "notify": false,
+    "reason": "朝の週次要約送付済み。重大な新規障害・認証切れ・費用判断なし。実改善と再集計を保存。",
+    "confidence_percent": 95,
+    "confidence_scope": "取得・実行ログ・計算検証範囲。未測定指標の帰属は不明。"
+  }
+}
