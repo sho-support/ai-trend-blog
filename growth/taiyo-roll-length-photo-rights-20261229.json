@@ -1,0 +1,18 @@
+{
+  "checked_at_jst": "2026-12-29T08:03:00+09:00",
+  "scope": "X @monoyori_sale one campaign only, together with the exact same-product affiliate link",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "merchant_url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+  "merchant_id": 1394793,
+  "item_id": 10000329,
+  "link_builder_url": "https://affiliate.rakuten.co.jp/link/pc/item?type=item&me_id=1394793&item_id=10000329&l-id=af_header_cta_link",
+  "image_url": "https://image.rakuten.co.jp/keyroom-hida/cabinet/11466340/cre202612/imgrc0113624750.jpg?_ex=400x400",
+  "affiliate_url": "https://a.r10.to/hgvUNP",
+  "changes": "none; no crop, overlay, alteration; unchanged image",
+  "official_policy": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "verification": "既存の楽天アフィリエイトの商品リンク作成画面で対象商品を確認。『画像のみ』の2枚目を選択し、生成されたpcパラメータの画像URLをそのまま使用。『短縮URL』で当該商品URLの短縮を生成。価格ナビなし。写真1枚目の即日発送文言は避けた。公式SNSガイドでXへの楽天アフィリエイト作成素材の同一商品リンク併記・無加工利用を確認。API画像の転載権とは別。",
+  "short_url_expiry_display": "2036-12-28",
+  "photo_content": "白いS6R 120m包装、棚と植物、日本製・再生紙100%。価格・即日発送の文言なし。",
+  "used_api_photo": false,
+  "redirect_validation_pending": true
+}

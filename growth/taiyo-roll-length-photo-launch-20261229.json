@@ -1,0 +1,34 @@
+{
+  "campaign_id": "monoyori_taiyo_roll_length_photo_20261229",
+  "status": "ready_single_attempt",
+  "send_enabled": true,
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+  "merchant_url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://image.rakuten.co.jp/keyroom-hida/cabinet/11466340/cre202612/imgrc0113624750.jpg?_ex=400x400",
+  "image_alt_text": "太洋紙業 S6R 120m シングルの白い包装と棚の使用イメージ。楽天市場の当該商品リンク作成画面の写真。日本製・再生紙100%。",
+  "affiliate_url": "https://a.r10.to/hgvUNP",
+  "text": "[PR] 太洋紙業120mシングル24巻＝2,880m。100m×24巻より480m長い。12/29参考商品代3,738円（送料・値引き・ポイント除く）。ミシン目なし、保管場所も確認。\n楽天市場で価格・配送条件↓\nhttps://a.r10.to/hgvUNP\n100mとの単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m?utm_source=x&utm_medium=social&utm_campaign=taiyo_roll_length_photo_20261229",
+  "not_before": "2026-12-28T15:00:00+00:00",
+  "expires_at": "2026-12-29T15:00:00+00:00",
+  "rights_evidence": "growth/taiyo-roll-length-photo-rights-20261229.json",
+  "receipt_path": "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+  "source_checked_jst": "2026-12-29",
+  "primary_sources": [
+    "https://www.taiyo-paper.co.jp/products/item/s-6r120m/",
+    "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/"
+  ],
+  "sns_policy": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "weighted_length": 240,
+  "current_feed_price_yen": 3738,
+  "price_claim_in_post": true,
+  "prior_publication": "2026-12-28",
+  "previous_candidate": "growth/taiyo-roll-length-sns-candidate-20261229.json",
+  "checks_required": [
+    "同一商品の楽天公式リンク作成画面由来の写真、無加工、短縮URLとの同一商品確認。",
+    "最新feed・記事・単価計算・写真・購入導線・日付と実時刻・24時間/既投稿URL制限を検証。",
+    "attempt_startedをGitHub永続化後、一回のみ送信。未確定時は無条件再送禁止。"
+  ]
+}
