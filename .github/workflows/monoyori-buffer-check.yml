@@ -138,3 +138,4 @@ jobs:
 
 # 2026-12-27 Sunday evening actual-time history and channel reconciliation; read-only, no send.
 # Read-only recheck 2026-12-28 JST morning
+# Read-only actual-time history and Pinterest availability recheck 2026-12-28 JST evening; no send.
