@@ -1,0 +1,81 @@
+{
+  "campaign": "taiyo_roll_length_20261229",
+  "status": "prepared_only",
+  "send_enabled": false,
+  "prepared_jst": "2026-12-28",
+  "earliest_distribution_jst": "2026-12-29",
+  "channel": "X @monoyori_sale",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+  "utm_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m?utm_source=x&utm_medium=social&utm_campaign=taiyo_roll_length_20261229",
+  "text": "[PR] 太洋紙業のトイレットペーパー、同じ24巻でも100mは2,400m、120mは2,880m。12/28参考商品代の100m単価は137円と129.79円（送料・値引き・ポイント除く）。ミシン目・保管場所も確認。\n比較記事↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m?utm_source=x&utm_medium=social&utm_campaign=taiyo_roll_length_20261229",
+  "conservative_x_weighted_length": 210,
+  "asset": {
+    "path": "growth/social-assets/taiyo-roll-length-comparison-20261229.png",
+    "git_blob_sha": "9843601089891f791ee260c54be5ae3ac6a27959",
+    "width": 1200,
+    "height": 675,
+    "size_bytes": 34211,
+    "kind": "original product-specific comparison diagram",
+    "third_party_photos_used": false,
+    "is_product_photo": false,
+    "price_date": "2026-12-28",
+    "rights": "モノより用に自作した数値と図形のみの具体的比較図。商品写真ではない。サイト掲載許諾とSNS転載権利を混同しない。",
+    "preview_reviewed": [
+      1200,
+      600,
+      360
+    ],
+    "note": "360pxでも商品・価格・単価が読める。条件注記は本文にも記載。"
+  },
+  "data": {
+    "offer_ids": [
+      "rakuten-keyroom-hida-10000779",
+      "rakuten-keyroom-hida-10000329"
+    ],
+    "rolls": [
+      24,
+      24
+    ],
+    "meters_per_roll": [
+      100,
+      120
+    ],
+    "total_m": [
+      2400,
+      2880
+    ],
+    "reference_product_price_yen": [
+      3288,
+      3738
+    ],
+    "yen_per_100m": [
+      137,
+      129.79
+    ],
+    "excludes": [
+      "送料",
+      "値引き",
+      "ポイント"
+    ],
+    "verified_sources": [
+      "https://www.taiyo-paper.co.jp/products/item/s-6r120m/",
+      "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/"
+    ]
+  },
+  "photo_priority": {
+    "status": "unverified",
+    "attempt": "2026-12-28 楽天アフィリエイト既存ログイン経路閲覧、正確な販売ページURL入力まで。503が再発し素材生成・権利確認未完了。追加費用なし。",
+    "decision": "次回、同一商品写真の配信許諾と実在短縮リンクを確認できればそちらを優先。ユーザー承認済み比較図は具体的な商品選びに役立つ場合のみ代替として利用。"
+  },
+  "preconditions": [
+    "2026-12-29 JST 火曜以降の配信日",
+    "現行公開記事HTTP200・canonical・画像・購入導線・当日のfeed完全一致条件を再検証",
+    "最新の読み取り専用Buffer履歴・receiptと照合し、当日送信0、最終投稿から24時間以上、同一URLの14日制限を満たす",
+    "投稿内容と画像の金額／日付の整合性確認、最新取得価格と異なるときは日付を明記するか素材を更新",
+    "固有の送信用manifest、送信前attempt_startedの永続化、既存receipt保持、無条件再送禁止",
+    "status=sent, externalLink, imageを確認して初めて投稿済みと記録"
+  ],
+  "receipt_created": false,
+  "attempted_send": false,
+  "published_post": false
+}
