@@ -14,5 +14,13 @@
   "short_url_expiry_display": "2036-12-28",
   "photo_content": "白いS6R 120m包装、棚と植物、日本製・再生紙100%。価格・即日発送の文言なし。",
   "used_api_photo": false,
-  "redirect_validation_pending": true
+  "redirect_validation_pending": false,
+  "verification_result": {
+    "merchant_status": 200,
+    "merchant_destination": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+    "photo_status": 200,
+    "photo_type": "image/webp",
+    "proof_run": 52405088144,
+    "qa_merchant_navigation_not_traffic": true
+  }
 }

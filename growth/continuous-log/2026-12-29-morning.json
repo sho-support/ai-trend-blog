@@ -1,0 +1,309 @@
+{
+  "date_jst": "2026-12-29",
+  "session": "morning",
+  "weekday": "火",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "article_count_last_confirmed": 9,
+    "new_articles_this_run": 0,
+    "new_articles_today": 0,
+    "x_sent_this_run": 1,
+    "x_sent_today": 1,
+    "pinterest_sent_this_run": 0,
+    "pinterest_sent_today": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-28-evening.json",
+      "growth/taiyo-roll-length-sns-candidate-20261229.json",
+      "growth/ucc-drip-case-photo-launch-20261226-receipt.json",
+      "growth/buffer-post-history.json",
+      "growth/buffer-connection-check.json"
+    ],
+    "receipt_preserved": true,
+    "old_main_template_used": false
+  },
+  "feed": {
+    "run": 52374057923,
+    "job": 161997452159,
+    "conclusion": "success",
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52374057923",
+    "commit": "cf6f72159ce685f26bbaa4016b41f972f6363695",
+    "last_updated_jst": "2026-12-29T04:59:25.758417+09:00",
+    "rows": 1170,
+    "expiry_jst": "2026-12-30T03:59:25.758417+09:00",
+    "expired_at_check": 0,
+    "exact_offers": [
+      {
+        "id": "rakuten-keyroom-hida-10000779",
+        "reference_price_yen": 3288,
+        "review_count": 0,
+        "review_average": null
+      },
+      {
+        "id": "rakuten-keyroom-hida-10000329",
+        "reference_price_yen": 3738,
+        "review_count": 17,
+        "review_average": 4.47
+      },
+      {
+        "id": "rakuten-lifedrinkcompany-10000022",
+        "reference_price_yen": 2550
+      }
+    ],
+    "ucc_exact_offer_present": false,
+    "note": "UCC完全一致なし・安全非表示、売切れとは断定しない。"
+  },
+  "publication": {
+    "current_fixed_ref": "af6244a92824a683d0b0de7d7a68c0273556df93",
+    "host_commit": "983891eb141773e169c59c4c4d0d866bbf95b9db",
+    "workflow": "https://github.com/sho-support/sho-support.github.io/blob/main/.github/workflows/monoyori-live.yml",
+    "run": 52380282954,
+    "job": 162018762072,
+    "run_url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52380282954",
+    "conclusion": "success",
+    "steps_passed": 30,
+    "public_feed_http": 200,
+    "public_observation_jst": "2026-12-29T05:38:53+09:00",
+    "source_pin_unchanged": true,
+    "top_oza_tool_widths": [
+      320,
+      390,
+      1440
+    ],
+    "top_oza_tool_http": 200,
+    "canonical_verified": true,
+    "no_horizontal_overflow": true,
+    "top_observed_photos_loaded": "22/24 at each width; full image load unverified",
+    "oza_photos": 2,
+    "oza_purchase_links": 2,
+    "ucc_unavailable_safe": true,
+    "calculator": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?basis=100m",
+      "coffee_yen": [
+        42.97,
+        36.94
+      ],
+      "taiyo_yen_100m": [
+        137,
+        129.79
+      ],
+      "shipping_boundary_yen": [
+        207,
+        208
+      ],
+      "invalid_zero": true,
+      "invalid_discount": true,
+      "reset": true,
+      "article_return": true
+    },
+    "taiyo_public_qa": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+      "status": 200,
+      "passed": true,
+      "length_comparison_verified": true,
+      "current_offer_verified": true,
+      "variant_verified": true,
+      "photo_verified": true,
+      "checked_at": 1798499246.962,
+      "current_feed_price_yen": 3738,
+      "live_feed_updated_at": "2026-12-29T04:59:25.758417+09:00",
+      "live_feed_items": 1170,
+      "merchant_destination": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
+      "merchant_status": 200,
+      "photo_status": 200,
+      "photo_type": "image/webp",
+      "affiliate_redirect_checked": true,
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+      "expected_current_ids": [
+        "rakuten-keyroom-hida-10000779",
+        "rakuten-keyroom-hida-10000329"
+      ],
+      "results": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 5,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            137,
+            129.79
+          ],
+          "boundary": [
+            207,
+            208
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 5,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            137,
+            129.79
+          ],
+          "boundary": [
+            207,
+            208
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 5,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            137,
+            129.79
+          ],
+          "boundary": [
+            207,
+            208
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        }
+      ],
+      "links": [
+        "/products/",
+        "/products/stories/",
+        "/products/tissues"
+      ],
+      "expiry": null,
+      "qa_affiliate_navigation_performed": true,
+      "qa_not_traffic": true,
+      "analytics_received_claimed": false
+    },
+    "qa_screenshots_inspected_visually": false,
+    "analytics_received_claimed": false,
+    "search_indexing_claimed": false
+  },
+  "social": {
+    "precheck": {
+      "run": 52404157625,
+      "job": 162099864542,
+      "checked_at": "2026-12-28T23:00:33.357987+00:00",
+      "complete": true,
+      "receipt_reconciled": true,
+      "known_receipts": 16,
+      "prior_last_sent": "2026-12-25T23:03:33.767Z",
+      "hours_since": 71.95,
+      "posted_today": false,
+      "dispatch_blocked": false,
+      "article_not_previously_introduced": true,
+      "send_script_history_window_days": 30,
+      "send_script_checked": {
+        "checked_at": "2026-12-28T23:07:27.663328+00:00",
+        "channel_id": "6aec855be29c69a1716f545b",
+        "complete": true,
+        "receipt_reconciled": true,
+        "sent_count": 8,
+        "latest_sent_at": "2026-12-25T23:03:33.767Z",
+        "mutation_performed": false
+      }
+    },
+    "campaign": "growth/taiyo-roll-length-photo-launch-20261229.json",
+    "rights": "growth/taiyo-roll-length-photo-rights-20261229.json",
+    "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+    "affiliate_url": "https://a.r10.to/hgvUNP",
+    "utm_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m?utm_source=x&utm_medium=social&utm_campaign=taiyo_roll_length_photo_20261229",
+    "source_urls": [
+      "https://www.taiyo-paper.co.jp/products/item/s-6r120m/",
+      "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/"
+    ],
+    "sns_policy": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "actual_photo": true,
+    "comparison_graph_sent": false,
+    "weighted_length": 240,
+    "receipt": "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+    "receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8",
+    "claim_commit": "b4733dcb3e9594529d769c6cd9b28027160a046c",
+    "claim_before_mutation": true,
+    "claim_started_at": "2026-12-28T23:07:27.663328+00:00",
+    "send_run": 52405088144,
+    "send_job": 162102934313,
+    "send_run_url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52405088144",
+    "status": "sent",
+    "sent_at": "2026-12-28T23:07:31.504Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2137686914140352999",
+    "x_url": "https://x.com/monoyori_sale/status/2137686914140352999",
+    "image_mime": "image/jpeg",
+    "image_assets": 1,
+    "postcheck": {
+      "run": 52405379560,
+      "job": 162103901482,
+      "checked_at": "2026-12-28T23:08:14.967871+00:00",
+      "receipt_reconciled": true,
+      "complete": true,
+      "known_receipts": 17,
+      "posted_today_jst": true,
+      "dispatch_blocked": true,
+      "image_assets": 1,
+      "sent_at": "2026-12-28T23:07:31.504Z"
+    }
+  },
+  "pinterest": {
+    "connection_check": {
+      "checked_at": "2026-12-28T23:08:14.967657+00:00",
+      "method": "existing_buffer_api_read_only",
+      "product_x_identity_verified": true,
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pinterest_available": false,
+      "account_registration_history": "unknown",
+      "mutation_performed": false
+    },
+    "posted": false,
+    "repeat_connection_request": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "actual_site_visits": null,
+    "merchant_outbound_clicks": null,
+    "confirmed_revenue_yen": null,
+    "attribution": "未取得。ゼロではない。12/27の29→9クリック・確定0円は楽天アカウント全体、モノより単独へ帰属不可。今回の購入先リダイレクトQAは集客クリックに含めない。"
+  },
+  "unresolved": [
+    "Pinterest未接続、本人ボード確認なし。再依頼なし。",
+    "測定系のモノより帰属データ未取得。既知の有料/認証制約に新規費用をかけない。",
+    "トップ観測写真22/24、残り全画像の読込は未確認。"
+  ],
+  "next": [
+    "同日追加送信禁止（明日08:07:31 JSTまでは直近24時間制限）。夕方はfeed/公開/履歴のみ再点検。",
+    "次の編集日12/30は新規1本まで、一次情報2件以上の調査と既存記事重複確認。",
+    "次の配信日は未紹介記事を優先して、権利ある同一商品写真または固有比較図を使用。",
+    "週次に実測指標と帰属範囲を分離して比較。"
+  ]
+}

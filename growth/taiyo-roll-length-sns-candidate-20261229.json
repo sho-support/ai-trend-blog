@@ -1,6 +1,6 @@
 {
   "campaign": "taiyo_roll_length_20261229",
-  "status": "prepared_only",
+  "status": "superseded_by_authorized_product_photo",
   "send_enabled": false,
   "prepared_jst": "2026-12-28",
   "earliest_distribution_jst": "2026-12-29",
@@ -65,7 +65,8 @@
   "photo_priority": {
     "status": "unverified",
     "attempt": "2026-12-28 楽天アフィリエイト既存ログイン経路閲覧、正確な販売ページURL入力まで。503が再発し素材生成・権利確認未完了。追加費用なし。",
-    "decision": "次回、同一商品写真の配信許諾と実在短縮リンクを確認できればそちらを優先。ユーザー承認済み比較図は具体的な商品選びに役立つ場合のみ代替として利用。"
+    "decision": "次回、同一商品写真の配信許諾と実在短縮リンクを確認できればそちらを優先。ユーザー承認済み比較図は具体的な商品選びに役立つ場合のみ代替として利用。",
+    "resolution": "楽天アフィリエイト当該商品リンク作成画面の写真・同商品短縮リンクを確認し、無加工実商品写真の別campaignで配信済み。自作比較図は送信しない。"
   },
   "preconditions": [
     "2026-12-29 JST 火曜以降の配信日",
@@ -77,5 +78,11 @@
   ],
   "receipt_created": false,
   "attempted_send": false,
-  "published_post": false
+  "published_post": false,
+  "replacement_campaign": {
+    "manifest": "growth/taiyo-roll-length-photo-launch-20261229.json",
+    "receipt": "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+    "publication": "https://x.com/monoyori_sale/status/2137686914140352999",
+    "sent_at": "2026-12-28T23:07:31.504Z"
+  }
 }

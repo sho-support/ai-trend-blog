@@ -1,7 +1,7 @@
 {
   "campaign_id": "monoyori_taiyo_roll_length_photo_20261229",
-  "status": "ready_single_attempt",
-  "send_enabled": true,
+  "status": "published",
+  "send_enabled": false,
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
   "merchant_url": "https://item.rakuten.co.jp/keyroom-hida/keyroom-10000392/",
   "channel_id": "6aec855be29c69a1716f545b",
@@ -30,5 +30,21 @@
     "同一商品の楽天公式リンク作成画面由来の写真、無加工、短縮URLとの同一商品確認。",
     "最新feed・記事・単価計算・写真・購入導線・日付と実時刻・24時間/既投稿URL制限を検証。",
     "attempt_startedをGitHub永続化後、一回のみ送信。未確定時は無条件再送禁止。"
-  ]
+  ],
+  "receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8",
+  "actual_publication": {
+    "status": "sent",
+    "external_link": "https://twitter.com/monoyori_sale/status/2137686914140352999",
+    "x_url": "https://x.com/monoyori_sale/status/2137686914140352999",
+    "sent_at": "2026-12-28T23:07:31.504Z",
+    "sent_at_jst": "2026-12-29T08:07:31.504+09:00",
+    "image_mime": "image/jpeg",
+    "workflow_run": 52405088144,
+    "job_id": 162102934313,
+    "public_proof_verified": true,
+    "pre_mutation_claim": true,
+    "claim_commit": "b4733dcb3e9594529d769c6cd9b28027160a046c",
+    "post_reconciliation_run": 52405379560,
+    "post_reconciled": true
+  }
 }
