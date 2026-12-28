@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_taiyo_roll_length_photo_20261229",
-  "outcome": "attempt_started",
-  "started_at": "2026-12-28T23:07:27.663328+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b32ebb2b998d6803b06f79b",
+    "text": "[PR] 太洋紙業120mシングル24巻＝2,880m。100m×24巻より480m長い。12/29参考商品代3,738円（送料・値引き・ポイント除く）。ミシン目なし、保管場所も確認。\n楽天市場で価格・配送条件↓\nhttps://a.r10.to/hgvUNP\n100mとの単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m?utm_source=x&utm_medium=social&utm_campaign=taiyo_roll_length_photo_20261229",
+    "status": "sent",
+    "dueAt": "2026-12-28T23:07:30.551Z",
+    "sentAt": "2026-12-28T23:07:31.504Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2137686914140352999",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/jpeg"
+      }
+    ]
+  }
 }
