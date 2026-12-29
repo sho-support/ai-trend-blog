@@ -1,0 +1,70 @@
+'use strict';
+const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs');
+(async()=>{
+  const pub=process.argv.includes('--public'),origin='https://sho-monoyori-review.zodiac-suu.workers.dev',
+    base=pub?origin:'http://127.0.0.1:8783',ext=pub?'':'.html',slug='twinings-earl-grey-best-five-50-bags',article='/products/stories/'+slug;
+  const ids=['rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956'];
+  const stores=['https://item.rakuten.co.jp/rakutensokuhaimart/4901305126135/','https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/'];
+  const server=pub?null:spawn('python3',['-m','http.server','8783','--bind','127.0.0.1'],{cwd:'dist',stdio:'ignore'});
+  let browser;
+  const assert=(x,msg)=>{if(!x)throw Error(msg);};
+  try{
+    if(server){for(let i=0;i<40;i++){try{if((await fetch(base+'/products/')).ok)break;}catch{}await new Promise(r=>setTimeout(r,150));}}
+    const feed=pub?await (await fetch(origin+'/portal-assets/rakuten-feed.json?qa=1')).json():JSON.parse(fs.readFileSync('dist/portal-assets/rakuten-feed.json','utf8'));
+    const valid=ids.map(id=>feed.items.find(x=>x.id===id&&x.approved===true&&x.affiliate===true&&Date.parse(x.expires_at)>Date.now())).filter(Boolean);
+    for(const item of valid){assert(new URL(item.url).searchParams.get('pc')===stores[ids.indexOf(item.id)],'Offer destination mismatch '+item.id);assert(item.image?.startsWith('https://'),'Missing approved photo');}
+    browser=await chromium.launch();fs.mkdirSync('review-proof',{recursive:true});
+    const results=[];
+    for(const width of (pub?[320,390,1440]:[320,360,375,390,414,600,768,1024,1280,1440])){
+      const context=await browser.newContext({viewport:{width,height:1000}});
+      await context.route('https://www.googletagmanager.com/**',r=>r.abort());
+      await context.route('https://www.google-analytics.com/**',r=>r.abort());
+      await context.route('https://hb.afl.rakuten.co.jp/**',r=>r.abort());
+      const page=await context.newPage();const response=await page.goto(base+article+ext+'?qa=1');
+      await page.waitForLoadState('networkidle');
+      const v=await page.evaluate(()=>({text:document.querySelector('.product-story')?.innerText||'',canonical:document.querySelector('link[rel=canonical]')?.href,overflow:document.documentElement.scrollWidth>innerWidth,qa:window.MONOYORI_QA===true,ids:[...document.querySelectorAll('#catalog-grid [data-buy]')].map(a=>({id:a.dataset.buy,url:a.href,name:a.closest('.product-card').querySelector('h2').innerText})),rows:[...document.querySelectorAll('.tea-comparison tbody tr')].map(x=>x.innerText),sourceCount:document.querySelectorAll('.product-story a[href*="kataoka.com"],.product-story a[href*="fast-delivery-mart.rakuten.co.jp"],.product-story a[href*="review.rakuten.co.jp/item/1/421663_10028242"]').length,tool:!!document.querySelector('a[href*="preset=twinings-50"]'),related:!!document.querySelector('a[href="sparkling-water-case-cost.html"]')&&!!document.querySelector('a[href="ucc-shokunin-drip-216-cup-cost.html"]')}));
+      assert(response.status()===200&&v.canonical===origin+article&&v.qa&&!v.overflow,'Article HTTP/canonical/layout/QA '+width);
+      assert(v.ids.length===valid.length&&valid.every(x=>v.ids.some(y=>y.id===x.id&&y.url===x.url)),'Exact live cards '+width);
+      for(const x of v.ids){const img=page.locator('#catalog-grid .product-card').filter({has:page.locator('[data-buy="'+x.id+'"]')}).locator('img');await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert(await img.evaluate(el=>el.complete&&el.naturalWidth>0),'Photo load '+x.id);}
+      assert(v.rows.length===2&&v.rows[0].includes('1,546円')&&v.rows[0].includes('30.92円')&&v.rows[1].includes('1,621円')&&v.rows[1].includes('32.42円')&&v.text.includes('75円')&&v.text.includes('76円')&&v.text.includes('2026年6月22日')&&v.text.includes('2025年10月3日')&&v.text.includes('オレンジ')&&v.text.includes('10袋ずつ')&&v.sourceCount===4&&v.tool&&v.related,'Comparison article content '+width);
+      if([320,390,1440].includes(width))await page.screenshot({path:'review-proof/twinings-'+(pub?'public':'pre')+'-'+width+'.png',fullPage:true});
+      const toolLink=await page.locator('a[href*="preset=twinings-50"]').evaluate(a=>a.href);
+      const tr=await page.goto(toolLink);
+      assert(tr.status()===200&&await page.evaluate(()=>window.MONOYORI_QA===true),'Tool link and QA '+width);
+      assert(await page.locator('#a-count').inputValue()==='50'&&await page.locator('#b-count').inputValue()==='50','Tea quantity preset');
+      assert((await page.locator('#result-a').innerText()).includes('30.92')&&(await page.locator('#result-b').innerText()).includes('32.42'),'Tool comparison '+width);
+      await page.locator('#a-ship').fill('75');assert((await page.locator('#unit-verdict').innerText()).includes('同じ'),'75 boundary');
+      await page.locator('#a-ship').fill('76');assert((await page.locator('#unit-verdict').innerText()).includes('候補B'),'76 boundary');await page.locator('#a-count').fill('0');assert((await page.locator('#result-a').innerText()).includes('入力を確認'),'Invalid count');
+      await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForFunction(()=>document.getElementById('result-b').innerText.includes('32.42')&&document.getElementById('a-ship').value==='0'&&document.getElementById('a-count').value==='50');
+      assert(await page.locator('a[href="../stories/'+slug+'"]').count()===1,'Tool back link');
+      results.push({width,status:200,canonical:v.canonical,exact_live_cards:v.ids.length,photos_loaded:v.ids.length,rows:v.rows.length,sources:v.sourceCount,related:true,tool:true,unit_yen:[30.92,32.42],boundary:[75,76],reset:true,overflow:false,qa:true});
+      await context.close();
+    }
+    // Public index/category/top must link to the new article; verify sitemap, not indexation.
+    const ctx=await browser.newContext({viewport:{width:390,height:1000}});await ctx.route('https://www.googletagmanager.com/**',r=>r.abort());await ctx.route('https://www.google-analytics.com/**',r=>r.abort());
+    const p=await ctx.newPage(),links=[];
+    for(const path of ['/products/','/products/stories/','/products/tea'+ext]){
+      const response=await p.goto(base+path+'?qa=1');
+      assert(response.status()===200&&await p.locator('a[href$="'+slug+'.html"]').count()>0,'Entry link '+path);
+      links.push(path);
+    }
+    if(pub){const sitemap=await fetch(origin+'/sitemap.xml?qa=1');assert(sitemap.status===200&&(await sitemap.text()).includes(origin+article+'</loc>'),'Sitemap route missing');}
+    await ctx.close();
+    // Local simulated expiry of one set then both, using the real feed shape; no merchant navigation.
+    let expiry=null;
+    if(!pub&&valid.length===2){
+      const ctx=await browser.newContext({viewport:{width:390,height:1000}});let mode=1;
+      await ctx.route('https://www.googletagmanager.com/**',r=>r.abort());await ctx.route('https://www.google-analytics.com/**',r=>r.abort());
+      await ctx.route('**/portal-assets/rakuten-feed.json',r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({...feed,items:feed.items.map(x=>ids.slice(0,mode).includes(x.id)?{...x,expires_at:'2000-01-01T00:00:00Z'}:x)})}));
+      const p=await ctx.newPage();
+      for(mode of [1,2,0]){
+        await p.goto(base+article+ext+'?qa=1');await p.waitForLoadState('networkidle');
+        assert(await p.locator('#catalog-grid [data-buy]').count()===2-mode,'Expiry card count '+mode);
+        assert(await p.locator('.tea-comparison tbody tr').count()===2,'Expired article comparison remains');
+      }
+      expiry={one_expired_hidden:true,both_expired_hidden:true,recovery:true};await ctx.close();
+    }
+    const proof={mode:pub?'public':'pre',article:origin+article,expected_current_ids:valid.map(x=>x.id),results,links,expiry,real_merchant_click_performed:false,analytics_received_claimed:false};
+    fs.writeFileSync('review-proof/twinings-'+(pub?'public':'pre')+'.json',JSON.stringify(proof,null,2));console.log('MONOYORI_TWININGS_QA '+JSON.stringify(proof));
+  }finally{if(browser)await browser.close();if(server)server.kill();}
+})().catch(e=>{console.error(e.message);process.exit(1)});

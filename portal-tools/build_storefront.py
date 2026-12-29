@@ -163,9 +163,9 @@ def products():
     priority=['food','home','daily','appliances','mobile','beauty','gaming','bags']
     departments=sorted(DEPARTMENTS,key=lambda d:priority.index(d['key']) if d['key'] in priority else len(priority))
     body='<section class="shopping-start"><p class="eyebrow">MONOYORI / SHOP BY INTEREST</p><h1>気になるジャンルから、いい買い物へ。</h1><p>おやつ・手土産、暮らしの道具、毎日の便利グッズ。写真から探して、買う前の疑問を確かめよう。</p>'+search_form()+'</section><section id="departments"><div class="section-heading"><h2>今日は何を探しますか？</h2><span class="ad-label">PR</span></div>'+category_cards(departments,items=items,copies=copies)+'</section>'
-    body+='<p class="story-detail-link"><a href="tools/unit-price.html">送料込みで比べる：1本・1個あたりの単価計算ツール →</a></p>'
+    body=body.replace('<section id="departments">','<section class="shopping-start"><h2>買う前に比較する</h2><p><a class="text-link" href="stories/twinings-earl-grey-best-five-50-bags.html">紅茶50袋：定番と5種詰め合わせの単価比較 →</a></p><p><a class="text-link" href="tools/unit-price.html">送料込みの1本・1個単価を計算 →</a> · <a class="text-link" href="stories/">商品選びの比較ガイド一覧 →</a></p></section><section id="departments">')
     from product_stories import story_index
-    body+='<p><a class="text-link" href="stories/">商品紹介ブログ・比較ガイド一覧 →</a></p>'+story_index(items,copies)
+    body+=story_index(items,copies)
     picks=[x for ident in ('rakuten-yokumoku-10000435','rakuten-lifedrinkcompany-10000022') for x in items if x['id']==ident]
     if picks:
         feature='<section class="shopper-picks"><p class="eyebrow">PR / 食品と飲料</p><h2>配るお菓子と、毎日の飲み物</h2><p>現在掲載できる食品・飲料の写真と価格から、詳しい特徴や購入条件を確認できます。</p>'+cards(picks,copies)+'</section>'
@@ -190,6 +190,8 @@ def products():
             path='products/'+c['file']
             body='<div class="breadcrumbs"><a href="./">カテゴリー</a><span aria-hidden="true">/</span><a href="'+d['file']+'">'+d['name']+'</a><span aria-hidden="true">/</span><span>'+c['name']+'</span></div>'
             body+='<div class="page-heading"><h1>'+c['name']+'</h1><span class="ad-label">PR</span></div>'+category_links(c['key'],d['children'])+cards(rows,copies)
+            if c['key']=='tea':
+                body=body.replace('<div class="product-grid" id="catalog-grid">','<p class="story-detail-link"><a href="stories/twinings-earl-grey-best-five-50-bags.html">買う前に読む：アールグレイとベストファイブの50袋単価比較 →</a></p><div class="product-grid" id="catalog-grid">')
             if c['key']=='tissues':
                 body+='<p class="story-detail-link"><a href="stories/taiyo-toilet-paper-100m-120m.html">買う前に読む：トイレットペーパー100m・120m、24巻の長さと単価比較 →</a></p>'
             if c['key']=='tents':
@@ -220,8 +222,8 @@ def products():
         body+='<article id="product-detail" class="product-detail">'+detail(item,copy)+'</article>'
         if ident=='rakuten-anker-10001908':
             body+='<aside class="safety-note"><h2>購入前・使用前の確認</h2><p>A1257の一部製品にはメーカーの回収案内があります。対象かどうかはシリアル番号での確認が必要です。現在販売されている全製品が対象とは限りません。</p><a href="https://www.ankerjapan.com/pages/202506-support" target="_blank" rel="noopener noreferrer">Anker公式の回収対象確認へ →</a></aside>'
-        from product_stories import STORIES
-        story=next((x for x in STORIES if x['id']==ident),None)
+        from product_stories import STORIES, TEA_SLUG, TEA_IDS
+        story=next((x for x in STORIES if x['id']==ident or (x['slug']==TEA_SLUG and ident in TEA_IDS)),None)
         if story:body+='<p class="story-detail-link"><a href="../stories/'+story['slug']+'.html">商品紹介記事を読む：'+E(story['title'])+' →</a></p>'
         body+=buying_guide(ident,item)
         body+='<div class="back-to-category"><a href="../'+c['file']+'">'+c['name']+'をもっと見る →</a></div>'

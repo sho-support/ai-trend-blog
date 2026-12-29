@@ -142,6 +142,25 @@ STORIES.insert(0, dict(slug=TAIYO_SLUG, id=TAIYO_IDS[1], published='2026-12-28',
  ('120m×24巻の購入者投稿（2026年5月30日・2024年4月11日付、12月28日確認）','https://review.rakuten.co.jp/item/1/394793_10000329/1.1/')
  ]))
 
+# Two exact 50-bag products, verified against official product specifications and the live feed.
+TEA_SLUG = 'twinings-earl-grey-best-five-50-bags'
+TEA_IDS = ('rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956')
+STORIES.insert(0, dict(slug=TEA_SLUG, id=TEA_IDS[0], published='2026-12-30', updated='2026-12-30',
+ checked='2026年12月30日（メーカー、販売店2商品、アールグレイ購入者投稿、楽天公式API参考価格）',
+ title='トワイニング紅茶50袋、アールグレイとベストファイブはどっち？1袋単価と5種類の違い',
+ intro='同じ個包装50袋でも、いつもの味を選ぶか、5種類を飲み分けるかで選び方が変わります。商品代の差は75円（12月30日取得）。単価・消費日数・購入前の条件を比較します。',
+ sections=[
+ ('どちらが向く？同じ味50袋と5種類×10袋','ベルガモットの香りが好みで同じ紅茶を飲み続けたいならアールグレイ。2.1g×50袋、合計105gです。ベストファイブは合計103gで、アールグレイ、レディグレイ、ダージリン、プリンスオブウェールズ、イングリッシュブレックファストを10袋ずつ。気分で選びたい人や家族・職場で好みが分かれる場合に向きます。アールグレイしか飲まないならアソートの残り40袋も考えてください。'),
+ ('50袋を使う期間・置き場所','販売店の1袋はカップ1杯・熱湯140mLが目安。家庭で普段1日1袋なら50日分、2袋なら25日分、1週間に5袋なら10週間分です。購入量判断のための計算で、飲む回数を増やす提案ではありません。メーカーの外箱寸法は両方148×77×138mm、賞味期間は36か月。到着時に36か月残る保証ではありません。届いた期限を確認し、高温多湿を避けて保管します。'),
+ ('購入者の声：好みは分かれる','アールグレイ50袋の同一販売ページでは2026年6月22日付の投稿が飲みやすさを評価。一方、2025年10月3日付の投稿は味が弱く英国製との違いに不満を感じた旨を記載しています。2026年12月30日確認の一部の個人の感想です。12月30日取得の口コミ集計はアールグレイ8件・4.00、ベストファイブ18件・4.67。後者の口コミ本文は未確認なので、具体的な評価傾向や味の優劣は断定しません。'),
+ ('注文前の注意：原材料・送料・到着日','販売店の商品表示ではアールグレイの原材料は紅茶と香料。ベストファイブは紅茶、柑橘の果皮（オレンジ、レモン）、香料で、アレルギー物質はオレンジと記載されています。該当する方は現物表示や販売店を確認してください。個包装を開けたら早めに使いましょう。年末年始の到着日・送料・使えるクーポン・在庫は届け先を選んだ注文画面で確認。ポイントを支払額から自動で引きません。')],
+ sources=[
+ ('片岡物産：2製品の公式仕様（POS 4901305126135／4901305126142）','https://www.kataoka.com/foodservice/twinings/products.html'),
+ ('楽天24エクスプレス：アールグレイ50袋','https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135'),
+ ('楽天24エクスプレス：ベストファイブ50袋','https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/'),
+ ('楽天市場：アールグレイ50袋の購入者投稿（12月30日確認）','https://review.rakuten.co.jp/item/1/421663_10028242/1.1/')
+ ]))
+
 SHOPPER_SUMMARIES = {
  "ucc-shokunin-drip-216-cup-cost": ("同じブレンドを216杯。普段から飲む家庭のまとめ買い候補", "1杯7g、36杯×6個。カップごとに淹れられ、容量あたりの価格を比べやすい商品です。", "初めての味や消費がゆっくりな場合は36杯も比較。届く期限・送料・置き場所を確認。"),
  'tiger-wakuko-pcm-n080-morning-cups': ('朝の2杯を、使う分だけ。タイガー わく子0.8L', '外せるフタと広い口。給水と内側の手入れを重視する人の候補です。200mLなら容量上4杯分。', '写真はブロンドベージュ。色・送料・配送予定を購入先で確認してください。'),
@@ -172,6 +191,7 @@ def story_index(items,copies,prefix='stories/'):
     for s in STORIES:
         x=by_id.get(s['id'])
         if s['slug']==TAIYO_SLUG and not x: x=by_id.get(TAIYO_IDS[0])
+        if s['slug']==TEA_SLUG and not x: x=by_id.get(TEA_IDS[1])
         photo=story_photo(s,x,copies[x['id']]) if x else ''
         out.append('<a class="story-card" href="'+prefix+s['slug']+'.html">'+photo+'<h3>'+e(s['title'])+'</h3><p>'+e(s['intro'])+'</p><p>商品紹介記事を読む →</p></a>')
     return '<section class="story-index"><p class="eyebrow">SHOPPING JOURNAL</p><h2>写真から気になった、その先へ。</h2><p>商品の特徴と買う前の確認点を紹介します。</p><div class="story-grid">'+''.join(out)+'</div></section>'
@@ -183,6 +203,19 @@ def build_stories(items,copies,document,write):
     inventory.append(inventory_entry(hub,STORIES))
     for s in STORIES:
         x=by_id.get(s['id']);path='products/stories/'+s['slug']+'.html'
+        if s['slug']==TEA_SLUG:
+            offers=[by_id[i] for i in TEA_IDS if i in by_id]
+            cover_item=offers[0] if offers else None
+            body='<article class="product-story"><p><a href="../">モノより</a> / 商品紹介ブログ</p><p class="eyebrow">SHOPPING JOURNAL · PR</p><h1>'+e(s['title'])+'</h1><p>'+e(s['intro'])+'</p><p class="small-text">2026-12-30公開／商品情報確認：'+e(s['checked'])+'。実飲レビューではありません。</p>'
+            body+='<section class="tea-current-offers"><h2>いつもの香りか、5種類の詰め合わせか</h2><p>アールグレイ50袋は同じ味を楽しみたい人、ベストファイブは5種類を各10袋ずつ試したい人の候補です。販売店の写真・取得時の参考価格（PR）。掲載がない商品は販売情報未確認で、売り切れとは限りません。</p>'+cards(offers,copies).replace('href="items/','href="../items/')+'<p><a href="../tea.html">ほかの紅茶・お茶の掲載商品を見る →</a></p></section>'
+            body+='<section class="tea-comparison"><h2>1袋約31円と32円：商品代75円の差</h2><p>2026年12月30日取得の楽天公式API参考価格。各50袋・税込、送料・値引き・ポイントを含まない比較で、現在価格・全店舗の最安値を保証するものではありません。</p><div style="max-width:100%;overflow-x:auto"><table style="min-width:360px"><caption>商品代÷50袋</caption><thead><tr><th scope="col">商品</th><th scope="col">商品代</th><th scope="col">1袋単価</th></tr></thead><tbody><tr><th scope="row">アールグレイ</th><td>1,546円</td><td>30.92円</td></tr><tr><th scope="row">ベストファイブ</th><td>1,621円</td><td>32.42円</td></tr></tbody></table></div><p>5種類を楽しむための差額は75円（1袋1.50円）。ベストファイブの追加送料・値引きが0円の場合、アールグレイに75円の追加送料がかかると同額、76円ならベストファイブの方が安くなります。</p><p class="story-detail-link"><a href="../tools/unit-price.html?preset=twinings-50">この2商品の価格例で送料込みの1袋単価を計算する →</a></p></section>'
+            body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
+            share_url=os.getenv('URL','https://sho-support.github.io/ai-trend-blog').rstrip('/')+'/'+path.removesuffix('.html')+'?utm_source=x&utm_medium=social&utm_campaign=reader_share'
+            body+='<p><a class="text-link" data-story-share href="https://twitter.com/intent/tweet?'+e(urlencode({'text':'[PR] '+s['title'],'url':share_url}),quote=True)+'" target="_blank" rel="noopener noreferrer">この記事をXでシェア ↗</a> · <a href="./">商品紹介ブログ一覧</a></p>'
+            body+='<section><h2>確認した情報源</h2><ul>'+''.join('<li><a href="'+e(u,quote=True)+'" target="_blank" rel="noopener noreferrer">'+e(t)+'</a></li>' for t,u in s['sources'])+'</ul></section><section><h2>関連記事</h2><p><a href="ucc-shokunin-drip-216-cup-cost.html">ドリップコーヒー36杯・216杯の比較 →</a></p><p><a href="tiger-wakuko-pcm-n080-morning-cups.html">朝の2杯を沸かす電気ケトル選び →</a></p><p><a href="sparkling-water-case-cost.html">炭酸水の箱買い・単価と消費日数 →</a></p></section></article>'
+            write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=cover_item.get('image') if cover_item else None,config={'mode':'story','kind':'tea','ids':list(TEA_IDS)},scripts=('catalog.js',),initial={'items':offers,'copies':copies},structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s['published'],'dateModified':s['updated'],'author':{'@type':'Organization','name':'モノより'}}]))
+            inventory.append(inventory_entry(path,s))
+            continue
         if s['slug']==TAIYO_SLUG:
             # Both exact retail offers are independently filtered by the existing expiry guard.
             # At build time and after live feed refresh no unrelated products may replace them.
@@ -263,6 +296,8 @@ def build_stories(items,copies,document,write):
             body+='<p><a href="tfal-aprecia-lock-08l-how-to-choose.html">関連記事：アプレシア0.8Lと1.2Lの容量・重さを比べる →</a></p><p><a href="../electric-kettles.html">電気ケトルの写真と現在の販売情報を比較する →</a></p>'
         if s['slug']=='ucc-shokunin-drip-216-cup-cost':
             body+='<p><a href="../coffee.html">コーヒーの写真・現在の販売情報を見る →</a></p><p><a href="tiger-wakuko-pcm-n080-morning-cups.html">関連記事：朝の2杯を沸かす電気ケトルの選び方 →</a></p><p><a href="sparkling-water-case-cost.html">関連記事：炭酸水のまとめ買いも単価と消費日数で比較する →</a></p>'
+        if s['slug'] in ('ucc-shokunin-drip-216-cup-cost','tiger-wakuko-pcm-n080-morning-cups'):
+            body+='<p><a href="twinings-earl-grey-best-five-50-bags.html">関連記事：紅茶50袋、アールグレイと5種詰め合わせを単価で比較 →</a></p>'
         # A live product block supplies the exact seller link and the standard expiry guard.
         body+='<p><a href="../dumbbells.html">4商品の写真・口コミ・価格を比較する →</a></p>' if s['slug']=='adjustable-dumbbells-how-to-choose' else ''
         offer_items=([v for v in by_id.values() if v.get('kind')=='dumbbells'] if s['slug']=='adjustable-dumbbells-how-to-choose' else [x]) if x else []
