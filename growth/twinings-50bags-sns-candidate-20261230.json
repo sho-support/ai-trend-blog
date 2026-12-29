@@ -1,0 +1,46 @@
+{
+  "state": "prepared_not_sent",
+  "send_enabled": false,
+  "created_jst": "2026-12-30",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+  "candidate_utm_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags?utm_source=x&utm_medium=social&utm_campaign=twinings_50bags_20261231",
+  "image_path": "growth/social-assets/twinings-50bags-comparison-20261230.png",
+  "image_sha256": "4263785609f84c00b84857ece5f6763024f6d40466856dd1256965762486b098",
+  "image_dimensions": [
+    1200,
+    675
+  ],
+  "image_rights": "モノより用に自作した文字・比較図。第三者商品写真・ロゴ不使用。楽天API写真はSNS転用せず。",
+  "source_urls": [
+    "https://www.kataoka.com/foodservice/twinings/products.html",
+    "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135",
+    "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/"
+  ],
+  "reference_prices_yen": [
+    1546,
+    1621
+  ],
+  "unit_yen": [
+    30.92,
+    32.42
+  ],
+  "checked_jst": "2026-12-30",
+  "draft": "[PR] トワイニングの紅茶50袋、同じ味を毎日飲むか、5種×10袋を楽しむか。12/30参考商品代は1,546円と1,621円（送料・値引き・ポイント別）。1袋30.92円と32.42円。送料や飲み切る日数も比較。",
+  "verification": [
+    "PNG、1200×675、36,365 bytes、SHA256",
+    "文字枠描画時に画像境界内を確認",
+    "600px・360pxの縮小表示を目視、主要条件・単価が読める",
+    "最適化後600px表示を目視",
+    "同袋数、単価と差額の計算一致",
+    "参考日・税込・送料/値引き/ポイント別",
+    "PR表記あり",
+    "第三者写真なし"
+  ],
+  "required_before_send": [
+    "配信日の公開・写真・価格・購入導線を確認し現価格と条件が違えば図を更新",
+    "許諾済み実商品写真を優先する場合は当該リンクと画像許諾を照合",
+    "履歴再照合、同日1件・直近24h・再紹介14日制限",
+    "専用送信manifestと永続attempt_started receipt作成。既存receiptを削除しない",
+    "status=sent/externalLink/image確認後に成功扱い。"
+  ]
+}
