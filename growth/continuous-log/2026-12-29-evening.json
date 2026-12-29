@@ -1,0 +1,228 @@
+{
+  "date_jst": "2026-12-29",
+  "weekday": "火",
+  "session": "evening",
+  "recorded_at_jst": "2026-12-29T20:07:03+09:00",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "article_count": 9,
+    "new_articles_this_run": 0,
+    "new_articles_today": 0,
+    "x_sent_this_run": 0,
+    "x_sent_today": 1,
+    "pinterest_sent_this_run": 0,
+    "pinterest_sent_today": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-29-morning.json",
+      "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+      "growth/buffer-post-history.json",
+      "growth/buffer-connection-check.json"
+    ],
+    "receipt_preserved": true,
+    "old_main_template_used": false
+  },
+  "feed": {
+    "run": 52442888058,
+    "job": 162230050412,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52442888058",
+    "conclusion": "success",
+    "commit": "71372551e5de7840775d4de26135f2720e6fdeb2",
+    "updated_at": "2026-12-29T12:41:35.440476+09:00",
+    "rows": 1167,
+    "expiry_jst": "2026-12-30T11:41:35.440476+09:00",
+    "expired_at_public_qa": 0,
+    "taiyo_100m": {
+      "price_yen": 3288,
+      "review_count": 0
+    },
+    "taiyo_120m": {
+      "price_yen": 3738,
+      "review_count": 17,
+      "review_average": 4.47
+    },
+    "oza": {
+      "price_yen": 2550,
+      "review_count": 18877,
+      "review_average": 4.65
+    },
+    "ucc_exact_offer_present": false,
+    "note": "UCC完全一致不掲載時の安全表示、売切れとは断定しない。"
+  },
+  "publication": {
+    "workflow": "https://github.com/sho-support/sho-support.github.io/blob/main/.github/workflows/monoyori-live.yml",
+    "current_fixed_ref": "af6244a92824a683d0b0de7d7a68c0273556df93",
+    "host_commit": "983891eb141773e169c59c4c4d0d866bbf95b9db",
+    "source_pin_unchanged": true,
+    "run": 52446115872,
+    "job": 162240632444,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52446115872",
+    "conclusion": "success",
+    "steps_passed": 31,
+    "public_observation_jst": "2026-12-29T13:10:14.896+09:00",
+    "public_feed_http": 200,
+    "widths": [
+      320,
+      390,
+      1440
+    ],
+    "taiyo": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m",
+      "http": 200,
+      "canonical": true,
+      "photos": 2,
+      "purchase_cards": 2,
+      "sources": 5,
+      "related": true,
+      "tool": true,
+      "unit_yen_per_100m": [
+        137,
+        129.79
+      ],
+      "shipping_boundary_yen": [
+        207,
+        208
+      ],
+      "reset": true,
+      "overflow": false
+    },
+    "oza": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+      "http": 200,
+      "canonical": true,
+      "photos": 2,
+      "purchase_links": 2,
+      "overflow": false
+    },
+    "ucc": {
+      "safe_fallback_when_no_exact_offer": true,
+      "no_substitute_photo_or_buy_card": true,
+      "related_and_tool_links": true
+    },
+    "standard_calculator": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+      "coffee_yen": [
+        42.97,
+        36.94
+      ],
+      "coffee_break_even_yen": 1302,
+      "generic_100m_yen": [
+        125,
+        121.53
+      ],
+      "generic_shipping_boundary_yen": [
+        100,
+        101
+      ],
+      "invalid_zero": true,
+      "invalid_discount": true,
+      "reset": true,
+      "article_return": true
+    },
+    "browser_evening": {
+      "stories_9_unique": true,
+      "tea_duplicate": false,
+      "top_canonical": true,
+      "top_overflow": false,
+      "all_main_images_loaded_after_scroll": "29/29",
+      "initial_lazy_images_not_complete": 10,
+      "note": "現行PCブラウザで遅延読み込みを確認し、29枚すべて実ロード。CIの幅別22/24観測は別の検査集合。全幅で全画像29枚の再ロードを主張しない。",
+      "calculator_inputs": {
+        "a": 1546,
+        "b": 1621,
+        "n": 50,
+        "result": [
+          30.92,
+          32.42
+        ],
+        "a_shipping_75": [
+          32.42,
+          32.42
+        ],
+        "a_shipping_76": [
+          32.44,
+          32.42
+        ],
+        "reset_performed": true
+      }
+    },
+    "search_index_claimed": false,
+    "analytics_received_claimed": false,
+    "qa_not_traffic": true
+  },
+  "social": {
+    "read_only_run": 52506759801,
+    "job": 162442178726,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52506759801",
+    "checked_at": "2026-12-29T11:03:32.238512+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "known_receipts": 17,
+    "last_sent_at": "2026-12-28T23:07:31.504Z",
+    "hours_since_last_sent": 11.934,
+    "cooldown_active": true,
+    "posted_today_jst": true,
+    "dispatch_blocked": true,
+    "latest_post_status": "sent",
+    "latest_post_image_assets": 1,
+    "latest_post_url": "https://x.com/monoyori_sale/status/2137686914140352999",
+    "receipt": "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+    "receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8",
+    "action": "朝1件配信済み。同日1件及び直近24時間制限により追加送信なし。再送なし。"
+  },
+  "pinterest": {
+    "connection_check": {
+      "checked_at": "2026-12-29T11:03:32.238306+00:00",
+      "method": "existing_buffer_api_read_only",
+      "product_x_identity_verified": true,
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pinterest_available": false,
+      "account_registration_history": "unknown",
+      "mutation_performed": false
+    },
+    "posted": false,
+    "repeat_connection_request": false
+  },
+  "editorial_research": {
+    "path": "growth/twinings-tea-50-bag-research-20261229.json",
+    "source_urls": [
+      "https://www.kataoka.com/foodservice/twinings/products.html",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/",
+      "https://review.rakuten.co.jp/item/1/421663_10028242/1.1/",
+      "https://review.rakuten.co.jp/item/1/421663_10019956/1.1/"
+    ],
+    "candidate_title": "トワイニング紅茶50袋、アールグレイだけとベストファイブどっち？1袋単価・使い切る日数で比較",
+    "published": false,
+    "next_date": "2026-12-30",
+    "decision": "一次情報2種以上と完全一致feedを照合し、実サイト計算も確認。次回新規の事前調査のみ。火曜に新規公開なし。"
+  },
+  "metrics": {
+    "search_clicks": null,
+    "actual_site_visits": null,
+    "merchant_outbound_clicks": null,
+    "confirmed_revenue_yen": null,
+    "note": "本日この実行では未取得。0でない。QAを集客実績に含めない。12/27の実測範囲は前ログを参照。"
+  },
+  "unresolved": [
+    "Pinterest未接続、本人ボード確認なし、再依頼なし。",
+    "集客・モノより単独確定報酬は未取得（既知認証/有料制約への新規支出なし）。",
+    "新規候補のアールグレイ直接購入URLのHTTPは未確認、ベストファイブレビュー本文未取得。次回再検証。"
+  ],
+  "next": [
+    "12/30は1記事まで、メーカー・販売店情報と価格要再検証、写真権利、現行固定refの差分、公開前後QAを実行。",
+    "次配信日12/31は未紹介記事優先、履歴・1日1件/24h/14d・一回receipt、許諾済み写真または独自図。",
+    "週次は実測の検索クリック、訪問、販売店クリック、確定報酬を帰属範囲別に比較。"
+  ],
+  "notification": "通常日・通知不要"
+}

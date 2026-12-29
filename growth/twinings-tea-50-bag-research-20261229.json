@@ -1,0 +1,136 @@
+{
+  "research_date_jst": "2026-12-29",
+  "checked_at_jst": "2026-12-29T20:07:03+09:00",
+  "status": "research_ready_revalidate_before_publication",
+  "published": false,
+  "planned_editorial_date_jst": "2026-12-30",
+  "candidate_title": "トワイニング紅茶50袋、アールグレイだけとベストファイブどっち？1袋単価・使い切る日数で比較",
+  "proposed_slug": "twinings-earl-grey-best-five-50-bags",
+  "angle": "毎日同じ香りを楽しみたいか、5種類を飲み分けたいか。送料等込みで1袋の負担と50袋を使い切る日数を判断。既存9記事一覧に同じテーマなし。実食・実機使用・味の断定なし。",
+  "source_checks": [
+    {
+      "role": "メーカー（片岡物産、2つの同一品番の一次情報）",
+      "url": "https://www.kataoka.com/foodservice/twinings/products.html",
+      "facts": [
+        "アールグレイ POS 4901305126135、105g・2.1g×50袋、ベルガモットの香り。",
+        "ザ・ベストファイブ POS 4901305126142、103g・50袋（5種類×10袋）。アールグレイ、レディグレイ、ダージリン、プリンス オブ ウェールズ、イングリッシュ ブレックファスト。",
+        "双方個包装、外箱148×77×138mm、メーカー記載賞味期間36か月。到着時残存期間ではない。"
+      ]
+    },
+    {
+      "role": "販売店（楽天即配マート）アールグレイ50袋の一次情報",
+      "url": "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135",
+      "facts": [
+        "50袋、原材料紅茶・香料。商品仕様を確認。",
+        "検索のキャッシュは古いので価格は本日のフィード参照値とし、販売価格・在庫・送料は購入時確認。"
+      ],
+      "canonical_item": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126135/",
+      "direct_item_http_verified": false
+    },
+    {
+      "role": "販売店（楽天即配マート）ザ・ベストファイブ50袋の一次情報",
+      "url": "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/",
+      "canonical_item": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
+      "facts": [
+        "50袋、5種類。原材料に紅茶・オレンジ果皮・レモン果皮・香料、アレルギー物質表示オレンジ。",
+        "1袋140mL、種類別に抽出時間1～2分の案内。高温多湿を避ける。現物表示を優先。"
+      ],
+      "direct_item_redirect_observed": true
+    },
+    {
+      "role": "購入者レビュー（アールグレイ、出典と商品番号一致）",
+      "url": "https://review.rakuten.co.jp/item/1/421663_10028242/1.1/",
+      "checked_date_jst": "2026-12-29",
+      "paraphrased_examples": [
+        {
+          "date": "2026-06-22",
+          "summary": "飲みやすさ・味を評価する投稿。"
+        },
+        {
+          "date": "2025-11-14",
+          "summary": "味が安定しリピートするという投稿。"
+        },
+        {
+          "date": "2025-10-03",
+          "summary": "味が薄めと感じ、英国の品と違うという低評価投稿。"
+        },
+        {
+          "date": "2026-03-22",
+          "summary": "味への期待と違ったという投稿。"
+        }
+      ],
+      "warning": "個人の感想であり全体を代表しない。レビュー本文を転載しない。"
+    },
+    {
+      "role": "購入者レビュー（ベストファイブ）",
+      "url": "https://review.rakuten.co.jp/item/1/421663_10019956/1.1/",
+      "checked_date_jst": "2026-12-29",
+      "verified_review_text": false,
+      "warning": "本文の取得不可。フィードの件数・平均のみ、具体的な感想は書かない。"
+    }
+  ],
+  "feed_snapshot": {
+    "updated_at": "2026-12-29T12:41:35.440476+09:00",
+    "source_commit": "71372551e5de7840775d4de26135f2720e6fdeb2",
+    "run_url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52442888058",
+    "offers": [
+      {
+        "id": "rakuten-rakutensokuhaimart-10028242",
+        "title": "トワイニング ティーバッグ アールグレイ 2.1g*50袋入 紅茶",
+        "price_yen": 1546,
+        "review_count": 8,
+        "review_average": 4,
+        "approved": true,
+        "verified": "2026-12-29",
+        "affiliate": true,
+        "image_present": true,
+        "expires_at": "2026-12-30T11:41:35.440476+09:00"
+      },
+      {
+        "id": "rakuten-rakutensokuhaimart-10019956",
+        "title": "トワイニング ティーバッグ ザ・ベストファイブ 50袋入 紅茶",
+        "price_yen": 1621,
+        "review_count": 18,
+        "review_average": 4.67,
+        "approved": true,
+        "verified": "2026-12-29",
+        "affiliate": true,
+        "image_present": true,
+        "expires_at": "2026-12-30T11:41:35.440476+09:00"
+      }
+    ],
+    "note": "商品代の参考値。送料・値引き・ポイント除外。翌日に再取得し、現行価格や在庫と断定しない。掲載の写真は既存許諾済みfeed経路のみ。SNSへの転載許諾は未確認。"
+  },
+  "comparison": {
+    "same_quantity_bags": 50,
+    "reference_price_yen": {
+      "earl_grey": 1546,
+      "best_five": 1621
+    },
+    "per_bag_yen": {
+      "earl_grey": 30.92,
+      "best_five": 32.42
+    },
+    "difference_yen_per_bag": 1.5,
+    "difference_yen_total": 75,
+    "shipping_boundary": "Aの送料等込みの追加負担がBより75円多ければ同額、76円多ければBが0.02円/袋安い。各注文条件は別に確認。",
+    "consumption_days": {
+      "one_bag_per_day": 50,
+      "two_bags_per_day": 25
+    },
+    "decision": "5種類全て飲む場合のみ50袋の単価比較が妥当。アールグレイだけ好みならアソートに含まれる同味は10袋。実食評価やセール断定はしない。",
+    "calculator_observed": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+      "equal_shipping_yen": 75,
+      "reversal_shipping_yen": 76,
+      "result_confirmed": true
+    }
+  },
+  "prepublication_checklist": [
+    "翌朝定期feedと固定ref・当日新規済みか・公開一覧の重複を確認。",
+    "品番、メーカー・販売店2件以上の一次情報、各商品ページ、購入リンク、写真・許諾と掲載可否を再検証。価格・口コミ取得日を更新し、B本文未取得なら感想は書かない。",
+    "単価、送料差、使い切り日数、オレンジ表示、賞味期間と残存賞味期限の違い、関連記事（UCC、飲料単価）及び比較ツール往復導線。",
+    "現在の固定refを起点に限定差分で公開前QA、公開後HTTP200・canonical・購入導線・写真・320/390/1440px・計算チェック。火曜は公開しない。",
+    "SNSは配信曜日に履歴・receipt・本人アカウントと画像権利を確認後のみ。"
+  ]
+}
