@@ -143,3 +143,5 @@ jobs:
 # 2026-12-29 JST morning read-only pre-distribution reconciliation.
 
 # 2026-12-29 JST post-Taiyo delivery read-only receipt reconciliation; no send.
+
+# 2026-12-29 JST evening actual-time read-only history and Pinterest reconciliation; no send.
