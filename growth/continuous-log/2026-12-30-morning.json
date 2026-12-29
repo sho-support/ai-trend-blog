@@ -2,12 +2,12 @@
   "date_jst": "2026-12-30",
   "weekday": "水",
   "session": "morning",
-  "state": "publication_running",
+  "state": "published_verified",
   "scope": {
     "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
     "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
     "new_articles_attempted_today": 1,
-    "new_articles_public_confirmed_today": 0,
+    "new_articles_public_confirmed_today": 1,
     "x_sent_this_run": 0,
     "pinterest_sent_this_run": 0,
     "new_cost_yen": 0,
@@ -104,15 +104,347 @@
     "source_branch": "improve/twinings-purchase-intent-20261230",
     "source_commit": "fba7a850d48a9e0f4ece8fae06aac416c7d874d9",
     "diff_files": 4,
-    "python_and_js_syntax_check": "passed"
+    "python_and_js_syntax_check": "passed",
+    "source_story_count": 10
   },
   "publication": {
     "host_commit": "adb2254f5988b75ec18bd08cbaf0be16812f3380",
     "run": 52632711008,
     "job": 162874820855,
     "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52632711008",
-    "conclusion": "pending",
-    "public_confirmed": false
+    "conclusion": "success",
+    "public_confirmed": true,
+    "total_workflow_steps": 33,
+    "success_steps": 33,
+    "pre_qa": {
+      "mode": "pre",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+      "expected_current_ids": [
+        "rakuten-rakutensokuhaimart-10028242",
+        "rakuten-rakutensokuhaimart-10019956"
+      ],
+      "results": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 360,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 375,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 414,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 600,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 768,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 1024,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 1280,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        }
+      ],
+      "links": [
+        "/products/",
+        "/products/stories/",
+        "/products/tea.html"
+      ],
+      "expiry": {
+        "one_expired_hidden": true,
+        "both_expired_hidden": true,
+        "recovery": true
+      },
+      "real_merchant_click_performed": false,
+      "analytics_received_claimed": false
+    },
+    "public_qa": {
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+      "expected_current_ids": [
+        "rakuten-rakutensokuhaimart-10028242",
+        "rakuten-rakutensokuhaimart-10019956"
+      ],
+      "results": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        }
+      ],
+      "links": [
+        "/products/",
+        "/products/stories/",
+        "/products/tea"
+      ],
+      "expiry": null,
+      "real_merchant_click_performed": false,
+      "analytics_received_claimed": false
+    },
+    "sitemap_notice": "workflow step success; not search indexing",
+    "existing_calculator": "public QA passed (300円送料変更・0個数、UCC/Taiyo preserved)",
+    "site_overview": "320/390/1440px HTTP200 canonical overflowなし。トップの一部遅延画像は観測時未読込、新記事2写真は全幅で読込。"
   },
   "social": {
     "read_only_run": 52632783749,
@@ -162,7 +494,16 @@
       ]
     },
     "receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8",
-    "action": "水曜日のため送信0。08:01照合時は23.906時間、制限内。夕方以降も水曜日は配信曜日でない。翌配信日改めて実時刻と履歴を確認。"
+    "action": "水曜日のため送信0。08:01照合時は23.906時間、制限内。夕方以降も水曜日は配信曜日でない。翌配信日改めて実時刻と履歴を確認。",
+    "next_candidate": {
+      "state": "prepared_not_sent",
+      "manifest": "growth/twinings-50bags-sns-candidate-20261230.json",
+      "image": "growth/social-assets/twinings-50bags-comparison-20261230.png",
+      "commit": "560bceb6fd5b844d8a4dd634bbcf60f4a6baf03f",
+      "image_blob": "490fd74757acfa2d26b07259aad1dcd5de9269e2",
+      "github_byte_match": true,
+      "photo_rights_note": "第三者写真なし自作文字・数値比較図、候補のみ。送信前に価格・条件と権利、履歴の再照合が必須。"
+    }
   },
   "pinterest": {
     "connection_check": {
@@ -186,15 +527,16 @@
     "note": "今朝この実行では未取得。QAは集客実績ではない。ユーザーへの直前報告の12月楽天アカウント全体69クリック・発生0件・報酬0円はモノより単独帰属ではなく別指標。週次比較は取得値だけ。"
   },
   "unresolved": [
-    "公開workflow結果・公開後実査未確定",
     "ベストファイブ購入者本文未取得、具体的感想なし",
     "Pinterest未接続",
-    "検索・GA・売上のモノより単独帰属未取得"
+    "検索・GA・売上のモノより単独帰属未取得",
+    "トップの一部遅延画像の全数ロード未確認（新記事画像2/2は確認済）"
   ],
   "next": [
-    "公開検証成功を確認して当日新規1本として確定、夜は新記事追加しない。",
-    "12/31に未紹介記事の画像権利・最新価格・履歴を再確認し配信候補を評価。",
-    "週次集計でクリックから販売への転換を見直す。"
+    "12/30夕方も当日新規公開済み1本のため新規追加不可。feed・公開・既存導線と履歴を点検。",
+    "12/31に未紹介記事の候補について当日公開・価格・画像許諾・同日及び24時間/14日制限・receiptを再照合、許諾済み商品写真または候補の自作図で1件まで。",
+    "週次集計で取得可能な検索クリック・訪問・販売店クリック・確定報酬を区別し転換を見直す。"
   ],
-  "notification": "通常日通知不要"
+  "notification": "通常日通知不要",
+  "finished_at_jst": "2026-12-30T08:07:00+09:00"
 }
