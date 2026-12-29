@@ -1,0 +1,200 @@
+{
+  "date_jst": "2026-12-30",
+  "weekday": "水",
+  "session": "morning",
+  "state": "publication_running",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_attempted_today": 1,
+    "new_articles_public_confirmed_today": 0,
+    "x_sent_this_run": 0,
+    "pinterest_sent_this_run": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-29-evening.json",
+      "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+      "growth/buffer-post-history.json",
+      "growth/buffer-connection-check.json",
+      "growth/twinings-tea-50-bag-research-20261229.json"
+    ],
+    "receipt_preserved": true,
+    "old_main_template_used": false
+  },
+  "feed": {
+    "run": 52572284032,
+    "job": 162667235594,
+    "conclusion": "success",
+    "source_commit": "1218bd8dae9c1c6a4c6562397fe3a5f7031f9cbb",
+    "updated_at": "2026-12-30T02:13:51.238817+09:00",
+    "rows": 1167,
+    "offers": [
+      {
+        "id": "rakuten-rakutensokuhaimart-10028242",
+        "title": "トワイニング ティーバッグ アールグレイ 2.1g*50袋入 紅茶",
+        "price_yen": 1546,
+        "review_count": 8,
+        "review_average": 4,
+        "expires_at": "2026-12-31T01:13:51.238817+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      },
+      {
+        "id": "rakuten-rakutensokuhaimart-10019956",
+        "title": "トワイニング ティーバッグ ザ・ベストファイブ 50袋入 紅茶",
+        "price_yen": 1621,
+        "review_count": 18,
+        "review_average": 4.67,
+        "expires_at": "2026-12-31T01:13:51.238817+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      }
+    ]
+  },
+  "previous_publication": {
+    "run": 52577158980,
+    "job": 162684278948,
+    "conclusion": "success",
+    "fixed_ref": "af6244a92824a683d0b0de7d7a68c0273556df93"
+  },
+  "editorial": {
+    "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+    "source_urls": [
+      "https://www.kataoka.com/foodservice/twinings/products.html",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/",
+      "https://review.rakuten.co.jp/item/1/421663_10028242/1.1/"
+    ],
+    "merchant_targets": [
+      "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126135/",
+      "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/"
+    ],
+    "merchant_direct_redirects_observed": true,
+    "affiliate_link_pc_matches_exact": true,
+    "affiliate_click_performed": false,
+    "reference_price_yen": [
+      1546,
+      1621
+    ],
+    "reference_unit_yen": [
+      30.92,
+      32.42
+    ],
+    "additional_shipping_A_equal_yen": 75,
+    "additional_shipping_A_reversal_yen": 76,
+    "source_checked_jst": "2026-12-30",
+    "best_five_review_text_verified": false,
+    "photos_website_feed_only": true,
+    "sns_photo_rights_verified": false,
+    "features": [
+      "写真・2商品の購入条件を冒頭に置く",
+      "5種各10袋vs同一味・50日/25日・保存/アレルゲン・レビュー確認日",
+      "送料込み単価プリセット・関連記事・トップ上部と紅茶カテゴリと両商品詳細から誘導"
+    ],
+    "source_branch": "improve/twinings-purchase-intent-20261230",
+    "source_commit": "fba7a850d48a9e0f4ece8fae06aac416c7d874d9",
+    "diff_files": 4,
+    "python_and_js_syntax_check": "passed"
+  },
+  "publication": {
+    "host_commit": "adb2254f5988b75ec18bd08cbaf0be16812f3380",
+    "run": 52632711008,
+    "job": 162874820855,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52632711008",
+    "conclusion": "pending",
+    "public_confirmed": false
+  },
+  "social": {
+    "read_only_run": 52632783749,
+    "job": 162875063484,
+    "history": {
+      "checked_at": "2026-12-29T23:01:54.784175+00:00",
+      "channel_id": "6aec855be29c69a1716f545b",
+      "method": "buffer_api_read_only",
+      "mutation_performed": false,
+      "window_days": 15,
+      "window_start": "2026-12-14T23:01:54.784175+00:00",
+      "complete": true,
+      "receipt_reconciled": true,
+      "known_receipt_count": 17,
+      "effective_last_sent_at": "2026-12-28T23:07:31.504Z",
+      "effective_cooldown_active": true,
+      "posted_today_jst": false,
+      "dispatch_blocked": true,
+      "last_sent_at": "2026-12-28T23:07:31.504Z",
+      "hours_since_last_sent": 23.906,
+      "cooldown_active": true,
+      "posts": [
+        {
+          "id": "6b32ebb2b998d6803b06f79b",
+          "status": "sent",
+          "sent_at": "2026-12-28T23:07:31.504Z",
+          "external_link": "https://x.com/2118159508677799936/status/2137686914140352999",
+          "text": "[PR] 太洋紙業120mシングル24巻＝2,880m。100m×24巻より480m長い。12/29参考商品代3,738円（送料・値引き・ポイント除く）。ミシン目なし、保管場所も確認。\n楽天市場で価格・配送条件↓\nhttps://a.r10.to/hgvUNP\n100mとの単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/taiyo-toilet-paper-100m-120m?utm_source=x&utm_medium=social&utm_campaign=taiyo_roll_length_photo_20261229",
+          "image_assets": 1
+        },
+        {
+          "id": "6b2ef6441190b2fe84c7a68b",
+          "status": "sent",
+          "sent_at": "2026-12-25T23:03:33.767Z",
+          "external_link": "https://x.com/2118159508677799936/status/2136598753368776900",
+          "text": "[PR] UCC 職人の珈琲 深いコクのスペシャルブレンド。\n36杯×6箱＝216杯。家族で1日2袋使うなら108日分。味・届いた賞味期限・置き場所も確認。\n楽天で価格・送料を確認↓\nhttps://a.r10.to/hYHWVb\n36杯との単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/ucc-shokunin-drip-216-cup-cost?utm_source=x&utm_medium=social&utm_campaign=ucc_drip_case_photo_20261226",
+          "image_assets": 1
+        },
+        {
+          "id": "6b2c52cf2880381f191cc178",
+          "status": "sent",
+          "sent_at": "2026-12-23T23:01:36.440Z",
+          "external_link": "https://x.com/2118159508677799936/status/2135873485326963110",
+          "text": "[PR] 炭酸水、箱買いは飲み切る日数から。\nOZA SODA プレーン500ml。1人で2日に1本なら24本は48日分、48本は96日分。発送時に賞味期限60日以上との店の案内。届いた商品の期限も確認。\n楽天で味・送料を確認↓\nhttps://a.r10.to/hFnPJg\n日数・単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost?utm_source=x&utm_medium=social&utm_campaign=oza_consumption_photo_20261224",
+          "image_assets": 1
+        }
+      ]
+    },
+    "receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8",
+    "action": "水曜日のため送信0。08:01照合時は23.906時間、制限内。夕方以降も水曜日は配信曜日でない。翌配信日改めて実時刻と履歴を確認。"
+  },
+  "pinterest": {
+    "connection_check": {
+      "checked_at": "2026-12-29T23:01:54.783913+00:00",
+      "method": "existing_buffer_api_read_only",
+      "product_x_identity_verified": true,
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pinterest_available": false,
+      "account_registration_history": "unknown",
+      "mutation_performed": false
+    },
+    "posted": false,
+    "repeat_connection_request": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "actual_site_visits": null,
+    "merchant_outbound_clicks": null,
+    "confirmed_revenue_yen": null,
+    "note": "今朝この実行では未取得。QAは集客実績ではない。ユーザーへの直前報告の12月楽天アカウント全体69クリック・発生0件・報酬0円はモノより単独帰属ではなく別指標。週次比較は取得値だけ。"
+  },
+  "unresolved": [
+    "公開workflow結果・公開後実査未確定",
+    "ベストファイブ購入者本文未取得、具体的感想なし",
+    "Pinterest未接続",
+    "検索・GA・売上のモノより単独帰属未取得"
+  ],
+  "next": [
+    "公開検証成功を確認して当日新規1本として確定、夜は新記事追加しない。",
+    "12/31に未紹介記事の画像権利・最新価格・履歴を再確認し配信候補を評価。",
+    "週次集計でクリックから販売への転換を見直す。"
+  ],
+  "notification": "通常日通知不要"
+}
