@@ -1,0 +1,56 @@
+name: Introduce Twinings 50-bag buying guide once with verified actual product photo
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/monoyori-twinings-50bags-photo-20261231.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monoyori-reviewed-story-launch
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify no prior claim and current campaign date
+        run: |
+          test ! -e growth/twinings-50bags-photo-launch-20261231-receipt.json
+          test "$(TZ=Asia/Tokyo date +%F)" = "2026-12-31"
+          python -m py_compile portal-tools/publish_twinings_50bags_photo_20261231.py
+      - name: Verify product, photograph and purchase path before delivery
+        run: |
+          npm install --prefix /tmp/story-browser --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          /tmp/story-browser/node_modules/.bin/playwright install --with-deps chromium
+          NODE_PATH=/tmp/story-browser/node_modules node portal-tools/verify_twinings_50bags_photo_20261231.js
+      - name: Send only inside campaign window after history reconciliation
+        env:
+          STORY_PUBLIC_PROOF: /tmp/story-proof.json
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python portal-tools/publish_twinings_50bags_photo_20261231.py
+      - name: Preserve attempt without retrying
+        if: always()
+        run: |
+          if test -f growth/twinings-50bags-photo-launch-20261231-receipt.json; then
+            bash .github/scripts/safe-commit-push.sh 'Record Twinings 50 bags photo campaign 20261231 delivery result'
+          fi
+      - name: Save product publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: twinings-50bags-photo-proof-20261231
+          path: |
+            /tmp/twinings-public-1440.png
+            /tmp/twinings-public-390.png
+            /tmp/story-proof.json
+          retention-days: 7
