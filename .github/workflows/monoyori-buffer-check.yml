@@ -151,3 +151,5 @@ jobs:
 # 2026-12-30 JST evening read-only actual-time reconciliation; no Wednesday dispatch.
 
 # 2026-12-31 JST morning pre-distribution read-only reconciliation.
+
+# 2026-12-31 JST post-Twinings delivery read-only receipt reconciliation; no send.
