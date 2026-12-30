@@ -1,0 +1,415 @@
+{
+  "date_jst": "2026-12-31",
+  "weekday": "木",
+  "session": "morning",
+  "state": "x_one_sent_verified_and_reconciled",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_added_this_run": 0,
+    "public_article_total_last_verified": 10,
+    "x_sent_this_run": 1,
+    "x_total_today": 1,
+    "pinterest_sent_this_run": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-30-evening.json",
+      "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+      "growth/buffer-post-history.json",
+      "growth/buffer-connection-check.json",
+      "growth/twinings-50bags-photo-rights-20261230.json",
+      "growth/twinings-50bags-sns-candidate-20261230.json"
+    ],
+    "previous_receipt_preserved": true,
+    "previous_receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8",
+    "old_main_template_used": false
+  },
+  "feed": {
+    "run": 52797187439,
+    "job": 163425228969,
+    "conclusion": "success",
+    "source_commit": "53e692738eb4369239b244c5551c6447b9b315ff",
+    "updated_at": "2026-12-31T01:58:42.701939+09:00",
+    "rows": 1155,
+    "expired_count_at_check": 0,
+    "expiry": "2027-01-01T00:58:42.701939+09:00",
+    "coverage_reported_rows": 97,
+    "non_ok_coverage_rows": 0,
+    "refresh_log_failed_categories": 1,
+    "partial_refresh_note": "ログに失敗カテゴリ1と出たが保存されたcoverage97件はstatus=ok、全商品有効。対象紅茶2品含む承認済みfeedと公開検証は成功。追加API費用や無条件再実行はなし。以後監視。",
+    "offers": [
+      {
+        "id": "rakuten-rakutensokuhaimart-10028242",
+        "price_yen": 1546,
+        "review_count": 8,
+        "review_average": 4,
+        "expires_at": "2027-01-01T00:58:42.701939+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      },
+      {
+        "id": "rakuten-rakutensokuhaimart-10019956",
+        "price_yen": 1621,
+        "review_count": 18,
+        "review_average": 4.67,
+        "expires_at": "2027-01-01T00:58:42.701939+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      }
+    ]
+  },
+  "publication": {
+    "fixed_ref": "fe1c214ba094549877da11234d304d3fa67e7b3f",
+    "host_commit": "d7d55b83e325b3088aed679a43beaea0a5e1a28e",
+    "scheduled_run": 52802200125,
+    "job": 163442247694,
+    "conclusion": "success",
+    "steps_success": 33,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52802200125",
+    "public_confirmed": true,
+    "latest_public_qa": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+      "status": 200,
+      "passed": true,
+      "comparison_verified": true,
+      "current_offer_verified": true,
+      "variant_verified": true,
+      "photo_verified": true,
+      "checked_at": 1798672343.745,
+      "current_feed_price_yen": 1621,
+      "live_feed_updated_at": "2026-12-31T01:58:42.701939+09:00",
+      "live_feed_items": 1155,
+      "merchant_destination": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
+      "merchant_final_path": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
+      "merchant_status": 200,
+      "photo_status": 200,
+      "photo_type": "image/webp",
+      "photo_dimensions": {
+        "width": 400,
+        "height": 400
+      },
+      "affiliate_redirect_checked": true,
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+      "expected_current_ids": [
+        "rakuten-rakutensokuhaimart-10028242",
+        "rakuten-rakutensokuhaimart-10019956"
+      ],
+      "results": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true,
+          "home": {
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+            "overflow": false,
+            "tea_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956"
+            ],
+            "tea_photos": 2,
+            "unit_yen": [
+              "1袋30.92円（50袋・送料等別）",
+              "1袋32.42円（50袋・送料等別）"
+            ],
+            "all_pick_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956",
+              "rakuten-lifedrinkcompany-10000022"
+            ],
+            "article_entry": true
+          }
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true,
+          "home": {
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+            "overflow": false,
+            "tea_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956"
+            ],
+            "tea_photos": 2,
+            "unit_yen": [
+              "1袋30.92円（50袋・送料等別）",
+              "1袋32.42円（50袋・送料等別）"
+            ],
+            "all_pick_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956",
+              "rakuten-lifedrinkcompany-10000022"
+            ],
+            "article_entry": true
+          }
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true,
+          "home": {
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+            "overflow": false,
+            "tea_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956"
+            ],
+            "tea_photos": 2,
+            "unit_yen": [
+              "1袋30.92円（50袋・送料等別）",
+              "1袋32.42円（50袋・送料等別）"
+            ],
+            "all_pick_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956",
+              "rakuten-lifedrinkcompany-10000022"
+            ],
+            "article_entry": true
+          }
+        }
+      ],
+      "links": [
+        "/products/",
+        "/products/stories/",
+        "/products/tea"
+      ],
+      "qa_affiliate_navigation_performed": true,
+      "qa_not_traffic": true,
+      "analytics_received_claimed": false
+    }
+  },
+  "editorial": {
+    "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+    "previously_published": "2026-12-30",
+    "new_article_added": false,
+    "source_urls": [
+      "https://www.kataoka.com/foodservice/twinings/products.html",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135"
+    ],
+    "review_source": "https://review.rakuten.co.jp/item/1/421663_10028242/1.1/",
+    "source_checked_jst": "2026-12-31",
+    "offer_prices_yen": [
+      1546,
+      1621
+    ],
+    "per_bag_yen": [
+      30.92,
+      32.42
+    ],
+    "shipping_boundary_yen": [
+      75,
+      76
+    ],
+    "best_five_review_text_verified": false,
+    "unit_tool_and_article_links_verified": true,
+    "not_fabricated": true
+  },
+  "social": {
+    "pre_read_only_run": 52858860767,
+    "pre_read_only_job": 163634954213,
+    "pre_history": {
+      "checked_at": "2026-12-30T23:06:33.546150+00:00",
+      "complete": true,
+      "receipt_reconciled": true,
+      "known_receipt_count": 17,
+      "last_sent_at": "2026-12-28T23:07:31.504Z",
+      "hours_since_last_sent": 47.984,
+      "posted_today_jst": false,
+      "dispatch_blocked": false
+    },
+    "campaign_id": "monoyori_twinings_50bags_photo_20261231",
+    "manifest": "growth/twinings-50bags-photo-launch-20261231.json",
+    "receipt": "growth/twinings-50bags-photo-launch-20261231-receipt.json",
+    "receipt_blob": "5ad6cfad3facf925db445ba5ba98ba7ba08dbe03",
+    "rights_evidence": "growth/twinings-50bags-photo-rights-20261231.json",
+    "rights_sources": [
+      "https://affiliate.rakuten.co.jp/guideline/rule/",
+      "https://affiliate.rakuten.co.jp/know-how/susumeru/"
+    ],
+    "photo_source": "official Rakuten Affiliate item link creation UI, second photo, 400x400, white background product box, no personal portrait, no crop/overlay/alteration",
+    "api_image_permission_not_used_as_sns_permission": true,
+    "exact_same_product_direct_affiliate_url": "https://a.r10.to/hYFHin",
+    "utm_article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags?utm_source=x&utm_medium=social&utm_campaign=twinings_50bags_photo_20261231",
+    "pre_mutation_history": {
+      "checked_at": "2026-12-30T23:12:24.406768+00:00",
+      "channel_id": "6aec855be29c69a1716f545b",
+      "complete": true,
+      "receipt_reconciled": true,
+      "sent_count": 9,
+      "latest_sent_at": "2026-12-28T23:07:31.504Z",
+      "mutation_performed": false
+    },
+    "attempt_started_persisted_before_mutation": true,
+    "claim_commit_prefix": "04aebba",
+    "claim_commit_log_time_jst": "2026-12-31T08:12:24.894+09:00",
+    "claim_push_success_time_jst": "2026-12-31T08:12:26.212+09:00",
+    "send_single_mutation": true,
+    "send_run": 52859613269,
+    "send_job": 163637487699,
+    "conclusion": "success",
+    "actual_publication": {
+      "status": "sent",
+      "external_link": "https://twitter.com/monoyori_sale/status/2138412938058744273",
+      "x_url": "https://x.com/monoyori_sale/status/2138412938058744273",
+      "sent_at": "2026-12-30T23:12:29.145Z",
+      "sent_at_jst": "2026-12-31T08:12:29.145+09:00",
+      "image_mime": "image/jpeg",
+      "workflow_run": 52859613269,
+      "job_id": 163637487699,
+      "public_proof_verified": true,
+      "pre_mutation_claim": true,
+      "claim_commit_prefix": "04aebba",
+      "post_reconciled": true,
+      "post_reconciliation_run": 52859891831,
+      "post_reconciliation_job": 163638421083
+    },
+    "post_read_only_run": 52859891831,
+    "post_read_only_job": 163638421083,
+    "post_history": {
+      "checked_at": "2026-12-30T23:13:22.388242+00:00",
+      "complete": true,
+      "receipt_reconciled": true,
+      "known_receipt_count": 18,
+      "effective_last_sent_at": "2026-12-30T23:12:29.145Z",
+      "posted_today_jst": true,
+      "dispatch_blocked": true,
+      "latest_post": {
+        "id": "6b358fdb6fcef7f14c3b00f9",
+        "status": "sent",
+        "sent_at": "2026-12-30T23:12:29.145Z",
+        "external_link": "https://x.com/2118159508677799936/status/2138412938058744273",
+        "text": "[PR] トワイニングの紅茶、毎日違う味ならベストファイブ。5種類×10袋＝50袋。12/31参考商品代1,621円（送料等別）。楽天市場で価格・配送条件↓\nhttps://a.r10.to/hYFHin\nアールグレイとの送料込み単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags?utm_source=x&utm_medium=social&utm_campaign=twinings_50bags_photo_20261231",
+        "image_assets": 1
+      }
+    },
+    "send_enabled_now": false,
+    "prior_candidate_comparison_graph_not_sent": true,
+    "do_not_resend": true
+  },
+  "pinterest": {
+    "method": "existing Buffer read-only",
+    "pre_connection": {
+      "checked_at": "2026-12-30T23:06:33.545904+00:00",
+      "method": "existing_buffer_api_read_only",
+      "product_x_identity_verified": true,
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pinterest_available": false,
+      "account_registration_history": "unknown",
+      "mutation_performed": false
+    },
+    "post_connection": {
+      "checked_at": "2026-12-30T23:13:22.387954+00:00",
+      "method": "existing_buffer_api_read_only",
+      "product_x_identity_verified": true,
+      "total_channels": 2,
+      "pinterest_channels": 0,
+      "pinterest_available": false,
+      "account_registration_history": "unknown",
+      "mutation_performed": false
+    },
+    "connected_channel_count": 0,
+    "board_verified": false,
+    "posted": false,
+    "repeat_connection_request": false,
+    "metricool_not_used": true
+  },
+  "metrics": {
+    "search_clicks": null,
+    "ga_visits": null,
+    "site_retailer_clicks": null,
+    "confirmed_attributed_commission_yen": null,
+    "latest_prior_account_wide_rakuten": {
+      "observed_date": "2026-12-30",
+      "december_clicks": 69,
+      "pending_sales_count": 0,
+      "pending_sales_yen": 0,
+      "generated_commission_yen": 0,
+      "monoyori_attribution_unknown": true,
+      "not_current_measurement": true,
+      "not_confirmed_commission": true
+    },
+    "qa_affiliate_navigation_not_traffic": true,
+    "ga_tag_or_sitemap_not_proof_of_receipt_or_indexation": true
+  },
+  "unresolved": [
+    "実検索クリック/GA実訪問/サイト販売店クリック/モノより単独確定報酬未取得、0としない。",
+    "Pinterest未接続かつボード未確認、同一依頼を繰り返さない。",
+    "定期feedの失敗カテゴリ1ログは次回監視、実feedのcoverage全件ok。",
+    "ベストファイブ購入者本文未取得、捏造なし。"
+  ],
+  "next_actions": [
+    "夕方は定期feed・現行固定ref公開・実時刻・履歴・単価ツール再照合。本日は既にX1件のため2件目送信禁止。",
+    "金曜は食・飲料・暮らしの購入判断記事を重複確認し1本まで。一次情報2件以上と実際の検索・購買意図を優先、質が不足すれば既存導線改善。",
+    "日曜に実数取得可能な範囲で検索・訪問・販売店クリック・確定報酬を個別評価し、改善実施。"
+  ],
+  "notification": "通常日につき不要",
+  "confidence_percent": 100,
+  "checked_date": "2026-12-31"
+}
