@@ -12,7 +12,25 @@
   "guideline_url": "https://affiliate.rakuten.co.jp/guideline/rule/",
   "sns_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
   "not_feed_api_image_permission": true,
-  "redirect_validation_pending": true,
+  "redirect_validation_pending": false,
   "checked_jst": "2026-12-31",
-  "note": "12/31公式ガイドラインの画像利用除外規定・禁止画像・公式X掲載手順を再確認。前日確認のリンク作成画面の同一商品画像のみを無加工で使用。実際の画像取得、同一商品へのリンク先、価格は送信直前の別証跡で確認する。"
+  "note": "12/31公式ガイドラインの画像利用除外規定・禁止画像・公式X掲載手順を再確認。前日確認のリンク作成画面の同一商品画像のみを無加工で使用。実際の画像取得、同一商品へのリンク先、価格は送信直前の別証跡で確認する。",
+  "verified_before_send": {
+    "workflow_run": 52859613269,
+    "job_id": 163637487699,
+    "checked_at_jst": "2026-12-31T08:12:23.745+09:00",
+    "merchant_final_path": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
+    "merchant_status": 200,
+    "actual_photo_status": 200,
+    "actual_photo_mime": "image/webp",
+    "dimensions": {
+      "width": 400,
+      "height": 400
+    },
+    "affiliate_redirect_checked": true,
+    "exact_variant_verified": true,
+    "buffer_sent_asset_mime": "image/jpeg",
+    "no_retouch_by_campaign": true,
+    "qa_not_traffic": true
+  }
 }
