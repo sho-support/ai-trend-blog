@@ -1,0 +1,213 @@
+{
+  "date_jst": "2026-12-30",
+  "weekday": "水",
+  "session": "evening",
+  "state": "homepage_improvement_deployment_in_progress",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_attempted_today": 1,
+    "new_articles_public_confirmed_today": 1,
+    "x_sent_this_run": 0,
+    "pinterest_sent_this_run": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false,
+    "new_articles_added_this_run": 0
+  },
+  "handover": {
+    "read": [
+      "growth/CONTINUOUS_ACQUISITION.md",
+      "growth/pinterest-launch.json",
+      "growth/continuous-log/2026-12-30-morning.json",
+      "growth/taiyo-roll-length-photo-launch-20261229-receipt.json",
+      "growth/buffer-post-history.json",
+      "growth/buffer-connection-check.json",
+      "growth/twinings-50bags-sns-candidate-20261230.json"
+    ],
+    "previous_public_ref": "fba7a850d48a9e0f4ece8fae06aac416c7d874d9",
+    "old_main_template_used": false,
+    "receipt_preserved": true,
+    "receipt_blob": "f5dc8d63fcabcd1f55de97938508439ab778b9f8"
+  },
+  "feed": {
+    "run": 52658003777,
+    "job": 162959040779,
+    "conclusion": "success",
+    "source_commit": "a60b080f3a5e278e4f08ac1ddbfb10c461676b5d",
+    "updated_at": "2026-12-30T10:51:55.560880+09:00",
+    "rows": 1167,
+    "offers": [
+      {
+        "id": "rakuten-rakutensokuhaimart-10028242",
+        "price_yen": 1546,
+        "review_count": 8,
+        "review_average": 4,
+        "expires_at": "2026-12-31T09:51:55.560880+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      },
+      {
+        "id": "rakuten-rakutensokuhaimart-10019956",
+        "price_yen": 1621,
+        "review_count": 18,
+        "review_average": 4.67,
+        "expires_at": "2026-12-31T09:51:55.560880+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      },
+      {
+        "id": "rakuten-lifedrinkcompany-10000022",
+        "price_yen": 2550,
+        "review_count": 18885,
+        "review_average": 4.65,
+        "expires_at": "2026-12-31T09:51:55.560880+09:00",
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      }
+    ]
+  },
+  "previous_publication": {
+    "run": 52662315398,
+    "job": 162973419396,
+    "conclusion": "success",
+    "fixed_ref": "fba7a850d48a9e0f4ece8fae06aac416c7d874d9",
+    "verified_at_jst": "2026-12-30T11:27:27+09:00",
+    "pre_widths": [
+      320,
+      360,
+      375,
+      390,
+      414,
+      600,
+      768,
+      1024,
+      1280,
+      1440
+    ],
+    "public_widths": [
+      320,
+      390,
+      1440
+    ],
+    "article_exact_photos": 2,
+    "article_exact_purchase_links": 2,
+    "unit_yen": [
+      30.92,
+      32.42
+    ],
+    "shipping_boundary": [
+      75,
+      76
+    ]
+  },
+  "editorial": {
+    "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+    "source_urls": [
+      "https://www.kataoka.com/foodservice/twinings/products.html",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135",
+      "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/",
+      "https://review.rakuten.co.jp/item/1/421663_10028242/1.1/"
+    ],
+    "article_total": 10,
+    "new_article_today_already_published": true,
+    "new_article_added_evening": false,
+    "improvement": "トップ上部の特集カードに今朝公開紅茶2品を追加し、現行価格から1袋単価表示。OZAと有効時のみ手土産枠を維持。期限切れ・未承認商品は出さず再取得復旧。PCカードを3/4列にしスマホ2列維持。",
+    "source_branch": "improve/twinings-home-purchase-20261230",
+    "source_change_commit": "7e688ca0e1f43324288137780ac859a1255a0f37",
+    "fixed_ref": "fe1c214ba094549877da11234d304d3fa67e7b3f",
+    "regression_fix": "従来ホーム購入枠2品のみの固定期待値を新しい4候補全員に合わせ、価格・口コミ・URL・紅茶単価の変化、期限切れ・復旧の検査を維持強化。",
+    "preflight": "Python/JS syntax checks passed; 5 unit price cases passed; revised regression JS node --check passed",
+    "source_count_today": 1,
+    "best_five_review_text_verified": false,
+    "pre_change_pc_observation": "トップ30/30遅延画像ロード、一覧10本、新記事2写真・購入導線・記事実画面確認。QAで購入操作なし。"
+  },
+  "publication": {
+    "failed_prepublication": {
+      "run": 52737251492,
+      "job": 163221337790,
+      "host_commit": "d7b8f956233b824dc5b3f3575380618c9a71b299",
+      "conclusion": "failure",
+      "reason": "Wrong current homepage picks: previous test hard-coded 2 picks",
+      "cloudflare_deploy_performed": false,
+      "live_previous_article_still_http_200": true
+    },
+    "host_commit": "d7d55b83e325b3088aed679a43beaea0a5e1a28e",
+    "run": 52737873984,
+    "job": 163223424610,
+    "conclusion": "in_progress",
+    "public_confirmed": false,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52737873984"
+  },
+  "social": {
+    "read_only_run": 52736455809,
+    "job": 163218688346,
+    "conclusion": "success",
+    "checked_at": "2026-12-30T11:03:13.532927+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "known_receipts": 17,
+    "last_sent_at_jst": "2026-12-29T08:07:31.504+09:00",
+    "last_external_link": "https://x.com/monoyori_sale/status/2137686914140352999",
+    "last_status": "sent",
+    "last_image_count": 1,
+    "hours_since_last_sent": 35.928,
+    "posted_today_jst": false,
+    "buffer_cooldown_active": false,
+    "dispatch_this_run": false,
+    "reason": "水曜非配信日。24時間超だけで送信しない。",
+    "candidate": "growth/twinings-50bags-photo-rights-20261230.json",
+    "original_graph_candidate": "growth/twinings-50bags-sns-candidate-20261230.json"
+  },
+  "pinterest": {
+    "checked_at": "2026-12-30T11:03:13.532691+00:00",
+    "method": "existing_buffer_api_read_only",
+    "product_x_identity_verified": true,
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "pinterest_available": false,
+    "account_registration_history": "unknown",
+    "mutation_performed": false,
+    "sent_this_run": false,
+    "repeated_connection_request": false
+  },
+  "metrics": {
+    "gsc_search_clicks": null,
+    "ga_site_visits": null,
+    "ga_merchant_outbound_clicks": null,
+    "monoyori_confirmed_reward_yen": null,
+    "rakuten_accountwide_december": {
+      "source": "https://affiliate.rakuten.co.jp/",
+      "observed_jst": "2026-12-30夕方",
+      "clicks": 69,
+      "unconfirmed_sales_count": 0,
+      "unconfirmed_sales_yen": 0,
+      "generated_reward_yen": 0,
+      "site_specific": false,
+      "confirmed_reward": false,
+      "includes_other_possible_sites_and_qa": true
+    },
+    "qa_counted_as_acquisition": false,
+    "not_retrieved_is_not_zero": true
+  },
+  "unresolved": [
+    "再公開workflow進行中（改善後の公開は未確認）",
+    "Pinterest未接続、同じ依頼は繰り返さない",
+    "検索・GA・サイト別販売店クリック・確定報酬データ未取得",
+    "ベストファイブ口コミ本文未取得",
+    "SNS商品写真の取得バイトと短縮リンク遷移先の検証を次回送信前に実施"
+  ],
+  "next": [
+    "同日新規記事上限遵守、改善公開workflow完了後にPC/スマホで検証。",
+    "12/31木曜、未紹介紅茶記事を優先、現行公開・価格・写真権利/実画像・リンク・当日の送信有無・24h・14日・専用manifestとattempt_started等を再照合。",
+    "Pinterestは既存Buffer実接続後のみ、接続が無ければ見送り。",
+    "日曜、個別計測と全体アカウントを区別して転換を改善。"
+  ],
+  "notification": "normal_day_no_notification",
+  "recorded_at_jst": "2026-12-30T20:13:00+09:00"
+}
