@@ -55,11 +55,12 @@ const fs=require('fs');
     for(const width of widths){
       const page=await browser.newPage({viewport:{width,height:1000}});
       const now=Date.now();await page.clock.install({time:new Date(now)});
-      const ids=['rakuten-yokumoku-10000435','rakuten-lifedrinkcompany-10000022'];
+      const ids=['rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956','rakuten-lifedrinkcompany-10000022','rakuten-yokumoku-10000435'];
+      const destinations=['rakutensokuhaimart/4901305126135/','rakutensokuhaimart/4901305126142/','lifedrinkcompany/zaosoda-500-48/','yokumoku/1010011309010/'];
       const revised=JSON.parse(JSON.stringify(feed));
       for(const item of revised.items.filter(x=>ids.includes(x.id))){
         item.price_yen=4321;item.review_count=123;item.review_average=4.5;
-        item.url='https://item.rakuten.co.jp/'+(item.id===ids[0]?'yokumoku/1010011309010/':'lifedrinkcompany/zaosoda-500-48/')+'?test_current=1';
+        item.url='https://item.rakuten.co.jp/'+destinations[ids.indexOf(item.id)]+'?test_current=1';
       }
       await page.route('**/portal-assets/rakuten-feed.json',route=>route.fulfill({json:revised}));
       await page.goto('http://127.0.0.1:8770/products/?qa=1');
@@ -68,12 +69,15 @@ const fs=require('fs');
       const cards=picks.locator('.product-card');
       const currentIds=ids.filter(id=>revised.items.some(x=>x.id===id&&x.approved===true&&x.affiliate===true&&Date.parse(x.expires_at)>now));
       const count=currentIds.length;
-      if(await cards.count()!==count||await picks.isVisible()!==!!count)throw Error('Wrong current homepage picks');
+      if(await cards.count()!==count||await picks.isVisible()!==!!count)throw Error('Wrong current homepage picks '+width+' expected '+currentIds.join(',')+' got '+await cards.count());
       for(const id of ids.filter(id=>!currentIds.includes(id)))if(await picks.locator('[data-buy="'+id+'"]').count())throw Error('Unavailable homepage purchase retained');
       if(!count){await page.close();results.push({page:'homepage-picks',width,all_unavailable:true,overflow:false});continue;}
       for(const id of currentIds){
         const link=picks.locator('[data-buy="'+id+'"]');
-        if(await link.getAttribute('href')!==revised.items.find(x=>x.id===id).url)throw Error('Stale homepage purchase URL');
+        if(await link.getAttribute('href')!==revised.items.find(x=>x.id===id).url)throw Error('Stale homepage purchase URL '+id);
+        const card=cards.filter({has:page.locator('[data-buy="'+id+'"]')});
+        if(!(await card.innerText()).includes('4,321')||!(await card.innerText()).includes('123件'))throw Error('Stale homepage price/review '+id);
+        if(ids.indexOf(id)<2&&!(await card.locator('.unit-price').innerText()).includes('86.42円'))throw Error('Stale homepage tea unit '+id);
       }
       if(!(await picks.innerText()).includes('4,321')||!(await picks.innerText()).includes('123件'))throw Error('Stale homepage price/review');
       await page.clock.setFixedTime(new Date(now+7*86400000));
