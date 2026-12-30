@@ -1,0 +1,43 @@
+{
+  "date_jst": "2026-12-30",
+  "state": "candidate_only_not_sent",
+  "send_enabled": false,
+  "earliest_dispatch_date_jst": "2026-12-31",
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+  "product": {
+    "name": "トワイニング ティーバッグ ザ・ベストファイブ 50袋入 紅茶",
+    "jan": "4901305126142",
+    "feed_id": "rakuten-rakutensokuhaimart-10019956",
+    "store": "楽天24エクスプレス",
+    "item_id": "10019956",
+    "me_id": "1421663",
+    "canonical_merchant_url": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
+    "affiliate_short_url": "https://a.r10.to/hYFHin",
+    "affiliate_short_url_observed_in_link_builder": true,
+    "affiliate_short_url_redirect_verified": false
+  },
+  "image": {
+    "origin": "Signed-in official Rakuten Affiliate link creation UI, 画像のみ / second figure, 400×400; exact decoded pc URL",
+    "url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/wb142/4901305126142.jpg?_ex=400x400",
+    "observed_preview": "白背景の商品箱のみ。人の肖像、店の送料・価格・特売表示なし。無加工で使用する。",
+    "downloaded": false,
+    "verified_image_bytes": false,
+    "not_feed_api_image_permission": true
+  },
+  "rights": {
+    "guideline_url": "https://affiliate.rakuten.co.jp/guideline/rule/",
+    "guideline_updated": "2026-12-25",
+    "sns_url": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+    "checked_jst": "2026-12-30T20:11:00+09:00",
+    "conditions": "Xは許可SNS。楽天アフィリエイトリンク作成ページ提供画像を同一商品のアフィリエイトリンクと、楽天市場の対象商品への誘導とわかる文面で一緒に載せる。写真の切り取り・文字や装飾の重ね置きなし。個別禁止画像でないことを確認。記事URL単独の写真投稿は禁止扱い。送信前に最新規約と実画像・商品一致・リンク先を再検証する。"
+  },
+  "draft": "[PR] 紅茶50袋、同じ味を毎日飲む？5種類を日替わりで楽しむ？ トワイニング ベストファイブは5種類×10袋。送料込みの1袋単価で比較。楽天市場で商品・条件確認↓\nhttps://a.r10.to/hYFHin\n50袋の比較記事↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags?utm_source=x&utm_medium=social&utm_campaign=twinings_50bags_photo_20261231",
+  "dispatch_prerequisites": [
+    "木曜日、当日の新規投稿がなく直近24時間を超えること",
+    "Buffer読み取り履歴と全receiptを直前照合・同URL14日確認",
+    "記事HTTP200・canonical・2商品画像/購入導線・現時点価格を照合",
+    "実画像の取得・内容検証・短縮URLの同一商品先を安全に検証。条件不成立時は既存自作比較図を使用",
+    "独自manifest/receiptとattempt_started永続化、送信後sent/externalLink/image確認。無条件再送不可"
+  ],
+  "no_post_created": true
+}
