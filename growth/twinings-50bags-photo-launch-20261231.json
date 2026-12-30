@@ -1,0 +1,35 @@
+{
+  "campaign_id": "monoyori_twinings_50bags_photo_20261231",
+  "status": "authorized_pending_preflight",
+  "send_enabled": true,
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+  "merchant_url": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "rakuten_affiliate_item_link_builder",
+  "image_authorized": true,
+  "image_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/wb142/4901305126142.jpg?_ex=400x400",
+  "image_alt_text": "トワイニング ザ・ベストファイブ ティーバッグ50袋入りの商品箱。楽天アフィリエイト公式リンク作成画面の写真。",
+  "affiliate_url": "https://a.r10.to/hYFHin",
+  "text": "[PR] トワイニングの紅茶、毎日違う味ならベストファイブ。5種類×10袋＝50袋。12/31参考商品代1,621円（送料等別）。楽天市場で価格・配送条件↓\nhttps://a.r10.to/hYFHin\nアールグレイとの送料込み単価比較↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags?utm_source=x&utm_medium=social&utm_campaign=twinings_50bags_photo_20261231",
+  "not_before": "2026-12-30T15:00:00+00:00",
+  "expires_at": "2026-12-31T15:00:00+00:00",
+  "rights_evidence": "growth/twinings-50bags-photo-rights-20261231.json",
+  "receipt_path": "growth/twinings-50bags-photo-launch-20261231-receipt.json",
+  "source_checked_jst": "2026-12-31",
+  "primary_sources": [
+    "https://www.kataoka.com/foodservice/twinings/products.html",
+    "https://fast-delivery-mart.rakuten.co.jp/item/4901305126142/",
+    "https://fast-delivery-mart.rakuten.co.jp/item/4901305126135/?variantId=4901305126135"
+  ],
+  "sns_policy": "https://affiliate.rakuten.co.jp/know-how/susumeru/",
+  "weighted_length": 218,
+  "current_feed_price_yen": 1621,
+  "price_claim_in_post": true,
+  "prior_publication": "2026-12-30",
+  "previous_candidate": "growth/twinings-50bags-photo-rights-20261230.json",
+  "checks_required": [
+    "同一商品の楽天公式リンク作成画面由来の写真、無加工、短縮URLとの同一商品確認。",
+    "最新feed・記事・単価計算・写真・購入導線・日付と実時刻・24時間/既投稿URL制限を検証。",
+    "attempt_startedをGitHub永続化後、一回のみ送信。未確定時は無条件再送禁止。"
+  ]
+}
