@@ -1,7 +1,7 @@
 {
   "campaign_id": "monoyori_twinings_50bags_photo_20261231",
-  "status": "authorized_pending_preflight",
-  "send_enabled": true,
+  "status": "published",
+  "send_enabled": false,
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
   "merchant_url": "https://item.rakuten.co.jp/rakutensokuhaimart/4901305126142/",
   "channel_id": "6aec855be29c69a1716f545b",
@@ -31,5 +31,20 @@
     "同一商品の楽天公式リンク作成画面由来の写真、無加工、短縮URLとの同一商品確認。",
     "最新feed・記事・単価計算・写真・購入導線・日付と実時刻・24時間/既投稿URL制限を検証。",
     "attempt_startedをGitHub永続化後、一回のみ送信。未確定時は無条件再送禁止。"
-  ]
+  ],
+  "receipt_blob": "5ad6cfad3facf925db445ba5ba98ba7ba08dbe03",
+  "actual_publication": {
+    "status": "sent",
+    "external_link": "https://twitter.com/monoyori_sale/status/2138412938058744273",
+    "x_url": "https://x.com/monoyori_sale/status/2138412938058744273",
+    "sent_at": "2026-12-30T23:12:29.145Z",
+    "sent_at_jst": "2026-12-31T08:12:29.145+09:00",
+    "image_mime": "image/jpeg",
+    "workflow_run": 52859613269,
+    "job_id": 163637487699,
+    "public_proof_verified": true,
+    "pre_mutation_claim": true,
+    "claim_commit_prefix": "04aebba",
+    "post_reconciled": false
+  }
 }
