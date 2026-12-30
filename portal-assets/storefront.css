@@ -90,3 +90,5 @@ body{letter-spacing:.02em;background:radial-gradient(ellipse at 90% 0,#eeeee0 0,
 .yokumoku-quantity-examples caption{text-align:left;padding:0 0 10px;color:var(--muted)}
 .yokumoku-quantity-examples th,.yokumoku-quantity-examples td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
 .yokumoku-quantity-examples thead{background:#fff}
+/* Monoyori home: use the full available row for exact purchase picks, while keeping two columns on narrow screens. */
+@media(min-width:901px){.shopper-picks .product-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}.shopper-picks .product-grid:has(>.product-card:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}}

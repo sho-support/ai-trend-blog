@@ -59,7 +59,12 @@
     return '<p class="review-unverified">'+(validCount?'楽天市場の口コミは0件（取得時）':'口コミ情報は未確認')+'</p>';
   }
   function reviewHighlights(copy){return copy.review_positive?'<div class="review-highlights"><p class="review-good"><span>口コミの良い点</span>'+esc(copy.review_positive)+'</p><p class="review-watch"><span>気になる声</span>'+esc(copy.review_caution||'')+'</p></div>':'';}
-  const unitPrice=x=>x.id==='rakuten-lifedrinkcompany-10000022'&&Number.isFinite(x.price_yen)?'<p class="unit-price">約'+(x.price_yen/48).toFixed(2)+'円〜 / 本（48本・送料別）</p>':'';
+  const unitPrice=x=>{
+    if(!Number.isFinite(x.price_yen))return '';
+    if(x.id==='rakuten-lifedrinkcompany-10000022')return '<p class="unit-price">約'+(x.price_yen/48).toFixed(2)+'円〜 / 本（48本・送料別）</p>';
+    if(['rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956'].includes(x.id)&&/50\s*袋/.test(String(x.title||'')))return '<p class="unit-price">1袋'+(x.price_yen/50).toFixed(2)+'円（50袋・送料等別）</p>';
+    return '';
+  };
   function cardNotes(copy){return (copy.card_reason?'<p class="card-reason"><span>選ぶ理由</span>'+esc(copy.card_reason)+'</p>':'')+(copy.card_caution?'<p class="card-caution"><span>確認したい点</span>'+esc(copy.card_caution)+'</p>':'');}
   function productCards(items){
     return items.map((x,index)=>{
@@ -92,6 +97,8 @@
         const current=(config.pick_ids||[]).map(id=>rows.find(x=>x.id===id)).filter(Boolean);
         const grid=picks.querySelector('#catalog-grid');
         if(grid)grid.innerHTML=productCards(current);
+        const status=picks.querySelector('#catalog-status');
+        if(status)status.hidden=!!current.length;
         picks.hidden=!current.length;
       }
       document.querySelectorAll('[data-category],[data-department]').forEach((tile,index)=>{

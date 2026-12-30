@@ -14,6 +14,16 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
     const valid=ids.map(id=>feed.items.find(x=>x.id===id&&x.approved===true&&x.affiliate===true&&Date.parse(x.expires_at)>Date.now())).filter(Boolean);
     for(const item of valid){assert(new URL(item.url).searchParams.get('pc')===stores[ids.indexOf(item.id)],'Offer destination mismatch '+item.id);assert(item.image?.startsWith('https://'),'Missing approved photo');}
     browser=await chromium.launch();fs.mkdirSync('review-proof',{recursive:true});
+    async function checkHome(page,expected,width){
+      const response=await page.goto(base+'/products/?qa=1');await page.waitForLoadState('networkidle');
+      const h=await page.evaluate(()=>({canonical:document.querySelector('link[rel=canonical]')?.href,overflow:document.documentElement.scrollWidth>innerWidth,qa:window.MONOYORI_QA===true,picks:[...document.querySelectorAll('.shopper-picks [data-buy]')].map(a=>({id:a.dataset.buy,url:a.href,unit:a.closest('.product-card').querySelector('.unit-price')?.innerText||''})),articleEntry:!!document.querySelector('a[href$="twinings-earl-grey-best-five-50-bags.html"]')}));
+      assert(response.status()===200&&h.canonical===origin+'/products/'&&h.qa&&!h.overflow&&h.articleEntry,'Home status/layout/entry '+width);
+      const tea=h.picks.filter(x=>ids.includes(x.id));
+      assert(tea.length===expected.length&&expected.every((x,i)=>tea[i]?.id===x.id&&tea[i]?.url===x.url&&tea[i]?.unit.includes((x.price_yen/50).toFixed(2))&&tea[i]?.unit.includes('送料等別')),'Home exact tea cards/unit '+width);
+      assert(h.picks.every((x,i)=>i===h.picks.findIndex(y=>y.id===x.id)),'Duplicate home purchase pick');
+      for(const x of tea){const img=page.locator('.shopper-picks .product-card').filter({has:page.locator('[data-buy="'+x.id+'"]')}).locator('img');await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert(await img.evaluate(el=>el.complete&&el.naturalWidth>0),'Home photo load '+x.id);}
+      return {http_status:200,canonical:h.canonical,overflow:false,tea_ids:tea.map(x=>x.id),tea_photos:tea.length,unit_yen:tea.map(x=>x.unit),all_pick_ids:h.picks.map(x=>x.id),article_entry:true};
+    }
     const results=[];
     for(const width of (pub?[320,390,1440]:[320,360,375,390,414,600,768,1024,1280,1440])){
       const context=await browser.newContext({viewport:{width,height:1000}});
@@ -37,7 +47,9 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
       await page.locator('#a-ship').fill('76');assert((await page.locator('#unit-verdict').innerText()).includes('候補B'),'76 boundary');await page.locator('#a-count').fill('0');assert((await page.locator('#result-a').innerText()).includes('入力を確認'),'Invalid count');
       await page.getByRole('button',{name:'計算例に戻す'}).click();await page.waitForFunction(()=>document.getElementById('result-b').innerText.includes('32.42')&&document.getElementById('a-ship').value==='0'&&document.getElementById('a-count').value==='50');
       assert(await page.locator('a[href="../stories/'+slug+'"]').count()===1,'Tool back link');
-      results.push({width,status:200,canonical:v.canonical,exact_live_cards:v.ids.length,photos_loaded:v.ids.length,rows:v.rows.length,sources:v.sourceCount,related:true,tool:true,unit_yen:[30.92,32.42],boundary:[75,76],reset:true,overflow:false,qa:true});
+      const home=await checkHome(page,valid,width);
+      if([320,390,1440].includes(width))await page.screenshot({path:'review-proof/twinings-home-'+(pub?'public':'pre')+'-'+width+'.png',fullPage:false});
+      results.push({width,status:200,canonical:v.canonical,exact_live_cards:v.ids.length,photos_loaded:v.ids.length,rows:v.rows.length,sources:v.sourceCount,related:true,tool:true,unit_yen:[30.92,32.42],boundary:[75,76],reset:true,overflow:false,qa:true,home});
       await context.close();
     }
     // Public index/category/top must link to the new article; verify sitemap, not indexation.
@@ -61,8 +73,9 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
         await p.goto(base+article+ext+'?qa=1');await p.waitForLoadState('networkidle');
         assert(await p.locator('#catalog-grid [data-buy]').count()===2-mode,'Expiry card count '+mode);
         assert(await p.locator('.tea-comparison tbody tr').count()===2,'Expired article comparison remains');
+        await checkHome(p,valid.filter(x=>!ids.slice(0,mode).includes(x.id)),390);
       }
-      expiry={one_expired_hidden:true,both_expired_hidden:true,recovery:true};await ctx.close();
+      expiry={one_expired_hidden:true,both_expired_hidden:true,recovery:true,home_verified:true};await ctx.close();
     }
     const proof={mode:pub?'public':'pre',article:origin+article,expected_current_ids:valid.map(x=>x.id),results,links,expiry,real_merchant_click_performed:false,analytics_received_claimed:false};
     fs.writeFileSync('review-proof/twinings-'+(pub?'public':'pre')+'.json',JSON.stringify(proof,null,2));console.log('MONOYORI_TWININGS_QA '+JSON.stringify(proof));

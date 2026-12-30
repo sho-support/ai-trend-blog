@@ -164,14 +164,15 @@ def products():
     departments=sorted(DEPARTMENTS,key=lambda d:priority.index(d['key']) if d['key'] in priority else len(priority))
     body='<section class="shopping-start"><p class="eyebrow">MONOYORI / SHOP BY INTEREST</p><h1>気になるジャンルから、いい買い物へ。</h1><p>おやつ・手土産、暮らしの道具、毎日の便利グッズ。写真から探して、買う前の疑問を確かめよう。</p>'+search_form()+'</section><section id="departments"><div class="section-heading"><h2>今日は何を探しますか？</h2><span class="ad-label">PR</span></div>'+category_cards(departments,items=items,copies=copies)+'</section>'
     body=body.replace('<section id="departments">','<section class="shopping-start"><h2>買う前に比較する</h2><p><a class="text-link" href="stories/twinings-earl-grey-best-five-50-bags.html">紅茶50袋：定番と5種詰め合わせの単価比較 →</a></p><p><a class="text-link" href="tools/unit-price.html">送料込みの1本・1個単価を計算 →</a> · <a class="text-link" href="stories/">商品選びの比較ガイド一覧 →</a></p></section><section id="departments">')
-    from product_stories import story_index
+    from product_stories import story_index, TEA_IDS
     body+=story_index(items,copies)
-    picks=[x for ident in ('rakuten-yokumoku-10000435','rakuten-lifedrinkcompany-10000022') for x in items if x['id']==ident]
-    if picks:
-        feature='<section class="shopper-picks"><p class="eyebrow">PR / 食品と飲料</p><h2>配るお菓子と、毎日の飲み物</h2><p>現在掲載できる食品・飲料の写真と価格から、詳しい特徴や購入条件を確認できます。</p>'+cards(picks,copies)+'</section>'
-        body=body.replace('<section id="departments">',feature+'<section id="departments">')
+    # Current, exact offers only. Keep the empty mount so a later valid feed can restore it.
+    pick_ids=[*TEA_IDS,'rakuten-lifedrinkcompany-10000022','rakuten-yokumoku-10000435']
+    picks=[x for ident in pick_ids for x in items if x['id']==ident]
+    feature='<section class="shopper-picks"'+('' if picks else ' hidden')+'><p class="eyebrow">PR / 食品と飲料</p><h2>毎日の飲み物と、配るお菓子</h2><p>写真・商品代・単価から選ぶ。送料や特売条件は購入先で確認できます。</p>'+cards(picks,copies)+'</section>'
+    body=body.replace('<section id="departments">',feature+'<section id="departments">')
     photos=tile_seed(DEPARTMENTS,items)
-    write('products/index.html',document('モノより｜家電・PC・食品をジャンルから探す','products/',body,config={'mode':'directory','pick_ids':['rakuten-yokumoku-10000435','rakuten-lifedrinkcompany-10000022']},scripts=('catalog.js',),
+    write('products/index.html',document('モノより｜家電・PC・食品をジャンルから探す','products/',body,config={'mode':'directory','pick_ids':pick_ids},scripts=('catalog.js',),
         description='家電、PC、ゲーム、カメラ、食品、美容などをジャンル別に紹介。商品写真と短い紹介から、気になる商品と購入先を探せます。',
         image_url=photos[0].get('image') if photos else None,initial=seed(list({x['id']:x for x in photos+picks}.values()),copies)))
     inventory.append(inventory_entry('products/',[(x['id'],x.get('image')) for x in photos]))

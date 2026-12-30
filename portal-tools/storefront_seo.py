@@ -3,6 +3,7 @@ from decimal import Decimal, ROUND_HALF_UP
 import hashlib
 import html
 import json
+import re
 from datetime import datetime, timezone
 from urllib.parse import urlsplit, parse_qsl, urlencode
 
@@ -56,6 +57,8 @@ def price_text(price, copy):
 def unit_price(item):
     if item.get('id')=='rakuten-lifedrinkcompany-10000022' and isinstance(item.get('price_yen'),(int,float)):
         return '<p class="unit-price">約'+str((Decimal(str(item['price_yen']))/48).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP))+'円〜 / 本（48本・送料別）</p>'
+    if item.get('id') in ('rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956') and isinstance(item.get('price_yen'),(int,float)) and re.search(r'50\s*袋', str(item.get('title',''))):
+        return '<p class="unit-price">1袋'+str((Decimal(str(item['price_yen']))/50).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP))+'円（50袋・送料等別）</p>'
     return ''
 
 
