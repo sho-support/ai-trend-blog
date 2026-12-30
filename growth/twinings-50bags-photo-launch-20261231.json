@@ -45,6 +45,8 @@
     "public_proof_verified": true,
     "pre_mutation_claim": true,
     "claim_commit_prefix": "04aebba",
-    "post_reconciled": false
+    "post_reconciled": true,
+    "post_reconciliation_run": 52859891831,
+    "post_reconciliation_job": 163638421083
   }
 }
