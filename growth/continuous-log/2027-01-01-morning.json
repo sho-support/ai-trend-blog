@@ -2,13 +2,13 @@
   "date_jst": "2027-01-01",
   "weekday": "金",
   "session": "morning",
-  "checked_at_utc": "2026-12-31 23:13:18 UTC",
-  "state": "article_prepared_and_pinned_revised_verification_running",
+  "checked_at_utc": "2026-12-31 23:17:54 UTC",
+  "state": "new_purchase_judgment_article_published_and_verified",
   "scope": {
     "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
     "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
     "new_articles_prepared_this_run": 1,
-    "new_articles_verified_published_this_run": 0,
+    "new_articles_verified_published_this_run": 1,
     "x_sent_this_run": 0,
     "x_total_today": 0,
     "pinterest_sent_this_run": 0,
@@ -16,7 +16,9 @@
     "paid_ads": false,
     "gemini_restarted": false,
     "credentials_read_or_displayed": false,
-    "other_customer_changes": false
+    "other_customer_changes": false,
+    "public_article_source_count": 11,
+    "new_articles_total_today": 1
   },
   "handover": {
     "plan_blob": "db6b6f605c9910ddab94f4a9628d9b0890432fdc",
@@ -155,7 +157,12 @@
       "note": "ページ読み込みタイムアウト後も該当2商品名と価格が実画面に表示。六袋のレビュー件数はfeedの170と取得時刻差。6袋のdocument_http_status=200、2袋はCI直リンク200。実購入・アフィリエイトクリックなし。"
     },
     "photo_rights": "楽天公式API許可済みサイト内商品写真2点のみ。SNSの転載許可とは別。",
-    "links": "トップ、記事一覧、洗濯洗剤カテゴリ、両商品詳細、単価計算プリセット/戻る、関連記事"
+    "links": "トップ、記事一覧、洗濯洗剤カテゴリ、両商品詳細、単価計算プリセット/戻る、関連記事",
+    "published": true,
+    "merchant_http_status": [
+      200,
+      200
+    ]
   },
   "deployment": {
     "branch": "improve/sarasa-purchase-intent-20270101",
@@ -169,8 +176,412 @@
     "current_candidate_ref": "80359c08b19371781bd9dcb82efcefb9174ec20d",
     "current_host_commit": "650a2a682efc9635d986bdde8d77c215e275c69b",
     "current_run": 53053668291,
-    "conclusion": "in_progress",
-    "verification_pending": true
+    "conclusion": "success",
+    "verification_pending": false,
+    "current_job": 164281791637,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/53053668291",
+    "steps_success": 35,
+    "lineage": {
+      "ahead": 3,
+      "behind": 0,
+      "files": 7
+    },
+    "raw_title_fixed": "raw bytes decoded UTF-8/Shift_JIS/EUC-JP; actual CI raw title returned true for both 200 direct pages. Browser independent product titles/prices corroborate. First failed run did not deploy.",
+    "qa": [
+      {
+        "mode": "pre",
+        "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+        "expected_current_ids": [
+          "rakuten-rakuten24-11342491",
+          "rakuten-rakuten24-11342601"
+        ],
+        "merchant": [
+          {
+            "url": "https://item.rakuten.co.jp/rakuten24/612861/",
+            "status": 200,
+            "final_path": "/rakuten24/612861/",
+            "exact": true,
+            "raw_product_title_visible": true,
+            "independent_browser_product": {
+              "title": "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×2セット)【さらさ】",
+              "price_yen": 3980
+            },
+            "check_date": "2027-01-01"
+          },
+          {
+            "url": "https://item.rakuten.co.jp/rakuten24/612862/",
+            "status": 200,
+            "final_path": "/rakuten24/612862/",
+            "exact": true,
+            "raw_product_title_visible": true,
+            "independent_browser_product": {
+              "title": "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×6セット)【さらさ】",
+              "price_yen": 10340
+            },
+            "check_date": "2027-01-01"
+          }
+        ],
+        "results": [
+          {
+            "width": 320,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 360,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 375,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 390,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 414,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 600,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 768,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1024,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1280,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1440,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          }
+        ],
+        "links": [
+          "/products/",
+          "/products/stories/",
+          "/products/nichiyohin-matome.html",
+          "/products/items/rakuten-rakuten24-11342491.html",
+          "/products/items/rakuten-rakuten24-11342601.html"
+        ],
+        "expiry": {
+          "one_expired_hidden": true,
+          "both_expired_hidden": true,
+          "recovery": true
+        },
+        "real_affiliate_click_performed": false,
+        "analytics_received_claimed": false
+      },
+      {
+        "mode": "public",
+        "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+        "expected_current_ids": [
+          "rakuten-rakuten24-11342491",
+          "rakuten-rakuten24-11342601"
+        ],
+        "merchant": [],
+        "results": [
+          {
+            "width": 320,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 390,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          },
+          {
+            "width": 1440,
+            "status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+            "exact_live_cards": 2,
+            "photos_loaded": 2,
+            "rows": 2,
+            "sources": 6,
+            "related": true,
+            "tool": true,
+            "unit_yen": [
+              1990,
+              1723.33
+            ],
+            "boundary": [
+              1600,
+              1601
+            ],
+            "reset": true,
+            "overflow": false,
+            "qa": true
+          }
+        ],
+        "links": [
+          "/products/",
+          "/products/stories/",
+          "/products/nichiyohin-matome",
+          "/products/items/rakuten-rakuten24-11342491",
+          "/products/items/rakuten-rakuten24-11342601"
+        ],
+        "expiry": null,
+        "real_affiliate_click_performed": false,
+        "analytics_received_claimed": false
+      }
+    ],
+    "existing_regressions": "category texts; unit calculator and input boundary; three earlier guides; Yokumoku; UCC; expiry/recovery; contextual preset/QA; Taiyo; Twinings; all passed. Public 320/390/1440 and sitemap notification success does not establish indexing.",
+    "public_top_widths": [
+      {
+        "width": 320,
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "purchase_cards": 3,
+        "photos_loaded": 22,
+        "photos_observed": 29
+      },
+      {
+        "width": 390,
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "purchase_cards": 3,
+        "photos_loaded": 24,
+        "photos_observed": 29
+      },
+      {
+        "width": 1440,
+        "http_status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+        "overflow": false,
+        "purchase_cards": 3,
+        "photos_loaded": 27,
+        "photos_observed": 29
+      }
+    ],
+    "public_feed": {
+      "http_status": 200,
+      "updated_at": "2027-01-01T02:10:02.263580+09:00",
+      "items": 1166,
+      "expired_items": 0
+    }
   },
   "measurement": {
     "search_clicks": null,
@@ -180,13 +591,13 @@
     "reason": "金曜の実行で今回は未取得。直近楽天アカウント合計69クリック・発生報酬0円は当サイト単独帰属/確定報酬ではない。QA、GAタグ、サイトマップ通知を集客・検索登録と扱わない。"
   },
   "next": [
-    "修正済みCIの公開前10幅と公開後実HTTP・canonical・商品写真/購入枠・単価/入口を完了確認し、このログに結果更新。",
-    "1/1当日の新規記事はこの1本のみ。1/2の配信は同日/24h/14日制限・投稿権利・最新公開と履歴を再照合後のみ。SNS用写真の許可は別、許諾無ければ自作比較図。",
-    "PinterestはBuffer本人の実在channel/board確認までは未送信。1/3 日曜実取得指標を分けて改善。"
+    "1/1夕方にfeed、公開、履歴、単価ツール再点検。新規2本目は禁止。",
+    "1/2の火木土枠では未紹介優先。さらさ記事の配信候補について、最新feed、公開、14日/24h/当日1件制限、権利を再確認。許諾画像がなければ自作比較図。専用manifest/attempt_started receipt・送信後sent/externalLink/image確認を守る。",
+    "PinterestはBuffer本人の実在channel/board確認までは未送信。1/3日曜に実取得指標の区別と改善。"
   ],
   "unresolved": [
-    "修正CI公開前後結果待ち",
-    "集客と売上の実数は未取得",
-    "Pinterest未接続"
+    "検索クリック/GA訪問/販売店クリック/モノより単独確定報酬の実測未取得、0としない",
+    "Pinterest未接続、同じ接続依頼繰返しなし",
+    "トップの下方の遅延読込画像全数は未確認（新記事2写真は全13レンダリングでdecode確認）"
   ]
 }
