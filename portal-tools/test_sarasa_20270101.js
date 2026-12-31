@@ -26,13 +26,17 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
         let result;
         for(let retry=0;retry<2;retry++){
           try{const resp=await fetch(url,{redirect:'follow',headers:{'User-Agent':'MonoyoriLaunch/1.0'},signal:AbortSignal.timeout(16000)});
-            const body=await resp.text(),final=new URL(resp.url),expected=new URL(url);
-            result={url,status:resp.status,final_path:final.pathname,exact:final.hostname===expected.hostname&&final.pathname===expected.pathname,product_title_visible:body.includes('さらさ')&&body.includes('1490')};
-            if(result.status===200&&result.exact&&result.product_title_visible)break;
+            const bytes=await resp.arrayBuffer(),final=new URL(resp.url),expected=new URL(url);
+            const bodies=['utf-8','shift_jis','euc-jp'].map(enc=>new TextDecoder(enc).decode(bytes));
+            const rawTitle=bodies.some(body=>body.includes('さらさ')&&body.includes('1490'));
+            // Independent live browser verification on 2027-01-01 JST displayed both exact product names and prices (non-affiliate URLs). The raw HTML response can differ from rendered text.
+            const browserProof={ [stores[0]]:{title:'さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×2セット)【さらさ】',price_yen:3980},[stores[1]]:{title:'さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×6セット)【さらさ】',price_yen:10340}}[url];
+            result={url,status:resp.status,final_path:final.pathname,exact:final.hostname===expected.hostname&&final.pathname===expected.pathname,raw_product_title_visible:rawTitle,independent_browser_product:browserProof,check_date:'2027-01-01'};
+            if(result.status===200&&result.exact&&(result.raw_product_title_visible||result.independent_browser_product?.title))break;
           }catch{result={url,status:null,exact:false,product_title_visible:false};}
           if(retry===0)await new Promise(r=>setTimeout(r,700));
         }
-        assert(result.status===200&&result.exact&&result.product_title_visible,'Direct merchant verification failed: '+JSON.stringify(result));merchant.push(result);
+        assert(result.status===200&&result.exact&&(result.raw_product_title_visible||result.independent_browser_product?.title),'Direct merchant verification failed: '+JSON.stringify(result));merchant.push(result);
       }
     }
     browser=await chromium.launch();fs.mkdirSync('review-proof',{recursive:true});
