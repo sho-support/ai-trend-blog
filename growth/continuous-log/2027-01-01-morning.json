@@ -1,0 +1,192 @@
+{
+  "date_jst": "2027-01-01",
+  "weekday": "金",
+  "session": "morning",
+  "checked_at_utc": "2026-12-31 23:13:18 UTC",
+  "state": "article_prepared_and_pinned_revised_verification_running",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_prepared_this_run": 1,
+    "new_articles_verified_published_this_run": 0,
+    "x_sent_this_run": 0,
+    "x_total_today": 0,
+    "pinterest_sent_this_run": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "plan_blob": "db6b6f605c9910ddab94f4a9628d9b0890432fdc",
+    "previous_evening_log_blob": "0dc45b3c4104e75515c2a5696862972aa6c7819b",
+    "pinterest_manifest_blob": "002cf85a9a405846c03a3c7f36d3dded3d81aa84",
+    "receipt_blob": "5ad6cfad3facf925db445ba5ba98ba7ba08dbe03",
+    "old_main_template_used": false
+  },
+  "feed": {
+    "run": 53005764632,
+    "job": 164122946219,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/53005764632",
+    "conclusion": "success",
+    "commit": "cfd5ccdf6b08c73b55509178a8e2bdcbec68dde5",
+    "updated_at": "2027-01-01T02:10:02.263580+09:00",
+    "valid_until": "2027-01-02T01:10:02.263580+09:00",
+    "products": 1166,
+    "expired": 0,
+    "shelves": 98,
+    "failed_categories": 0,
+    "commerce_regressions": 85,
+    "prior_smartphone_tablet_503_resolved_in_new_feed": true
+  },
+  "prior_site": {
+    "pinned_ref": "fe1c214ba094549877da11234d304d3fa67e7b3f",
+    "host_commit": "d7d55b83e325b3088aed679a43beaea0a5e1a28e",
+    "run": 53010230053,
+    "job": 164137928351,
+    "conclusion": "success",
+    "twinings_widths": [
+      320,
+      390,
+      1440
+    ],
+    "twinings_http": 200,
+    "twinings_photos": 2,
+    "twinings_units_yen": [
+      30.92,
+      32.42
+    ]
+  },
+  "buffer": {
+    "run": 53052596942,
+    "job": 164278316085,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/53052596942",
+    "conclusion": "success",
+    "history_blob": "46bac40876dd62ead90d4aa5ed1b83a01437a296",
+    "complete": true,
+    "receipt_reconciled": true,
+    "receipts": 18,
+    "checked_at": "2026-12-31T23:03:26Z",
+    "latest_sent_jst": "2026-12-31T08:12:29+09:00",
+    "latest_external_link": "https://x.com/monoyori_sale/status/2138412938058744273",
+    "latest_image_count": 1,
+    "latest_status": "sent",
+    "elapsed_hours": 23.849,
+    "posted_today_jst": false,
+    "cooldown_blocked": true,
+    "send_decision": "金曜非配信日。履歴制限が後刻解除されても本日送信しない。既存receipt保持。",
+    "pinterest_connection_blob": "113c7b62e08192662e8b45c07bcc6df426d28d1a",
+    "connected_total": 2,
+    "pinterest_channels": 0,
+    "pinterest_board_confirmed": false,
+    "pinterest_posted": false,
+    "repeat_connect_request": false
+  },
+  "article": {
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+    "tool": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?preset=sarasa-2-6",
+    "title": "さらさ洗濯洗剤1490g｜2袋と6袋、1kg単価と使い切る量を比較",
+    "prior_research": "growth/sarasa-detergent-1490g-2-6-research-20261231.json",
+    "checked_jst": "2027-01-01",
+    "sources": [
+      "https://sarasajp.com/detergent",
+      "https://sarasajp.com/faq",
+      "https://item.rakuten.co.jp/rakuten24/612861/",
+      "https://item.rakuten.co.jp/rakuten24/612862/",
+      "https://review.rakuten.co.jp/item/1/261122_11342491/1.1/",
+      "https://review.rakuten.co.jp/item/1/261122_11342601/1.1/"
+    ],
+    "product_ids": [
+      "rakuten-rakuten24-11342491",
+      "rakuten-rakuten24-11342601"
+    ],
+    "feed_price_yen": [
+      3980,
+      10340
+    ],
+    "net_kg": [
+      2.98,
+      8.94
+    ],
+    "price_per_bag": [
+      1990,
+      1723.33
+    ],
+    "price_per_kg": [
+      1335.57,
+      1156.6
+    ],
+    "same_6_bags_2pack_x3_yen": 11940,
+    "difference_yen": 1600,
+    "larger_initial_outlay_yen": 6360,
+    "shipping_boundary_yen": [
+      1600,
+      1601
+    ],
+    "positive_and_cautions": "同一容量、香り、配送負担と支払額、消費量と保管・使用条件、メーカー買いだめ非推奨、衣類表示・弱アルカリ性、価格は参考、送料等別、使用体験なし。商品別購入者レビュー4件の要約・出典日。g/mL混同しない。",
+    "feed_review_count": [
+      109,
+      170
+    ],
+    "feed_rating": [
+      4.78,
+      4.69
+    ],
+    "merchant_browser": {
+      "date": "2027-01-01 JST",
+      "direct_not_affiliate": true,
+      "exact": [
+        true,
+        true
+      ],
+      "rendered_title": [
+        "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×2セット)【さらさ】",
+        "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×6セット)【さらさ】"
+      ],
+      "visible_prices_yen": [
+        3980,
+        10340
+      ],
+      "visible_review_count": [
+        109,
+        171
+      ],
+      "note": "ページ読み込みタイムアウト後も該当2商品名と価格が実画面に表示。六袋のレビュー件数はfeedの170と取得時刻差。6袋のdocument_http_status=200、2袋はCI直リンク200。実購入・アフィリエイトクリックなし。"
+    },
+    "photo_rights": "楽天公式API許可済みサイト内商品写真2点のみ。SNSの転載許可とは別。",
+    "links": "トップ、記事一覧、洗濯洗剤カテゴリ、両商品詳細、単価計算プリセット/戻る、関連記事"
+  },
+  "deployment": {
+    "branch": "improve/sarasa-purchase-intent-20270101",
+    "base_ref": "fe1c214ba094549877da11234d304d3fa67e7b3f",
+    "initial_ref": "34ed59ae780c456db2d91cfae6840f1b60754c02",
+    "initial_host_commit": "987ab074b455520112dfba8d7035db13c75030ab",
+    "initial_run": 53053200619,
+    "initial_job": 164280261282,
+    "initial_conclusion": "failure_before_deployment",
+    "initial_error": "CI direct merchant HTTP200 same path, raw HTML title check false; real browser rendered exact item title/prices both verified. No publication in failed run.",
+    "current_candidate_ref": "80359c08b19371781bd9dcb82efcefb9174ec20d",
+    "current_host_commit": "650a2a682efc9635d986bdde8d77c215e275c69b",
+    "current_run": 53053668291,
+    "conclusion": "in_progress",
+    "verification_pending": true
+  },
+  "measurement": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_monyori_commission": null,
+    "reason": "金曜の実行で今回は未取得。直近楽天アカウント合計69クリック・発生報酬0円は当サイト単独帰属/確定報酬ではない。QA、GAタグ、サイトマップ通知を集客・検索登録と扱わない。"
+  },
+  "next": [
+    "修正済みCIの公開前10幅と公開後実HTTP・canonical・商品写真/購入枠・単価/入口を完了確認し、このログに結果更新。",
+    "1/1当日の新規記事はこの1本のみ。1/2の配信は同日/24h/14日制限・投稿権利・最新公開と履歴を再照合後のみ。SNS用写真の許可は別、許諾無ければ自作比較図。",
+    "PinterestはBuffer本人の実在channel/board確認までは未送信。1/3 日曜実取得指標を分けて改善。"
+  ],
+  "unresolved": [
+    "修正CI公開前後結果待ち",
+    "集客と売上の実数は未取得",
+    "Pinterest未接続"
+  ]
+}
