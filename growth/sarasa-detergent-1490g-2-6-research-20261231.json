@@ -1,0 +1,119 @@
+{
+  "date_jst": "2026-12-31",
+  "status": "research_complete_publication_pending",
+  "publication_target_jst": "2027-01-01",
+  "published": false,
+  "send_enabled": false,
+  "proposed_slug": "sarasa-detergent-1490g-2-6-pack-cost",
+  "proposed_title": "さらさ液体洗濯洗剤1490g、2袋と6袋の1kg単価は？まとめ買い前に使い切る量も確認",
+  "scope": "通常のさらさ液体洗濯洗剤・同一容量1490g詰め替え・同一販売店楽天24。大人のさらさ・柔軟剤と混同しない。",
+  "feed": {
+    "commit": "b71c61e12a1f2402eb95df5460435fe4873d4050",
+    "updated_at": "2026-12-31T10:42:14.927517+09:00",
+    "offers": [
+      {
+        "id": "rakuten-rakuten24-11342491",
+        "title": "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×2セット)【さらさ】",
+        "seller": "楽天24",
+        "reference_price_yen": 3980,
+        "review_count": 109,
+        "review_average": 4.78,
+        "expires_at": "2027-01-01T09:42:14.927517+09:00",
+        "approved": true,
+        "affiliate": true,
+        "site_photo_present": true,
+        "merchant_url": "https://item.rakuten.co.jp/rakuten24/612861/"
+      },
+      {
+        "id": "rakuten-rakuten24-11342601",
+        "title": "さらさ 洗濯洗剤 液体 ほのかでやさしい柑橘系の香り 詰め替え 1490g(1490g×6セット)【さらさ】",
+        "seller": "楽天24",
+        "reference_price_yen": 10340,
+        "review_count": 170,
+        "review_average": 4.69,
+        "expires_at": "2027-01-01T09:42:14.927517+09:00",
+        "approved": true,
+        "affiliate": true,
+        "site_photo_present": true,
+        "merchant_url": "https://item.rakuten.co.jp/rakuten24/612862/"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://sarasajp.com/detergent",
+      "type": "manufacturer",
+      "verified_jst": "2026-12-31",
+      "findings": "ほのかな柑橘系の香り、蛍光増白剤・漂白剤・着色料無添加の洗濯洗剤。無添加はすべての成分を指すのではない。肌への安全を保証しない。"
+    },
+    {
+      "url": "https://sarasajp.com/faq",
+      "type": "manufacturer",
+      "verified_jst": "2026-12-31",
+      "findings": "直射日光、低温、高温を避け、購入後は早めに使用し、買いだめせず使用頻度に合わせて購入を推奨。使用期限は案内していない。弱アルカリ性で水洗い不可・中性表示の衣類には使用しない。現行自動投入FAQと販売店記載の使用量に差があるため特定バージョンの表示を優先し、洗濯1回単価は掲載しない。"
+    },
+    {
+      "url": "https://item.rakuten.co.jp/rakuten24/612861/",
+      "type": "retailer",
+      "verified_jst": "2026-12-31",
+      "findings": "1490g×2セットの商品名・内容量確認。販売価格はfeed参照。"
+    },
+    {
+      "url": "https://item.rakuten.co.jp/rakuten24/612862/",
+      "type": "retailer",
+      "verified_jst": "2026-12-31",
+      "findings": "楽天レビューから正しい6セットの販売ページ導線を照合、直接ページのHTTP200と画像デコードは未確認。公開前にCIで検証する。"
+    },
+    {
+      "url": "https://review.rakuten.co.jp/item/1/261122_11342491/1.1/",
+      "type": "retailer_customer_reviews",
+      "verified_jst": "2026-12-31",
+      "findings": "109件4.78。2026/11/05の投稿は重い商品を配送で受け取れる利便性、2026/05/15の投稿は香りが穏やかとの主観。実機使用ではない。"
+    },
+    {
+      "url": "https://review.rakuten.co.jp/item/1/261122_11342601/1.1/",
+      "type": "retailer_customer_reviews",
+      "verified_jst": "2026-12-31",
+      "findings": "170件4.69。2026/12/27投稿に重い商品を届けてもらえる利便性、2026/10/08投稿にポイント還元を含めた価格とクーポンのみの価格の評価が異なるという注意。個人の感想で現時点の店舗最安保証ではない。"
+    }
+  ],
+  "calculation": {
+    "total_g": [
+      2980,
+      8940
+    ],
+    "per_bag_yen": [
+      1990,
+      1723.33
+    ],
+    "per_kg_yen": [
+      1335.57,
+      1156.6
+    ],
+    "equal_six_bag_reference_price_yen": [
+      11940,
+      10340
+    ],
+    "equal_yen_difference": 1600,
+    "extra_initial_payment_yen": 6360,
+    "excludes": "送料、クーポン、ポイント、購入制限、将来価格の変動。2袋3回購入は同じ商品代が続くと仮定した例。"
+  },
+  "draft_sections": [
+    "結論：普段の消費量・保管場所を先に確認。2袋は支払いと在庫を抑え、6袋は参考1kg単価が低いがメーカーの買いだめ非推奨に注意。",
+    "1490g×2/6・総重量・商品代・1袋と1kg単価を同じ条件で表にする。送料込みの同じ袋数比較は単価ツールに接続。",
+    "長所：同一容量と同じ香り、配送の利便性。注意：6袋の総量、初回支払額、保管条件、衣類表示、香りの好み。",
+    "口コミ確認日と商品別件数・平均を分離し、個人の意見を要約。実測レビューなし。",
+    "使用頻度を実際の消費期間から判断し、密度が未確認のgとmLで洗濯回数を計算しない。価格は現在の店頭条件に従う。"
+  ],
+  "related": [
+    "/products/stories/taiyo-toilet-paper-100m-120m",
+    "/products/tools/unit-price"
+  ],
+  "photo_policy": "楽天APIの承認済み商品写真はサイト内の購入導線のみ。SNS画像の権利は未確認・送信不可。",
+  "before_publication": [
+    "2027-01-01現行固定refから作業、既存記事数と日次ログを確認し新規1本まで。",
+    "当日のfeedの価格・口コミ・期限・商品ID、直接販売URL、二つの同一商品写真のHTTP/decode・購入導線を確認。",
+    "2/6袋プリセットの数量・送料境界・不正値・リセット・canonical・関連記事・320/390/1440等PCスマホ検証、古いmain巻き戻しなし。",
+    "いずれかの条件不足なら新規公開せず実質改善。"
+  ]
+}
