@@ -59,6 +59,9 @@ def unit_price(item):
         return '<p class="unit-price">約'+str((Decimal(str(item['price_yen']))/48).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP))+'円〜 / 本（48本・送料別）</p>'
     if item.get('id') in ('rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956') and isinstance(item.get('price_yen'),(int,float)) and re.search(r'50\s*袋', str(item.get('title',''))):
         return '<p class="unit-price">1袋'+str((Decimal(str(item['price_yen']))/50).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP))+'円（50袋・送料等別）</p>'
+    sarasa={'rakuten-rakuten24-11342491':2,'rakuten-rakuten24-11342601':6}.get(item.get('id'))
+    if sarasa and isinstance(item.get('price_yen'),(int,float)) and re.search(r'1490g\s*[×x]\s*'+str(sarasa)+r'\s*セット',str(item.get('title',''))):
+        return '<p class="unit-price">1袋'+str((Decimal(str(item['price_yen']))/sarasa).quantize(Decimal('0.01'),rounding=ROUND_HALF_UP))+'円（1490g・送料等別）</p>'
     return ''
 
 

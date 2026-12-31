@@ -12,6 +12,7 @@ BODY = r'''
 <p id="unit-length-note" hidden>総延長は1巻の長さ×巻数で入力します（例：100m×24巻＝2,400m、120m×24巻＝2,880m）。初期値は一般的な計算例で、特定商品の販売価格ではありません。1枚と2枚重ね、紙幅、品質の違いは単価だけで判断しないでください。</p>
 <p class="small-text">初期値は計算例です。特定商品の現在価格・販売条件を示すものではありません。入力内容はサーバーに送信しません。</p><section id="unit-preset-note" class="unit-option" hidden aria-label="記事の計算例"><h2>36杯と216杯を比較</h2><p>2026年12月25日に確認したUCC公式通販の商品代（36杯1,547円／216杯7,980円）を初期入力しています。現在価格ではありません。1個を1杯として、送料と実際の注文金額を入力し直してください。</p><p><a href="../stories/ucc-shokunin-drip-216-cup-cost#main">元の記事の価格・消費日数・購入先に戻る →</a></p></section>
 <section id="unit-tea-note" class="unit-option" hidden aria-label="紅茶の記事の計算例"><h2>紅茶50袋を2種類で比較</h2><p>2026年12月30日取得の楽天参考商品代を初期入力。A：アールグレイ1,546円／B：ベストファイブ1,621円、各50袋。現在価格ではありません。送料と実際の注文金額を変更してください。</p><p><a href="../stories/twinings-earl-grey-best-five-50-bags#main">元の記事の写真・購入条件に戻る →</a></p></section>
+<section id="unit-sarasa-note" class="unit-option" hidden aria-label="洗濯洗剤の記事の計算例"><h2>さらさ1490g・2袋と6袋を比較</h2><p>2027年1月1日の楽天参考商品代、2袋3,980円／6袋10,340円。現在価格ではありません。各袋1490gで容量を揃え、最新の注文金額と送料を入力してください。</p><p><a href="../stories/sarasa-detergent-1490g-2-6-pack-cost#main">元の記事の1kg単価・購入条件に戻る →</a></p></section>
 <form id="unit-form">
 <div class="unit-panels">
 <section class="unit-option"><h2 id="unit-option-a">候補A</h2>
@@ -33,6 +34,7 @@ BODY = r'''
 <noscript><p>入力して比較するにはJavaScriptを有効にしてください。計算式：商品代＋送料−適用できる値引き。その総額を本数・個数で割ります。100m単価は総額÷総延長（m）×100です。</p></noscript>
 <details open><summary>同じ条件で比べるための確認点</summary><ul><li>500mlと1Lなど容量の違う商品は、1本単価だけでは比較できません。同じ容量に揃えてください。</li><li>セット数ではなく、実際の合計本数・個数を入力してください。長さの比較では、同じ紙質・幅・枚重ねなどの条件を確認し、合計長さ（m）を入力します。</li><li>クーポンは対象商品・最低購入額・利用上限を確認し、使えるものだけ入力します。</li><li>ポイントは付与条件や期限があるため、支払総額から自動で差し引きません。</li><li>小数点以下2桁の表示は四捨五入。比較は丸める前の値を使います。</li></ul></details>
 <h2>計算のあとに、買う前の条件も確認</h2>
+<p><a href="../stories/sarasa-detergent-1490g-2-6-pack-cost">さらさ1490g：2袋・6袋の重量単価と使い切る量 →</a></p>
 <p><a href="../stories/twinings-earl-grey-best-five-50-bags">トワイニング紅茶50袋：1袋単価と5種類の違い →</a></p>
 <p><a href="../stories/taiyo-toilet-paper-100m-120m">トイレットペーパー100mと120m：紙の長さ・ミシン目・保管場所を比較 →</a></p>
 <p><a href="../stories/ucc-shokunin-drip-216-cup-cost">ドリップコーヒー36杯・216杯：送料込み単価と使い切る日数 →</a></p>
@@ -43,8 +45,8 @@ BODY = r'''
 <script>
 (()=>{'use strict';const form=document.getElementById('unit-form'),verdict=document.getElementById('unit-verdict');
 const yen=n=>n.toLocaleString('ja-JP',{minimumFractionDigits:2,maximumFractionDigits:2});
-const params=new URLSearchParams(location.search),coffee=params.get('preset')==='ucc-36-216',tea=params.get('preset')==='twinings-50',lengthMode=!coffee&&!tea&&params.get('basis')==='100m';
-const scale=lengthMode?100:1,unitLabel=lengthMode?'100mあたり':tea?'1袋あたり':'1個あたり',quantityLabel=lengthMode?'m':tea?'袋':'個';
+const params=new URLSearchParams(location.search),coffee=params.get('preset')==='ucc-36-216',tea=params.get('preset')==='twinings-50',sarasa=params.get('preset')==='sarasa-2-6',lengthMode=!coffee&&!tea&&!sarasa&&params.get('basis')==='100m';
+const scale=lengthMode?100:1,unitLabel=lengthMode?'100mあたり':(tea||sarasa)?'1袋あたり':'1個あたり',quantityLabel=lengthMode?'m':(tea||sarasa)?'袋':'個';
 function setExample(preset){for(const [id,value] of Object.entries(preset)){const input=document.getElementById(id);input.defaultValue=String(value);input.value=String(value);}}
 if(lengthMode){document.getElementById('unit-heading').textContent='送料込み単価比較｜100mあたり、どちらがお得？';document.getElementById('unit-intro').textContent='長さの違う日用品のまとめ買いに。商品代・送料・値引き・総延長を入れると100mあたりを比較できます。';document.getElementById('unit-length-note').hidden=false;for(const p of ['a','b'])document.getElementById(p+'-count-label').textContent='総延長（m）';const link=document.getElementById('unit-mode-link');link.textContent='1本・1個あたりで比較する →';link.href=location.pathname;setExample({'a-price':3000,'a-count':2400,'b-price':3500,'b-count':2880});}
 function option(prefix){const fields=['price','ship','discount','count'].map(x=>document.getElementById(prefix+'-'+x));if(fields.some(x=>!x.value.trim()||!x.validity.valid))return null;const [p,s,d,n]=fields.map(x=>Number(x.value));if(d>p+s)return null;return {total:p+s-d,n,unit:(p+s-d)/n};}
@@ -60,6 +62,14 @@ if(tea){
   document.getElementById('unit-option-a').textContent='候補A：アールグレイ';
   document.getElementById('unit-option-b').textContent='候補B：ベストファイブ';
   for(const p of ['a','b'])document.getElementById(p+'-count-label').textContent='袋数';
+}
+if(sarasa){
+  setExample({'a-price':3980,'a-ship':0,'a-discount':0,'a-count':2,'b-price':10340,'b-ship':0,'b-discount':0,'b-count':6});
+  document.getElementById('unit-sarasa-note').hidden=false;
+  document.getElementById('unit-heading').textContent='さらさ1490g｜送料込み1袋単価比較';
+  document.getElementById('unit-option-a').textContent='候補A：2袋セット';
+  document.getElementById('unit-option-b').textContent='候補B：6袋セット';
+  for(const p of ['a','b'])document.getElementById(p+'-count-label').textContent='袋数（同じ1490g）';
 }
 form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',draw);form.addEventListener('reset',()=>setTimeout(draw,0));draw();})();
 </script>

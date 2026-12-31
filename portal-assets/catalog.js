@@ -63,6 +63,8 @@
     if(!Number.isFinite(x.price_yen))return '';
     if(x.id==='rakuten-lifedrinkcompany-10000022')return '<p class="unit-price">約'+(x.price_yen/48).toFixed(2)+'円〜 / 本（48本・送料別）</p>';
     if(['rakuten-rakutensokuhaimart-10028242','rakuten-rakutensokuhaimart-10019956'].includes(x.id)&&/50\s*袋/.test(String(x.title||'')))return '<p class="unit-price">1袋'+(x.price_yen/50).toFixed(2)+'円（50袋・送料等別）</p>';
+    const sarasa={'rakuten-rakuten24-11342491':2,'rakuten-rakuten24-11342601':6}[x.id];
+    if(sarasa&&new RegExp('1490g\\s*[×x]\\s*'+sarasa+'\\s*セット').test(String(x.title||'')))return '<p class="unit-price">1袋'+(x.price_yen/sarasa).toFixed(2)+'円（1490g・送料等別）</p>';
     return '';
   };
   function cardNotes(copy){return (copy.card_reason?'<p class="card-reason"><span>選ぶ理由</span>'+esc(copy.card_reason)+'</p>':'')+(copy.card_caution?'<p class="card-caution"><span>確認したい点</span>'+esc(copy.card_caution)+'</p>':'');}

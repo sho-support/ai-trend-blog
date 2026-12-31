@@ -161,6 +161,27 @@ STORIES.insert(0, dict(slug=TEA_SLUG, id=TEA_IDS[0], published='2026-12-30', upd
  ('楽天市場：アールグレイ50袋の購入者投稿（12月30日確認）','https://review.rakuten.co.jp/item/1/421663_10028242/1.1/')
  ]))
 
+
+SARASA_SLUG = 'sarasa-detergent-1490g-2-6-pack-cost'
+SARASA_IDS = ('rakuten-rakuten24-11342491','rakuten-rakuten24-11342601')
+STORIES.insert(0,dict(slug=SARASA_SLUG,id=SARASA_IDS[0],published='2027-01-01',updated='2027-01-01',
+ checked='2027年1月1日（メーカー公式の商品仕様・保管FAQ、楽天24の2袋・6袋の商品情報と口コミ、公式API参考価格を照合）',
+ title='さらさ洗濯洗剤1490g｜2袋と6袋、1kg単価と使い切る量を比較',
+ intro='楽天24の同じ液体洗剤1490gを2袋・6袋で比較。6袋は参考1kg単価が低い一方、支払額・保管量が大きくなります。メーカーの買いだめを避ける案内も踏まえて選びます。',
+ sections=[
+ ('少量を使い切りたいなら2袋、購入量は普段の消費から決める','通常の液体さらさはほのかな柑橘系の香りが特徴。同じサイズの詰め替えなので、使い慣れた洗剤を比較できます。2袋は内容量2.98kg、6袋は8.94kg（いずれも中身のみ）で、6袋は初回の参考商品代も6,360円多い計算です。初めて使う人や消費がゆっくりな家庭は、もっと小さい購入量も検討してください。メーカーは買いだめを避け、早めに使うことを案内しています。'),
+ ('使い切るまでの期間は、実際に1袋を何日で使うかで判断','先に家で1袋を使い切る日数を記録してください。仮に1袋を20日で使っているなら、同じペースで2袋は40日、6袋は120日分です。これは購入量を考える仮定で、使用期限や推奨保管期間ではありません。使用頻度を増やす提案でもありません。メーカーは期限を案内しておらず、日光や極端な温度を避けて、購入後は早く使うよう求めています。残量・保管場所・次回の購入時期を確認しましょう。'),
+ ('購入者の声：配送の利便性と香り・価格条件','楽天24の2袋ページでは2026年11月5日付の投稿が重い洗剤を配送で受け取れる点、同年5月15日付は香りの穏やかさを評価。6袋ページの2026年12月27日付にも重い商品を届けてもらえる利便性を評価する声があり、同年10月8日付にはポイント還元を含めるかどうかで価格の評価が変わるとの意見がありました。2027年1月1日確認の一部投稿の要約です。API取得時のページ平均は2袋109件・4.78、6袋170件・4.69。集計対象は別の販売ページで、品質の優劣や配送日を保証しません。当サイトで使った感想ではありません。'),
+ ('衣類表示・香りと、購入時の金額を確認','メーカーは蛍光増白剤・漂白剤・着色料を加えていないと案内していますが、すべての成分が無添加という意味ではなく、肌への影響を保証するものでもありません。柔軟剤や大人のさらさとは別商品です。弱アルカリ性なので、水洗いできない衣類や中性洗剤指定の衣類には使わないようメーカーが案内しています。使用量は手元の製品表示と洗濯機の案内を確認。内容量gと投入量mLを同一視した洗濯1回単価は算出しません。送料、利用できるクーポン、配送日、在庫は注文画面で確認してください。')],
+ sources=[
+ ('さらさ公式：通常の液体洗濯洗剤の特徴','https://sarasajp.com/detergent'),
+ ('さらさ公式FAQ：保管・使用期限・衣類表示・成分','https://sarasajp.com/faq'),
+ ('楽天24：1490g×2袋の商品説明','https://item.rakuten.co.jp/rakuten24/612861/'),
+ ('楽天24：1490g×6袋の商品説明','https://item.rakuten.co.jp/rakuten24/612862/'),
+ ('楽天市場：2袋の購入者投稿（1月1日確認）','https://review.rakuten.co.jp/item/1/261122_11342491/1.1/'),
+ ('楽天市場：6袋の購入者投稿（1月1日確認）','https://review.rakuten.co.jp/item/1/261122_11342601/1.1/')
+ ]))
+
 SHOPPER_SUMMARIES = {
  "ucc-shokunin-drip-216-cup-cost": ("同じブレンドを216杯。普段から飲む家庭のまとめ買い候補", "1杯7g、36杯×6個。カップごとに淹れられ、容量あたりの価格を比べやすい商品です。", "初めての味や消費がゆっくりな場合は36杯も比較。届く期限・送料・置き場所を確認。"),
  'tiger-wakuko-pcm-n080-morning-cups': ('朝の2杯を、使う分だけ。タイガー わく子0.8L', '外せるフタと広い口。給水と内側の手入れを重視する人の候補です。200mLなら容量上4杯分。', '写真はブロンドベージュ。色・送料・配送予定を購入先で確認してください。'),
@@ -192,6 +213,7 @@ def story_index(items,copies,prefix='stories/'):
         x=by_id.get(s['id'])
         if s['slug']==TAIYO_SLUG and not x: x=by_id.get(TAIYO_IDS[0])
         if s['slug']==TEA_SLUG and not x: x=by_id.get(TEA_IDS[1])
+        if s['slug']==SARASA_SLUG and not x: x=by_id.get(SARASA_IDS[1])
         photo=story_photo(s,x,copies[x['id']]) if x else ''
         out.append('<a class="story-card" href="'+prefix+s['slug']+'.html">'+photo+'<h3>'+e(s['title'])+'</h3><p>'+e(s['intro'])+'</p><p>商品紹介記事を読む →</p></a>')
     return '<section class="story-index"><p class="eyebrow">SHOPPING JOURNAL</p><h2>写真から気になった、その先へ。</h2><p>商品の特徴と買う前の確認点を紹介します。</p><div class="story-grid">'+''.join(out)+'</div></section>'
@@ -199,10 +221,23 @@ def story_index(items,copies,prefix='stories/'):
 def build_stories(items,copies,document,write):
     by_id={x['id']:x for x in items if live(x)};inventory=[]
     hub='products/stories/index.html'
-    write(hub,document('商品紹介ブログ・買う前の比較ガイド｜モノより',hub,'<h1>商品紹介ブログ・比較ガイド</h1>'+story_index(items,copies,prefix=''),depth=2,description='お菓子の手土産、炭酸水の1本単価、ドリップコーヒーの1杯単価、トイレットペーパーの100m単価、可変式ダンベルの口コミ。買う前に比較したい条件を写真付きで紹介します。'))
+    write(hub,document('商品紹介ブログ・買う前の比較ガイド｜モノより',hub,'<h1>商品紹介ブログ・比較ガイド</h1>'+story_index(items,copies,prefix=''),depth=2,description='お菓子の手土産、炭酸水の1本単価、ドリップコーヒーの1杯単価、トイレットペーパーの100m単価、洗濯洗剤の1kg単価、可変式ダンベルの口コミ。買う前に比較したい条件を写真付きで紹介します。'))
     inventory.append(inventory_entry(hub,STORIES))
     for s in STORIES:
         x=by_id.get(s['id']);path='products/stories/'+s['slug']+'.html'
+        if s['slug']==SARASA_SLUG:
+            offers=[by_id[i] for i in SARASA_IDS if i in by_id]
+            cover_item=offers[0] if offers else None
+            body='<article class="product-story"><p><a href="../">モノより</a> / 商品紹介ブログ</p><p class="eyebrow">SHOPPING JOURNAL · PR</p><h1>'+e(s['title'])+'</h1><p>'+e(s['intro'])+'</p><p class="small-text">2027-01-01公開／商品情報確認：'+e(s['checked'])+'。実使用レビューではありません。</p>'
+            body+='<section class="sarasa-current-offers"><h2>さらさ1490gの2袋・6袋を選ぶ</h2><p>楽天24の同一容量の液体洗剤。販売店の写真・取得時の参考価格（PR）。掲載がない商品は販売情報を確認できないため表示していません（売り切れとは限りません）。</p>'+cards(offers,copies).replace('href="items/','href="../items/')+'<p><a href="../nichiyohin-matome.html">ほかの洗濯洗剤の掲載商品を見る →</a></p></section>'
+            body+='<section class="sarasa-comparison"><h2>2袋と6袋の1kg単価（2027年1月1日の価格例）</h2><p>同一の楽天24・1490g詰め替えで、楽天公式API取得時の税込商品代を使用。送料・値引き・ポイントは含めない記録で、現在価格や他店の最安値を保証しません。表の右端は横スクロールで確認できます。</p><div style="max-width:100%;overflow-x:auto"><table style="min-width:500px"><caption>1袋単価＝商品代÷袋数、1kg単価＝商品代÷総重量（kg）</caption><thead><tr><th scope="col">セット</th><th scope="col">総重量</th><th scope="col">商品代</th><th scope="col">1袋単価</th><th scope="col">1kg単価</th></tr></thead><tbody><tr><th scope="row">2袋</th><td>2.98kg</td><td>3,980円</td><td>1,990.00円</td><td>1,335.57円</td></tr><tr><th scope="row">6袋</th><td>8.94kg</td><td>10,340円</td><td>1,723.33円</td><td>1,156.60円</td></tr></tbody></table></div><p>同じ6袋分を2袋セット3回で買うと仮定すれば11,940円。6袋セットとの差は商品代で1,600円です。2袋側の追加送料・値引きが0円なら、6袋側の追加送料が1,600円で同じ単価、1,601円なら2袋側が安くなります。価格が毎回同じとは限りません。自分の支払額を入力し、必要な量と保管場所も合わせて選んでください。</p><p class="story-detail-link"><a href="../tools/unit-price.html?preset=sarasa-2-6">送料込みの1袋単価をこの価格例で比較する →</a></p></section>'
+            body+=''.join('<section><h2>'+e(h)+'</h2><p>'+e(p)+'</p></section>' for h,p in s['sections'])
+            share_url=os.getenv('URL','https://sho-support.github.io/ai-trend-blog').rstrip('/')+'/'+path.removesuffix('.html')+'?utm_source=x&utm_medium=social&utm_campaign=reader_share'
+            body+='<p><a class="text-link" data-story-share href="https://twitter.com/intent/tweet?'+e(urlencode({'text':'[PR] '+s['title'],'url':share_url}),quote=True)+'" target="_blank" rel="noopener noreferrer">この記事をXでシェア ↗</a> · <a href="./">商品紹介ブログ一覧</a></p>'
+            body+='<section><h2>確認した情報源</h2><ul>'+''.join('<li><a href="'+e(u,quote=True)+'" target="_blank" rel="noopener noreferrer">'+e(t)+'</a></li>' for t,u in s['sources'])+'</ul></section><section><h2>関連記事</h2><p><a href="taiyo-toilet-paper-100m-120m.html">トイレットペーパー、総延長と保管場所で比較 →</a></p><p><a href="sparkling-water-case-cost.html">炭酸水の箱買い、単価と使い切る日数を比較 →</a></p></section></article>'
+            write(path,document(s['title']+'｜モノより',path,body,depth=2,description=s['intro'],image_url=cover_item.get('image') if cover_item else None,config={'mode':'story','kind':'laundry-detergent','ids':list(SARASA_IDS)},scripts=('catalog.js',),initial={'items':offers,'copies':copies},structured=[{'@type':'BlogPosting','headline':s['title'],'datePublished':s['published'],'dateModified':s['updated'],'author':{'@type':'Organization','name':'モノより'}}]))
+            inventory.append(inventory_entry(path,s))
+            continue
         if s['slug']==TEA_SLUG:
             offers=[by_id[i] for i in TEA_IDS if i in by_id]
             cover_item=offers[0] if offers else None
