@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-30T23:13:22.388242+00:00",
+  "checked_at": "2026-12-31T11:01:37.460378+00:00",
   "channel_id": "6aec855be29c69a1716f545b",
   "method": "buffer_api_read_only",
   "mutation_performed": false,
   "window_days": 15,
-  "window_start": "2026-12-15T23:13:22.388242+00:00",
+  "window_start": "2026-12-16T11:01:37.460378+00:00",
   "complete": true,
   "receipt_reconciled": true,
   "known_receipt_count": 18,
@@ -13,7 +13,7 @@
   "posted_today_jst": true,
   "dispatch_blocked": true,
   "last_sent_at": "2026-12-30T23:12:29.145Z",
-  "hours_since_last_sent": 0.015,
+  "hours_since_last_sent": 11.819,
   "cooldown_active": true,
   "posts": [
     {
