@@ -1,0 +1,341 @@
+{
+  "date_jst": "2026-12-31",
+  "weekday": "木",
+  "session": "evening",
+  "checked_at_utc": "2026-12-31 11:09:45 UTC",
+  "state": "read_only_buffer_reconciled_same_day_send_blocked_site_verified_next_article_researched",
+  "scope": {
+    "site": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+    "stories": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+    "new_articles_added_this_run": 0,
+    "public_article_count_verified": 10,
+    "x_sent_this_run": 0,
+    "x_total_today": 1,
+    "pinterest_sent_this_run": 0,
+    "new_cost_yen": 0,
+    "paid_ads": false,
+    "gemini_restarted": false,
+    "credentials_read_or_displayed": false,
+    "other_customer_changes": false
+  },
+  "handover": {
+    "plan_blob": "6ddaaa0f58c5ebcbcf6fb444de6c72fa3389d090",
+    "morning_log_blob": "c70781da19903f5d6c2368ac51d215d4307158b4",
+    "pinterest_manifest_read": true,
+    "receipt_preserved": true,
+    "receipt_blob": "5ad6cfad3facf925db445ba5ba98ba7ba08dbe03",
+    "old_main_template_used": false
+  },
+  "feed": {
+    "run": 52880578343,
+    "job": 163708017678,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52880578343",
+    "conclusion": "success",
+    "source_commit": "b71c61e12a1f2402eb95df5460435fe4873d4050",
+    "updated_at": "2026-12-31T10:42:14.927517+09:00",
+    "rows": 1155,
+    "expiry": "2027-01-01T09:42:14.927517+09:00",
+    "expired_count_at_check": 0,
+    "coverage_reported_rows": 97,
+    "non_ok_coverage_rows": 0,
+    "refresh_log_failed_categories": 1,
+    "partial_refresh_diagnosis": "スマホ・タブレット HTTP503 理由unknown、成功分97 coverage・1155件は全有効。原因は確定できず、モノよりの対象紅茶・食品・生活用品の公開/購入導線に影響は確認されない。対象外カテゴリへ新規APIリクエストを増やさず次回監視。",
+    "regressions": "85 commerce/storefront tests, editorial quality/billing-cap no API, 18 departments/98 shelves/referral safety passed.",
+    "offers": [
+      {
+        "id": "rakuten-lifedrinkcompany-10000022",
+        "price_yen": 2550,
+        "review_count": 18890,
+        "review_average": 4.65,
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      },
+      {
+        "id": "rakuten-rakutensokuhaimart-10028242",
+        "price_yen": 1546,
+        "review_count": 8,
+        "review_average": 4,
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      },
+      {
+        "id": "rakuten-rakutensokuhaimart-10019956",
+        "price_yen": 1621,
+        "review_count": 18,
+        "review_average": 4.67,
+        "approved": true,
+        "affiliate": true,
+        "photo_present": true
+      }
+    ]
+  },
+  "publication": {
+    "fixed_ref": "fe1c214ba094549877da11234d304d3fa67e7b3f",
+    "host_commit": "d7d55b83e325b3088aed679a43beaea0a5e1a28e",
+    "scheduled_run": 52883718571,
+    "job": 163718443458,
+    "conclusion": "success",
+    "steps_success": 33,
+    "url": "https://github.com/sho-support/sho-support.github.io/actions/runs/52883718571",
+    "public_ci_qa": {
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+      "expected_current_ids": [
+        "rakuten-rakutensokuhaimart-10028242",
+        "rakuten-rakutensokuhaimart-10019956"
+      ],
+      "results": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true,
+          "home": {
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+            "overflow": false,
+            "tea_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956"
+            ],
+            "tea_photos": 2,
+            "unit_yen": [
+              "1袋30.92円（50袋・送料等別）",
+              "1袋32.42円（50袋・送料等別）"
+            ],
+            "all_pick_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956",
+              "rakuten-lifedrinkcompany-10000022"
+            ],
+            "article_entry": true
+          }
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true,
+          "home": {
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+            "overflow": false,
+            "tea_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956"
+            ],
+            "tea_photos": 2,
+            "unit_yen": [
+              "1袋30.92円（50袋・送料等別）",
+              "1袋32.42円（50袋・送料等別）"
+            ],
+            "all_pick_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956",
+              "rakuten-lifedrinkcompany-10000022"
+            ],
+            "article_entry": true
+          }
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 4,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            30.92,
+            32.42
+          ],
+          "boundary": [
+            75,
+            76
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true,
+          "home": {
+            "http_status": 200,
+            "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+            "overflow": false,
+            "tea_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956"
+            ],
+            "tea_photos": 2,
+            "unit_yen": [
+              "1袋30.92円（50袋・送料等別）",
+              "1袋32.42円（50袋・送料等別）"
+            ],
+            "all_pick_ids": [
+              "rakuten-rakutensokuhaimart-10028242",
+              "rakuten-rakutensokuhaimart-10019956",
+              "rakuten-lifedrinkcompany-10000022"
+            ],
+            "article_entry": true
+          }
+        }
+      ],
+      "links": [
+        "/products/",
+        "/products/stories/",
+        "/products/tea"
+      ],
+      "expiry": null,
+      "real_merchant_click_performed": false,
+      "analytics_received_claimed": false
+    },
+    "additional_browser_qa": {
+      "desktop_width": 1363,
+      "home_canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+      "home_featured_exact_items": 3,
+      "home_loaded_photos": 3,
+      "home_purchase_links": 3,
+      "overflow": false,
+      "stories_count": 10,
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+      "article_canonical_confirmed": true,
+      "article_exact_photos": 2,
+      "article_purchase_links": 2,
+      "article_pricing_review_sources_related_and_tool": true,
+      "tool": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?preset=twinings-50",
+      "tool_canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+      "initial_unit_yen": [
+        30.92,
+        32.42
+      ],
+      "a_shipping_75": "same",
+      "a_shipping_76": "B 0.02 yen lower",
+      "zero_count_invalid": true,
+      "reset_confirmed": true,
+      "article_links": true,
+      "qa_query_used": true,
+      "actual_merchant_click_performed": false,
+      "qa_not_traffic": true
+    }
+  },
+  "sns": {
+    "read_only_run": 52952658525,
+    "job": 163945856944,
+    "url": "https://github.com/sho-support/ai-trend-blog/actions/runs/52952658525",
+    "conclusion": "success",
+    "history_blob": "d0dae46116a0f4b0eeaa3a0dff352cbeece6869c",
+    "checked_at": "2026-12-31T11:01:37.460378+00:00",
+    "history_complete": true,
+    "receipt_reconciled": true,
+    "known_receipt_count": 18,
+    "latest_sent_at": "2026-12-30T23:12:29.145Z",
+    "hours_since_last_sent": 11.819,
+    "posted_today_jst": true,
+    "dispatch_blocked": true,
+    "cooldown_active": true,
+    "verified_sent": {
+      "status": "sent",
+      "externalLink": "https://x.com/monoyori_sale/status/2138412938058744273",
+      "image_assets": 1
+    },
+    "manifest_send_enabled": false,
+    "receipt_blob": "5ad6cfad3facf925db445ba5ba98ba7ba08dbe03",
+    "new_dispatch_attempted": false,
+    "reason": "朝08:12:29 JSTに送信済み。20:01:37 JSTの再照合で約11.819時間経過、24時間内・当日1件とも制限に該当。"
+  },
+  "pinterest": {
+    "connection_blob": "bcf312c443a41740eda14cf886676be6ef527c7e",
+    "checked_at": "2026-12-31T11:01:37.460109+00:00",
+    "method": "existing_buffer_api_read_only",
+    "product_x_identity_verified": true,
+    "total_channels": 2,
+    "pinterest_channels": 0,
+    "pinterest_available": false,
+    "account_registration_history": "unknown",
+    "mutation_performed": false,
+    "launch_prepared_only": true,
+    "repeat_connection_request": false
+  },
+  "research": {
+    "path": "growth/sarasa-detergent-1490g-2-6-research-20261231.json",
+    "commit": "89eab0311500cfb0d4198fab6aa2dd55090e542b",
+    "candidate": "さらさ液体詰め替え1490g×2/6",
+    "manufacturer_sources": [
+      "https://sarasajp.com/detergent",
+      "https://sarasajp.com/faq"
+    ],
+    "retailer_sources": [
+      "https://item.rakuten.co.jp/rakuten24/612861/",
+      "https://review.rakuten.co.jp/item/1/261122_11342601/1.1/"
+    ],
+    "reference_prices_yen": [
+      3980,
+      10340
+    ],
+    "unit_yen_per_bag": [
+      1990,
+      1723.33
+    ],
+    "unit_yen_per_kg": [
+      1335.57,
+      1156.6
+    ],
+    "manufacturer_no_stockpiling": true,
+    "publication_pending": true,
+    "limitations": "6セット直接販売ページと写真実decode未検証・翌朝の最新feedと購入枠の検証必須。SNS写真転載許可未確認。木曜は新規公開なし。"
+  },
+  "metrics": {
+    "search_clicks": null,
+    "ga_visits": null,
+    "site_merchant_clicks": null,
+    "site_confirmed_commission_yen": null,
+    "reason": "今回の実測値なし、0に置換しない。12/30に確認した楽天アカウント全体69クリック・発生報酬0円はモノより単独確定報酬でなく、今回の新測定でもない。"
+  },
+  "unresolved": [
+    "スマホ・タブレット棚の503（対象商品・公開には影響確認なし）、次回監視",
+    "Pinterest未接続（再依頼なし）",
+    "サイト固有の実測・収益未取得",
+    "翌日研究候補の最新feed・直リンク・写真実decode・購入判断記事の公開検証"
+  ],
+  "next_actions": [
+    "1/1金：現行固定refから、研究済みのさらさ2/6袋比較を新規1本まで実装・検証・公開。条件不足なら既存記事を実質改善。",
+    "当日最新のfeed/公開定期workflow維持、記事と単価比較ツールの導線と単価計算を再検証。",
+    "1/2土：実時刻のBuffer履歴・同日/24h/14d制限・SNS写真権利を確認した上で公開済み記事の紹介候補を判断。",
+    "日曜：実取得できた検索・訪問・販売店クリック・確定報酬を区別して比較・改善。"
+  ],
+  "notification": "通常日の追加報告なし"
+}
