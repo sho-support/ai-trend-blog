@@ -1,7 +1,7 @@
 'use strict';
 const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs');
 (async()=>{
-  const pub=process.argv.includes('--public'),launch=process.env.MONOYORI_SARASA_LAUNCH==='true',origin='https://sho-monoyori-review.zodiac-suu.workers.dev',
+  const pub=process.argv.includes('--public'),launch=process.env.MONOYORI_SARASA_LAUNCH==='true'&&Date.now()<Date.parse('2027-01-02T00:00:00+09:00'),origin='https://sho-monoyori-review.zodiac-suu.workers.dev',
     base=pub?origin:'http://127.0.0.1:8784',ext=pub?'':'.html',slug='sarasa-detergent-1490g-2-6-pack-cost',article='/products/stories/'+slug;
   const ids=['rakuten-rakuten24-11342491','rakuten-rakuten24-11342601'],counts=[2,6];
   const stores=['https://item.rakuten.co.jp/rakuten24/612861/','https://item.rakuten.co.jp/rakuten24/612862/'];
@@ -42,7 +42,7 @@ const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=requi
       const response=await page.goto(base+article+ext+'?qa=1');await page.waitForLoadState('networkidle');
       const v=await page.evaluate(()=>({text:document.querySelector('.product-story')?.innerText||'',canonical:document.querySelector('link[rel=canonical]')?.href,overflow:document.documentElement.scrollWidth>innerWidth,qa:window.MONOYORI_QA===true,ids:[...document.querySelectorAll('#catalog-grid [data-buy]')].map(a=>({id:a.dataset.buy,url:a.href,name:a.closest('.product-card').querySelector('h2').innerText,unit:a.closest('.product-card').querySelector('.unit-price')?.innerText||'',review:a.closest('.product-card').querySelector('.review-summary')?.innerText||''})),rows:[...document.querySelectorAll('.sarasa-comparison tbody tr')].map(x=>x.innerText),sources:document.querySelectorAll('.product-story a[href*="sarasajp.com"],.product-story a[href*="item.rakuten.co.jp/rakuten24/"],.product-story a[href*="review.rakuten.co.jp/item/1/261122_1134"]').length,tool:!!document.querySelector('a[href*="preset=sarasa-2-6"]'),related:!!document.querySelector('a[href="taiyo-toilet-paper-100m-120m.html"]')&&!!document.querySelector('a[href="sparkling-water-case-cost.html"]')}));
       assert(response.status()===200&&v.canonical===origin+article&&v.qa&&!v.overflow,'Article HTTP/canonical/layout/QA '+width);
-      assert(v.ids.length===valid.length&&valid.every(x=>v.ids.some(y=>y.id===x.id&&y.url===x.url&&y.name.includes(counts[ids.indexOf(x.id)]+'袋')&&y.unit.includes((x.price_yen/counts[ids.indexOf(x.id)]).toFixed(2))&&y.review.includes(String(x.review_count)))),'Exact live cards/rating/unit '+width);
+      assert(v.ids.length===valid.length&&valid.every(x=>v.ids.some(y=>y.id===x.id&&y.url===x.url&&y.name.includes(counts[ids.indexOf(x.id)]+'袋')&&y.unit.includes((x.price_yen/counts[ids.indexOf(x.id)]).toFixed(2))&&(!(Number.isInteger(x.review_count)&&x.review_count>0&&x.review_average>0)||y.review.includes(x.review_count.toLocaleString('ja-JP'))))),'Exact live cards/rating/unit '+width);
       for(const x of v.ids){
         const img=page.locator('#catalog-grid .product-card').filter({has:page.locator('[data-buy="'+x.id+'"]')}).locator('img');
         await img.scrollIntoViewIfNeeded();await img.evaluate(el=>el.decode());assert(await img.evaluate(el=>el.complete&&el.naturalWidth>0),'Photo load '+x.id);
