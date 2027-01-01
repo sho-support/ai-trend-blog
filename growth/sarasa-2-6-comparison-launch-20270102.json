@@ -1,7 +1,7 @@
 {
   "campaign_id": "monoyori_sarasa_2_6_comparison_20270102",
-  "status": "reviewed_pending_send",
-  "send_enabled": true,
+  "status": "published",
+  "send_enabled": false,
   "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
   "utm_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost?utm_source=x&utm_medium=social&utm_campaign=sarasa_2_6_comparison_20270102",
   "channel_id": "6aec855be29c69a1716f545b",
@@ -44,5 +44,14 @@
     "自作比較図を使う場合は具体的比較情報の紹介として扱い、実商品写真や購買成果の実績に数えない。",
     "固有manifest/receipt、送信前attempt_started永続化、無条件再送禁止。status=sent/externalLink/image確認後のみ成功扱い。"
   ],
-  "weighted_length": 216
+  "weighted_length": 216,
+  "publication": {
+    "sent_at": "2027-01-01T23:10:22.048Z",
+    "external_link": "https://twitter.com/monoyori_sale/status/2139137180614197504",
+    "status": "sent",
+    "image_asset_count": 1,
+    "receipt_sha": "6871b940c594a0547e5273024a297d62a1b7d4b3",
+    "workflow_run_id": 53214144572,
+    "no_resend": true
+  }
 }
