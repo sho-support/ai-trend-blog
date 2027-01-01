@@ -157,3 +157,5 @@ jobs:
 # 2026-12-31 JST evening actual-time read-only history and Pinterest reconciliation; no additional send.
 
 # Read-only history and channel recheck 2027-01-01 morning JST.
+
+# 2027-01-01 JST evening actual-time read-only receipt and existing channel reconciliation; no send.
