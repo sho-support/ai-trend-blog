@@ -1,5 +1,19 @@
 {
   "campaign_id": "monoyori_sarasa_2_6_comparison_20270102",
-  "outcome": "attempt_started",
-  "started_at": "2027-01-01T23:10:17.918346+00:00"
+  "outcome": "published",
+  "post": {
+    "id": "6b38325d7dc5efb2737e3072",
+    "text": "[PR] さらさ液体洗濯洗剤1490g、2袋と6袋を比較。1/2取得の参考商品代も3,980円と10,340円（送料・値引き・ポイント別）。単価は6袋が低い一方、先払いは6,360円増。必要量・保管場所も確認。比較・購入先↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost?utm_source=x&utm_medium=social&utm_campaign=sarasa_2_6_comparison_20270102",
+    "status": "sent",
+    "dueAt": "2027-01-01T23:10:21.108Z",
+    "sentAt": "2027-01-01T23:10:22.048Z",
+    "externalLink": "https://twitter.com/monoyori_sale/status/2139137180614197504",
+    "channelId": "6aec855be29c69a1716f545b",
+    "assets": [
+      {
+        "id": null,
+        "mimeType": "image/png"
+      }
+    ]
+  }
 }
