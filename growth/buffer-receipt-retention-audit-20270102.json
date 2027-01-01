@@ -1,0 +1,68 @@
+{
+  "checked_at": "2027-01-01T23:08:45.288372+00:00",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "window_days": 30,
+  "complete": true,
+  "api_sent_count": 8,
+  "api_sent_dates": [
+    "2026-12-04T23:11:59.200Z",
+    "2026-12-07T22:58:39.361Z",
+    "2026-12-10T11:09:20.906Z",
+    "2026-12-11T23:06:24.914Z",
+    "2026-12-23T23:01:36.440Z",
+    "2026-12-25T23:03:33.767Z",
+    "2026-12-28T23:07:31.504Z",
+    "2026-12-30T23:12:29.145Z"
+  ],
+  "receipt_mismatches": [
+    {
+      "sent_at": "2026-12-10T11:09:20.906Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2130983197403980017",
+      "api_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-11T23:06:24.914Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2131526040983912621",
+      "api_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-28T23:07:31.504Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2137686914140352999",
+      "api_link": "https://x.com/2118159508677799936/status/2137686914140352999",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-07T22:58:39.361Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+      "api_link": "https://x.com/2118159508677799936/status/2130074536737382477",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-04T23:11:59.200Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2128990727799460281",
+      "api_link": "https://x.com/2118159508677799936/status/2128990727799460281",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-30T23:12:29.145Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2138412938058744273",
+      "api_link": "https://x.com/2118159508677799936/status/2138412938058744273",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-25T23:03:33.767Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2136598753368776900",
+      "api_link": "https://x.com/2118159508677799936/status/2136598753368776900",
+      "api_found": true
+    },
+    {
+      "sent_at": "2026-12-23T23:01:36.440Z",
+      "receipt_link": "https://twitter.com/monoyori_sale/status/2135873485326963110",
+      "api_link": "https://x.com/2118159508677799936/status/2135873485326963110",
+      "api_found": true
+    }
+  ],
+  "mutation_performed": false
+}
