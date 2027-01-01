@@ -1,0 +1,26 @@
+{
+  "state": "photo_not_approved_for_sns",
+  "send_enabled": false,
+  "checked_jst": "2027-01-01",
+  "source": "楽天アフィリエイト公式商品リンク作成画面（対象1490g×2セット）",
+  "source_product_url": "https://item.rakuten.co.jp/rakuten24/612861/",
+  "item_id": 11342491,
+  "official_link_builder_url": "https://affiliate.rakuten.co.jp/",
+  "official_image_candidate": "https://thumbnail.image.rakuten.co.jp/@0_mall/rakuten24/cabinet/861/612861.jpg?_ex=400x400",
+  "candidate_image_dimensions": [
+    400,
+    400
+  ],
+  "checked_visual": "楽天24ロゴ、×2表示、パッケージ上に乳児の肖像と思われる表現。画像に価格・送料・発送日時の表示は見当たらない。",
+  "rule_urls": [
+    "https://affiliate.rakuten.co.jp/guideline/rule/",
+    "https://affiliate.rakuten.co.jp/know-how/susumeru/"
+  ],
+  "rule_updated": "2026-12-25",
+  "decision": "公式リンク作成画面素材であっても、肖像・追加デザインを含む画像等のダウンロード利用は禁止。今回の画像は該当性を断定できないためSNS使用不可として扱う。画像複製・転載・加工は行わない。サイト用API写真の許諾をSNSへ転用しない。一般の包装単品写真等で権利が明確なものだけ再検討。",
+  "official_short_link": "https://a.r10.to/heWnJK",
+  "short_link_displayed_expiry": "2037-01-01",
+  "short_link_redirect_verified": false,
+  "short_link_used": false,
+  "other_affiliate_accounts_changed": false
+}
