@@ -63,6 +63,15 @@ jobs:
           posted_today=any(datetime.fromisoformat(p['sentAt'].replace('Z','+00:00')).astimezone(ZoneInfo('Asia/Tokyo')).date()==today_jst for p in sent+receipts)
           history={'checked_at':now.isoformat(),'channel_id':CHANNEL_ID,'method':'buffer_api_read_only','mutation_performed':False,'window_days':int((now-window_start).total_seconds()+86399)//86400,'window_start':window_start.isoformat(),'complete':not result.get('pageInfo',{}).get('hasNextPage',True) and reconciled,'receipt_reconciled':reconciled,'known_receipt_count':len(receipts),'effective_last_sent_at':effective.get('sentAt') if effective else None,'effective_cooldown_active':effective_elapsed<86400 if effective_elapsed is not None else None,'posted_today_jst':posted_today,'dispatch_blocked':result.get('pageInfo',{}).get('hasNextPage',True) or not reconciled or effective_elapsed is None or effective_elapsed<86400 or posted_today,'last_sent_at':latest.get('sentAt') if latest else None,'hours_since_last_sent':round(elapsed/3600,3) if elapsed is not None else None,'cooldown_active':elapsed<86400 if elapsed is not None else None,'posts':[{'id':p['id'],'status':p.get('status'),'sent_at':p.get('sentAt'),'external_link':p.get('externalLink'),'text':p.get('text'),'image_assets':len(p.get('assets') or [])} for p in posts]}
           Path('growth/buffer-post-history.json').write_text(json.dumps(history,ensure_ascii=False,indent=2)+'\n')
+          # Diagnose differing retention or external-link forms; no mutations.
+          audit=call('query($input:PostsInput!) { posts(first:50,input:$input) { edges { node { '+FIELDS+' } } pageInfo { hasNextPage } } }',{'input':{'organizationId':org,'filter':{'status':['sent'],'channelIds':[CHANNEL_ID],'dueAt':{'start':(now-timedelta(days=30)).isoformat()}},'sort':[{'field':'dueAt','direction':'desc'}]}})['posts']
+          a=[e['node'] for e in audit['edges']]
+          if any(p.get('channelId')!=CHANNEL_ID for p in a):raise SystemExit('Unexpected channel')
+          by={p['id']:p for p in a}
+          mismatches=[{'sent_at':k['sentAt'],'receipt_link':k.get('externalLink'),'api_link':by.get(k['id'],{}).get('externalLink'),'api_found':k['id'] in by} for k in receipts if datetime.fromisoformat(k['sentAt'].replace('Z','+00:00'))>=now-timedelta(days=29) and (k['id'] not in by or by[k['id']].get('externalLink')!=k.get('externalLink'))]
+          audit_record={'checked_at':now.isoformat(),'channel_id':CHANNEL_ID,'window_days':30,'complete':not audit['pageInfo']['hasNextPage'],'api_sent_count':len(a),'api_sent_dates':sorted([p.get('sentAt') for p in a if p.get('sentAt')]),'receipt_mismatches':mismatches,'mutation_performed':False}
+          Path('growth/buffer-receipt-retention-audit-20270102.json').write_text(json.dumps(audit_record,ensure_ascii=False,indent=2)+'\n')
+          print('MONOYORI_RECEIPT_AUDIT '+json.dumps(audit_record,ensure_ascii=False))
           print(json.dumps({'connection':report,'history_complete':history['complete'],'last_sent_at':history['last_sent_at'],'cooldown_active':history['cooldown_active']}))
           PY
       - name: Preserve connection check
@@ -161,3 +170,5 @@ jobs:
 # 2027-01-01 JST evening actual-time read-only receipt and existing channel reconciliation; no send.
 
 # 2027-01-02 JST morning actual-time read-only history and channel reconciliation before any send.
+
+# 2027-01-02: investigate 30-day read-only receipt reconciliation discrepancy before send; no mutation.
