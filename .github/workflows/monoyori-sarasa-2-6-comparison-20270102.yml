@@ -1,0 +1,55 @@
+name: Introduce Sarasa 2/6 buying guide once with original comparison
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/monoyori-sarasa-2-6-comparison-20270102.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monoyori-reviewed-story-launch
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify no prior claim and current campaign date
+        run: |
+          test ! -e growth/sarasa-2-6-comparison-launch-20270102-receipt.json
+          test "$(TZ=Asia/Tokyo date +%F)" = "2027-01-02"
+          python -m py_compile portal-tools/publish_sarasa_2_6_comparison_20270102.py
+      - name: Verify original comparison, product and purchase path before delivery
+        run: |
+          npm install --prefix /tmp/story-browser --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          /tmp/story-browser/node_modules/.bin/playwright install --with-deps chromium
+          NODE_PATH=/tmp/story-browser/node_modules node portal-tools/verify_sarasa_2_6_comparison_20270102.js
+      - name: Send only inside campaign window after history reconciliation
+        env:
+          STORY_PUBLIC_PROOF: /tmp/story-proof.json
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python portal-tools/publish_sarasa_2_6_comparison_20270102.py
+      - name: Preserve attempt without retrying
+        if: always()
+        run: |
+          if test -f growth/sarasa-2-6-comparison-launch-20270102-receipt.json; then
+            bash .github/scripts/safe-commit-push.sh 'Record Sarasa 2/6 comparison 20270102 delivery result'
+          fi
+      - name: Save product publication evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sarasa-2-6-comparison-proof-20270102
+          path: |
+            /tmp/sarasa-send-proof/
+            /tmp/story-proof.json
+          retention-days: 7

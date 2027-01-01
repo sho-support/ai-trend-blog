@@ -1,0 +1,48 @@
+{
+  "campaign_id": "monoyori_sarasa_2_6_comparison_20270102",
+  "status": "reviewed_pending_send",
+  "send_enabled": true,
+  "article_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+  "utm_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost?utm_source=x&utm_medium=social&utm_campaign=sarasa_2_6_comparison_20270102",
+  "channel_id": "6aec855be29c69a1716f545b",
+  "image_source": "monoyori_original_editorial",
+  "image_authorized": true,
+  "image_path": "growth/social-assets/sarasa-2-6-comparison-20270101.png",
+  "image_url": "https://raw.githubusercontent.com/sho-support/ai-trend-blog/a28d7924559de5c3c75487fa4295cfa53695594c/growth/social-assets/sarasa-2-6-comparison-20270101.png",
+  "image_sha256": "a4dc198122fda63d8570d8fa0f0a46fce9313585d28cf3fbbd2f81b293d018c0",
+  "image_dimensions": [
+    1200,
+    675
+  ],
+  "image_alt_text": "さらさ液体洗濯洗剤1490gの2袋・6袋比較図（自作、商品写真ではない）。1/1参考商品代は3,980円と10,340円、1袋あたり1,990円と1,723.33円。送料・値引き・ポイント別。先払い額と使い切る量に注意。",
+  "text": "[PR] さらさ液体洗濯洗剤1490g、2袋と6袋を比較。1/2取得の参考商品代も3,980円と10,340円（送料・値引き・ポイント別）。単価は6袋が低い一方、先払いは6,360円増。必要量・保管場所も確認。比較・購入先↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost?utm_source=x&utm_medium=social&utm_campaign=sarasa_2_6_comparison_20270102",
+  "not_before": "2027-01-01T15:00:00+00:00",
+  "expires_at": "2027-01-02T15:00:00+00:00",
+  "source_checked_jst": "2027-01-02",
+  "image_reference_date": "2027-01-01",
+  "current_feed_prices_yen": [
+    3980,
+    10340
+  ],
+  "primary_sources": [
+    "https://sarasajp.com/detergent",
+    "https://sarasajp.com/faq",
+    "https://item.rakuten.co.jp/rakuten24/612861/",
+    "https://item.rakuten.co.jp/rakuten24/612862/"
+  ],
+  "merchant_urls": [
+    "https://item.rakuten.co.jp/rakuten24/612861/",
+    "https://item.rakuten.co.jp/rakuten24/612862/"
+  ],
+  "rights_evidence": "growth/sarasa-2pack-photo-rights-20270101.json",
+  "previous_candidate": "growth/sarasa-2-6-sns-candidate-20270101.json",
+  "receipt_path": "growth/sarasa-2-6-comparison-launch-20270102-receipt.json",
+  "checks_required": [
+    "実時刻・曜日・送信済みreceiptを確認。Buffer最新履歴 complete/receipt_reconciled、同日1件・24h・URL14日制限を再検査。",
+    "公開記事・現行feedと実リンク・写真・価格条件を確認。条件変更なら数値・図・原稿を更新。",
+    "より購入訴求のある正当な商品写真を探す。今回の肖像等含む写真は使わない。写真を選ぶ場合は公式同商品短縮URLのリダイレクトと画像decode、SNS権利を確認して新manifestに移す。",
+    "自作比較図を使う場合は具体的比較情報の紹介として扱い、実商品写真や購買成果の実績に数えない。",
+    "固有manifest/receipt、送信前attempt_started永続化、無条件再送禁止。status=sent/externalLink/image確認後のみ成功扱い。"
+  ],
+  "weighted_length": 216
+}
