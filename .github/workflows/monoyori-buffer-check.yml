@@ -159,3 +159,5 @@ jobs:
 # Read-only history and channel recheck 2027-01-01 morning JST.
 
 # 2027-01-01 JST evening actual-time read-only receipt and existing channel reconciliation; no send.
+
+# 2027-01-02 JST morning actual-time read-only history and channel reconciliation before any send.
