@@ -18,6 +18,10 @@ def history(call,org):
         after=r['pageInfo'].get('endCursor')
         if not after:break
     raise SystemExit('Incomplete history; no send')
+def x_status_id(url):
+    match=re.fullmatch(r'https://(?:twitter\.com|x\.com)/(?:monoyori_sale|2118159508677799936)/status/([0-9]+)/?',url or '')
+    return match.group(1) if match else None
+
 def main():
     r=json.loads((ROOT/'growth/sarasa-2-6-comparison-launch-20270102.json').read_text())
     expected='https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost'
@@ -64,7 +68,7 @@ def main():
         if not any(p['id']==latest['id'] for p in posts):raise SystemExit('Latest receipt missing from API history; no send')
         by_id={p['id']:p for p in posts}
         for k in known:
-            if datetime.fromisoformat(k['sentAt'].replace('Z','+00:00'))>=now-timedelta(days=29) and (k['id'] not in by_id or by_id[k['id']].get('externalLink')!=k.get('externalLink')):raise SystemExit('Recent receipt missing or mismatched in API history; no send')
+            if datetime.fromisoformat(k['sentAt'].replace('Z','+00:00'))>=now-timedelta(days=29) and (k['id'] not in by_id or not x_status_id(k.get('externalLink')) or x_status_id(by_id[k['id']].get('externalLink'))!=x_status_id(k.get('externalLink'))):raise SystemExit('Recent receipt missing or mismatched in API history; no send')
     for p in posts+known:
         if p.get('channelId')!=CHANNEL_ID or not p.get('sentAt'):raise SystemExit('Unexpected sent-history record')
         sent=datetime.fromisoformat(p['sentAt'].replace('Z','+00:00'))

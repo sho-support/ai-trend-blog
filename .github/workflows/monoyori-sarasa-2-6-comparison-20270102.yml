@@ -53,3 +53,5 @@ jobs:
             /tmp/sarasa-send-proof/
             /tmp/story-proof.json
           retention-days: 7
+
+# Correct URL canonicalization only after read-only audit; previous run failed before claim or mutation.
