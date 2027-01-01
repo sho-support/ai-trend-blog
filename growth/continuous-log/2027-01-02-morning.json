@@ -1,0 +1,1833 @@
+{
+  "date_jst": "2027-01-02",
+  "run": "morning",
+  "weekday": "Saturday",
+  "purpose": "購入判断記事の未紹介URLを配信して購入導線への流入を増やす",
+  "policy_loaded": {
+    "plan_blob": "63b63a733ded2aa22517bf425423b7ce71ce4cd8",
+    "last_log_blob": "f4666effe894586239ca810faac694b7ac60e315",
+    "prior_receipt_blob": "5ad6cfad3facf925db445ba5ba98ba7ba08dbe03",
+    "pinterest_blob": "002cf85a9a405846c03a3c7f36d3dded3d81aa84"
+  },
+  "article": {
+    "new_articles_today": 0,
+    "reason": "土曜は配信日。前日公開済みのさらさを優先、公開固定refを巻き戻さない。",
+    "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+    "unit_tool": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?preset=sarasa-2-6",
+    "current_prices_yen": [
+      3980,
+      10340
+    ],
+    "current_review_counts": [
+      109,
+      171
+    ],
+    "current_review_ratings": [
+      4.78,
+      4.7
+    ],
+    "source_urls": [
+      "https://sarasajp.com/detergent",
+      "https://sarasajp.com/faq",
+      "https://item.rakuten.co.jp/rakuten24/612861/",
+      "https://item.rakuten.co.jp/rakuten24/612862/"
+    ]
+  },
+  "feed": {
+    "run": 53172454273,
+    "job": 164657465772,
+    "conclusion": "success",
+    "updated_jst": "2027-01-02T02:21:28.722216+09:00",
+    "expires_jst": "2027-01-03T01:21:28+09:00",
+    "items": 1166,
+    "shelves": 98,
+    "expired": 0,
+    "category_failures": 0,
+    "regression_tests_passed": 85,
+    "feed_commit": "0f7f62cb788a80fcc327b358014e4fc6f8af787e",
+    "feed_blob": "81b6a90663a796f94a3a89b5a13f5aa481acfaff"
+  },
+  "public_site": {
+    "fixed_ref": "80359c08b19371781bd9dcb82efcefb9174ec20d",
+    "workflow_blob": "46144eda7530aca29e2eb687d53d3d4c18411303",
+    "host_main": "650a2a682efc9635d986bdde8d77c215e275c69b",
+    "run": 53176436076,
+    "job": 164670027270,
+    "conclusion": "success",
+    "steps_passed": 35,
+    "deploy_changes": false,
+    "scheduled_proofs": {
+      "MONOYORI_TWININGS_QA ": [
+        {
+          "mode": "pre",
+          "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "expected_current_ids": [
+            "rakuten-rakutensokuhaimart-10028242",
+            "rakuten-rakutensokuhaimart-10019956"
+          ],
+          "results": [
+            {
+              "width": 320,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 360,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 375,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 390,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 414,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 600,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 768,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 1024,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 1280,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 1440,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            }
+          ],
+          "links": [
+            "/products/",
+            "/products/stories/",
+            "/products/tea.html"
+          ],
+          "expiry": {
+            "one_expired_hidden": true,
+            "both_expired_hidden": true,
+            "recovery": true,
+            "home_verified": true
+          },
+          "real_merchant_click_performed": false,
+          "analytics_received_claimed": false
+        },
+        {
+          "mode": "public",
+          "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+          "expected_current_ids": [
+            "rakuten-rakutensokuhaimart-10028242",
+            "rakuten-rakutensokuhaimart-10019956"
+          ],
+          "results": [
+            {
+              "width": 320,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 390,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            },
+            {
+              "width": 1440,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/twinings-earl-grey-best-five-50-bags",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 4,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                30.92,
+                32.42
+              ],
+              "boundary": [
+                75,
+                76
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true,
+              "home": {
+                "http_status": 200,
+                "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+                "overflow": false,
+                "tea_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956"
+                ],
+                "tea_photos": 2,
+                "unit_yen": [
+                  "1袋30.92円（50袋・送料等別）",
+                  "1袋32.42円（50袋・送料等別）"
+                ],
+                "all_pick_ids": [
+                  "rakuten-rakutensokuhaimart-10028242",
+                  "rakuten-rakutensokuhaimart-10019956",
+                  "rakuten-lifedrinkcompany-10000022"
+                ],
+                "article_entry": true
+              }
+            }
+          ],
+          "links": [
+            "/products/",
+            "/products/stories/",
+            "/products/tea"
+          ],
+          "expiry": null,
+          "real_merchant_click_performed": false,
+          "analytics_received_claimed": false
+        }
+      ],
+      "MONOYORI_SARASA_QA ": [
+        {
+          "mode": "pre",
+          "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+          "expected_current_ids": [
+            "rakuten-rakuten24-11342491",
+            "rakuten-rakuten24-11342601"
+          ],
+          "merchant": [],
+          "results": [
+            {
+              "width": 320,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 360,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 375,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 390,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 414,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 600,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 768,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 1024,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 1280,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 1440,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            }
+          ],
+          "links": [
+            "/products/",
+            "/products/stories/",
+            "/products/nichiyohin-matome.html",
+            "/products/items/rakuten-rakuten24-11342491.html",
+            "/products/items/rakuten-rakuten24-11342601.html"
+          ],
+          "expiry": {
+            "one_expired_hidden": true,
+            "both_expired_hidden": true,
+            "recovery": true
+          },
+          "real_affiliate_click_performed": false,
+          "analytics_received_claimed": false
+        },
+        {
+          "mode": "public",
+          "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+          "expected_current_ids": [
+            "rakuten-rakuten24-11342491",
+            "rakuten-rakuten24-11342601"
+          ],
+          "merchant": [],
+          "results": [
+            {
+              "width": 320,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 390,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            },
+            {
+              "width": 1440,
+              "status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+              "exact_live_cards": 2,
+              "photos_loaded": 2,
+              "rows": 2,
+              "sources": 6,
+              "related": true,
+              "tool": true,
+              "unit_yen": [
+                1990,
+                1723.33
+              ],
+              "boundary": [
+                1600,
+                1601
+              ],
+              "reset": true,
+              "overflow": false,
+              "qa": true
+            }
+          ],
+          "links": [
+            "/products/",
+            "/products/stories/",
+            "/products/nichiyohin-matome",
+            "/products/items/rakuten-rakuten24-11342491",
+            "/products/items/rakuten-rakuten24-11342601"
+          ],
+          "expiry": null,
+          "real_affiliate_click_performed": false,
+          "analytics_received_claimed": false
+        }
+      ],
+      "MONOYORI_READ_ONLY_LIVE_OBSERVATION ": [
+        {
+          "checked_at": "2027-01-01T17:59:07.970Z",
+          "read_only": true,
+          "publication_success_claimed": false,
+          "qa_parameter": true,
+          "pages": [
+            {
+              "width": 320,
+              "path": "/products/",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+              "title": "モノより｜家電・PC・食品をジャンルから探す",
+              "overflow": false,
+              "visible_categories": 18,
+              "visible_purchase_links": [
+                {
+                  "id": "rakuten-rakutensokuhaimart-10028242",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-rakutensokuhaimart-10019956",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                }
+              ],
+              "visible_product_photos": [
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                }
+              ],
+              "new_consumption_table": false,
+              "unit_article_links": []
+            },
+            {
+              "width": 320,
+              "path": "/products/stories/sparkling-water-case-cost",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+              "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+              "overflow": false,
+              "visible_categories": 0,
+              "visible_purchase_links": [
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                }
+              ],
+              "visible_product_photos": [
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                }
+              ],
+              "new_consumption_table": true,
+              "unit_article_links": []
+            },
+            {
+              "width": 320,
+              "path": "/products/tools/unit-price",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+              "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+              "overflow": false,
+              "visible_categories": 0,
+              "visible_purchase_links": [],
+              "visible_product_photos": [],
+              "new_consumption_table": false,
+              "unit_article_links": [
+                "/products/stories/ucc-shokunin-drip-216-cup-cost",
+                "/products/stories/twinings-earl-grey-best-five-50-bags",
+                "/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+                "/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+                "/products/stories/twinings-earl-grey-best-five-50-bags",
+                "/products/stories/taiyo-toilet-paper-100m-120m",
+                "/products/stories/ucc-shokunin-drip-216-cup-cost",
+                "/products/stories/sparkling-water-case-cost",
+                "/products/stories/yokumoku-delices-gift"
+              ],
+              "calculator": {
+                "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+                "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+                "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+                "zero_count": "両方の入力が揃うと単価を比較できます。",
+                "passed": true
+              }
+            },
+            {
+              "width": 390,
+              "path": "/products/",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+              "title": "モノより｜家電・PC・食品をジャンルから探す",
+              "overflow": false,
+              "visible_categories": 18,
+              "visible_purchase_links": [
+                {
+                  "id": "rakuten-rakutensokuhaimart-10028242",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-rakutensokuhaimart-10019956",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                }
+              ],
+              "visible_product_photos": [
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                }
+              ],
+              "new_consumption_table": false,
+              "unit_article_links": []
+            },
+            {
+              "width": 390,
+              "path": "/products/stories/sparkling-water-case-cost",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+              "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+              "overflow": false,
+              "visible_categories": 0,
+              "visible_purchase_links": [
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                }
+              ],
+              "visible_product_photos": [
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                }
+              ],
+              "new_consumption_table": true,
+              "unit_article_links": []
+            },
+            {
+              "width": 390,
+              "path": "/products/tools/unit-price",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+              "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+              "overflow": false,
+              "visible_categories": 0,
+              "visible_purchase_links": [],
+              "visible_product_photos": [],
+              "new_consumption_table": false,
+              "unit_article_links": [
+                "/products/stories/ucc-shokunin-drip-216-cup-cost",
+                "/products/stories/twinings-earl-grey-best-five-50-bags",
+                "/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+                "/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+                "/products/stories/twinings-earl-grey-best-five-50-bags",
+                "/products/stories/taiyo-toilet-paper-100m-120m",
+                "/products/stories/ucc-shokunin-drip-216-cup-cost",
+                "/products/stories/sparkling-water-case-cost",
+                "/products/stories/yokumoku-delices-gift"
+              ],
+              "calculator": {
+                "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+                "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+                "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+                "zero_count": "両方の入力が揃うと単価を比較できます。",
+                "passed": true
+              }
+            },
+            {
+              "width": 1440,
+              "path": "/products/",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+              "title": "モノより｜家電・PC・食品をジャンルから探す",
+              "overflow": false,
+              "visible_categories": 18,
+              "visible_purchase_links": [
+                {
+                  "id": "rakuten-rakutensokuhaimart-10028242",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-rakutensokuhaimart-10019956",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                }
+              ],
+              "visible_product_photos": [
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": false
+                },
+                {
+                  "loaded": false
+                }
+              ],
+              "new_consumption_table": false,
+              "unit_article_links": []
+            },
+            {
+              "width": 1440,
+              "path": "/products/stories/sparkling-water-case-cost",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sparkling-water-case-cost",
+              "title": "OZA SODA 48本はいくらなら買い？ 1本単価・味・送料・置き場所を確認｜モノより",
+              "overflow": false,
+              "visible_categories": 0,
+              "visible_purchase_links": [
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                },
+                {
+                  "id": "rakuten-lifedrinkcompany-10000022",
+                  "host": "hb.afl.rakuten.co.jp",
+                  "expired_initial_offer": false
+                }
+              ],
+              "visible_product_photos": [
+                {
+                  "loaded": true
+                },
+                {
+                  "loaded": true
+                }
+              ],
+              "new_consumption_table": true,
+              "unit_article_links": []
+            },
+            {
+              "width": 1440,
+              "path": "/products/tools/unit-price",
+              "http_status": 200,
+              "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price",
+              "title": "送料込み単価比較｜1本・1個あたりの価格計算｜モノより",
+              "overflow": false,
+              "visible_categories": 0,
+              "visible_purchase_links": [],
+              "visible_product_photos": [],
+              "new_consumption_table": false,
+              "unit_article_links": [
+                "/products/stories/ucc-shokunin-drip-216-cup-cost",
+                "/products/stories/twinings-earl-grey-best-five-50-bags",
+                "/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+                "/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+                "/products/stories/twinings-earl-grey-best-five-50-bags",
+                "/products/stories/taiyo-toilet-paper-100m-120m",
+                "/products/stories/ucc-shokunin-drip-216-cup-cost",
+                "/products/stories/sparkling-water-case-cost",
+                "/products/stories/yokumoku-delices-gift"
+              ],
+              "calculator": {
+                "initial": "候補Bが、1個あたり 5.00円安い計算です。",
+                "initial_b": "1個あたり 55.00円\n支払総額 2,640円 / 48個",
+                "shipping300": "候補Aが、1個あたり 1.25円安い計算です。",
+                "zero_count": "両方の入力が揃うと単価を比較できます。",
+                "passed": true
+              }
+            }
+          ],
+          "feed": {
+            "http_status": 200,
+            "updated_at": "2027-01-02T02:21:28.722216+09:00",
+            "items": 1166,
+            "expired_items": 0
+          }
+        }
+      ]
+    },
+    "pre_send_public_proof": {
+      "mode": "public",
+      "article": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+      "expected_current_ids": [
+        "rakuten-rakuten24-11342491",
+        "rakuten-rakuten24-11342601"
+      ],
+      "merchant": [
+        {
+          "url": "https://item.rakuten.co.jp/rakuten24/612861/",
+          "status": 200,
+          "final_path": "/rakuten24/612861/",
+          "exact": true,
+          "raw_product_title_visible": true,
+          "check_date": "2027-01-02"
+        },
+        {
+          "url": "https://item.rakuten.co.jp/rakuten24/612862/",
+          "status": 200,
+          "final_path": "/rakuten24/612862/",
+          "exact": true,
+          "raw_product_title_visible": true,
+          "check_date": "2027-01-02"
+        }
+      ],
+      "results": [
+        {
+          "width": 320,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 6,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            1990,
+            1723.33
+          ],
+          "boundary": [
+            1600,
+            1601
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 390,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 6,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            1990,
+            1723.33
+          ],
+          "boundary": [
+            1600,
+            1601
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+          "exact_live_cards": 2,
+          "photos_loaded": 2,
+          "rows": 2,
+          "sources": 6,
+          "related": true,
+          "tool": true,
+          "unit_yen": [
+            1990,
+            1723.33
+          ],
+          "boundary": [
+            1600,
+            1601
+          ],
+          "reset": true,
+          "overflow": false,
+          "qa": true
+        }
+      ],
+      "links": [
+        "/products/",
+        "/products/stories/",
+        "/products/nichiyohin-matome",
+        "/products/items/rakuten-rakuten24-11342491",
+        "/products/items/rakuten-rakuten24-11342601"
+      ],
+      "expiry": null,
+      "real_affiliate_click_performed": false,
+      "analytics_received_claimed": false,
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+      "status": 200,
+      "passed": true,
+      "checked_at": 1798845016.858,
+      "price_yen": [
+        3980,
+        10340
+      ],
+      "feed_updated_at": "2027-01-02T02:21:28.722216+09:00",
+      "image_sha256": "a4dc198122fda63d8570d8fa0f0a46fce9313585d28cf3fbbd2f81b293d018c0",
+      "image_dimensions": [
+        1200,
+        675
+      ],
+      "original_image_decoded": true,
+      "merchant_verified": true
+    },
+    "site_sitemap_not_registration": true,
+    "qa_not_traffic": true,
+    "affiliate_click_not_performed": true
+  },
+  "x": {
+    "precheck_run": 53213371921,
+    "precheck_blob": "47b1a318d92c9a483078d32956d469ede528e5b9",
+    "precheck_hours_since_previous": 47.838,
+    "previous_receipts": 18,
+    "prior_attempt_preflight": {
+      "commit": "9eecc506e17558b32b41046e79be3a18cbbac0a2",
+      "run": 53213903487,
+      "job": 164788817416,
+      "public_verification": "passed",
+      "gate": "blocked before attempt_started or Buffer createPost; receipt 404",
+      "reason": "30日照合で同一投稿のtwitter.com/@handleとx.com/数値IDのexternalLink文字列差。"
+    },
+    "audit": {
+      "run": 53214075012,
+      "path": "growth/buffer-receipt-retention-audit-20270102.json",
+      "blob": "6adead1dd21df2bbe50abdf00b13709bfa8b6cc3",
+      "result": "30日8件すべてAPI側に同じpost IDとX status ID。8差異はURL表記のみ。",
+      "records": {
+        "checked_at": "2027-01-01T23:08:45.288372+00:00",
+        "channel_id": "6aec855be29c69a1716f545b",
+        "window_days": 30,
+        "complete": true,
+        "api_sent_count": 8,
+        "api_sent_dates": [
+          "2026-12-04T23:11:59.200Z",
+          "2026-12-07T22:58:39.361Z",
+          "2026-12-10T11:09:20.906Z",
+          "2026-12-11T23:06:24.914Z",
+          "2026-12-23T23:01:36.440Z",
+          "2026-12-25T23:03:33.767Z",
+          "2026-12-28T23:07:31.504Z",
+          "2026-12-30T23:12:29.145Z"
+        ],
+        "receipt_mismatches": [
+          {
+            "sent_at": "2026-12-10T11:09:20.906Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2130983197403980017",
+            "api_link": "https://x.com/2118159508677799936/status/2130983197403980017",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-11T23:06:24.914Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2131526040983912621",
+            "api_link": "https://x.com/2118159508677799936/status/2131526040983912621",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-28T23:07:31.504Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2137686914140352999",
+            "api_link": "https://x.com/2118159508677799936/status/2137686914140352999",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-07T22:58:39.361Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2130074536737382477",
+            "api_link": "https://x.com/2118159508677799936/status/2130074536737382477",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-04T23:11:59.200Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2128990727799460281",
+            "api_link": "https://x.com/2118159508677799936/status/2128990727799460281",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-30T23:12:29.145Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2138412938058744273",
+            "api_link": "https://x.com/2118159508677799936/status/2138412938058744273",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-25T23:03:33.767Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2136598753368776900",
+            "api_link": "https://x.com/2118159508677799936/status/2136598753368776900",
+            "api_found": true
+          },
+          {
+            "sent_at": "2026-12-23T23:01:36.440Z",
+            "receipt_link": "https://twitter.com/monoyori_sale/status/2135873485326963110",
+            "api_link": "https://x.com/2118159508677799936/status/2135873485326963110",
+            "api_found": true
+          }
+        ],
+        "mutation_performed": false
+      }
+    },
+    "fix_commit": "d179375cfa161641ea962620c8e9ac0537eb49e4",
+    "fix": "正しい対象アカウントのX/Twitter URLだけを正規化し、同一status IDを検証。異なるIDと他アカウントは拒否。送信前に失敗したことを確認した上で再検証（無条件再送ではない）。",
+    "manifest": "growth/sarasa-2-6-comparison-launch-20270102.json",
+    "manifest_send_enabled_after": false,
+    "receipt": "growth/sarasa-2-6-comparison-launch-20270102-receipt.json",
+    "receipt_blob": "6871b940c594a0547e5273024a297d62a1b7d4b3",
+    "durable_claim": {
+      "commit": "74dc59203385c907e3e9cafe8006df4620b9006c",
+      "blob": "3fc3bfae796bf9ffb8873c27f0a9fa80330631d1",
+      "data": {
+        "campaign_id": "monoyori_sarasa_2_6_comparison_20270102",
+        "outcome": "attempt_started",
+        "started_at": "2027-01-01T23:10:17.918346+00:00"
+      }
+    },
+    "run": 53214144572,
+    "job": 164789587768,
+    "conclusion": "success",
+    "publication": {
+      "status": "sent",
+      "url": "https://x.com/monoyori_sale/status/2139137180614197504",
+      "external_link": "https://twitter.com/monoyori_sale/status/2139137180614197504",
+      "sent_at_jst": "2027-01-02T08:10:22.048+09:00",
+      "image_asset_count": 1,
+      "image_mime_type": "image/png",
+      "image_rights": "モノより自作図、第三者写真・ロゴなし。公式候補の人物肖像等の権利不明につき未使用。",
+      "image_path": "growth/social-assets/sarasa-2-6-comparison-20270101.png",
+      "image_sha256": "a4dc198122fda63d8570d8fa0f0a46fce9313585d28cf3fbbd2f81b293d018c0",
+      "image_reference_date": "2027-01-01",
+      "utm_url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost?utm_source=x&utm_medium=social&utm_campaign=sarasa_2_6_comparison_20270102",
+      "pr": true
+    },
+    "postcheck": {
+      "run": 53214348871,
+      "history_blob": "534cdd8fce2fcf29f78d573dd371289cbad2f40e",
+      "complete": true,
+      "receipt_reconciled": true,
+      "known_receipt_count": 19,
+      "latest": {
+        "id": "6b38325d7dc5efb2737e3072",
+        "status": "sent",
+        "sent_at": "2027-01-01T23:10:22.048Z",
+        "external_link": "https://x.com/2118159508677799936/status/2139137180614197504",
+        "text": "[PR] さらさ液体洗濯洗剤1490g、2袋と6袋を比較。1/2取得の参考商品代も3,980円と10,340円（送料・値引き・ポイント別）。単価は6袋が低い一方、先払いは6,360円増。必要量・保管場所も確認。比較・購入先↓\nhttps://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost?utm_source=x&utm_medium=social&utm_campaign=sarasa_2_6_comparison_20270102",
+        "image_assets": 1
+      },
+      "posted_today": true,
+      "cooldown_active": true,
+      "dispatch_blocked": true
+    },
+    "new_sends_today": 1,
+    "no_additional_send_today": true
+  },
+  "pinterest": {
+    "connection_blob": "2d605450273964be6082c98d1077a7057cd011d0",
+    "existing_channels": 2,
+    "pinterest_channels": 0,
+    "verified_board": false,
+    "sent": 0,
+    "repeat_connection_request": false,
+    "metricool_registration": false
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "monoyori_confirmed_rewards": null,
+    "reason": "本日は配信日、実測未取得。0扱い不可。1/3に実データと前週比較。QA・投稿成功を流入/売上に数えない。"
+  },
+  "unresolved": [
+    "Pinterest未接続、外部クリック未取得。",
+    "モノより帰属の検索・訪問・販売店クリック・確定報酬は未取得。日曜集計。",
+    "SNS用商品写真候補は権利不明につき使用しない。今回の送信は自作比較図、実商品写真とは区別。",
+    "実際のX閲覧・クリック・購買は未測定。公開はBuffer API status sent/externalLink/画像と読取再照合で確認。"
+  ],
+  "next": [
+    "1/2夕方は当日1件上限のため追加送信禁止、既存feed・公開・導線を確認。",
+    "1/3日曜は実検索クリック・訪問・販売店クリック・確定報酬を区別して前週比較。購入導線の改善を実行、週次要約。",
+    "1/4月曜は質を優先して購入判断記事を1本または既存記事実質改善。"
+  ],
+  "cost": {
+    "new_cost_yen": 0,
+    "paid_ad": false,
+    "gemini_restart": false,
+    "secret_read_or_displayed": false,
+    "other_customers_changed": false
+  },
+  "notification": "skip_routine"
+}
