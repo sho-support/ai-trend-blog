@@ -165,3 +165,5 @@ jobs:
 # 2027-01-02: investigate 30-day read-only receipt reconciliation discrepancy before send; no mutation.
 
 # 2027-01-02: historical audit preserved; read-only reconciliation after Sarasa confirmed sent. No additional send.
+
+# 2027-01-02 evening JST: read-only daily-limit, history and Pinterest reconciliation; morning receipt preserves single send.
