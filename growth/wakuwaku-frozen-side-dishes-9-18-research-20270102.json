@@ -1,0 +1,149 @@
+{
+  "date_jst": "2027-01-02",
+  "checked_at_jst": "2027-01-02T20:05:33+09:00",
+  "status": "research_only_not_published_not_sent",
+  "target_editorial_day_jst": "2027-01-04",
+  "working_title": "冷凍惣菜9品・18品、どっちが買いやすい？ 1袋の価格・選び方・冷凍庫の空きで比較",
+  "hypothesis": "年始の自宅用時短惣菜需要に、買う前に確認する具体的な条件で応える。需要量・検索数・売上の増加は未測定。",
+  "feed": {
+    "commit": "2761d48e2efe989556eb277ef70c93399059f866",
+    "updated_at": "2027-01-02T10:58:18.378702+09:00",
+    "expires_at": "2027-01-03T09:58:18.378702+09:00",
+    "products": [
+      {
+        "id": "rakuten-wakuwaku7460-10000356",
+        "merchant_product_url": "https://item.rakuten.co.jp/wakuwaku7460/749483/",
+        "price_yen": 4490,
+        "review_count": 2140,
+        "review_average": 4.22,
+        "photo_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/wakuwaku7460/cabinet/souryoumuryou/shokai/shokaisub.jpg?_ex=128x128",
+        "affiliate_approved": true,
+        "quantity": 9,
+        "unit_price_yen": 498.89
+      },
+      {
+        "id": "rakuten-wakuwaku7460-10000460",
+        "merchant_product_url": "https://item.rakuten.co.jp/wakuwaku7460/1453719/",
+        "price_yen": 8316,
+        "review_count": 630,
+        "review_average": 4.35,
+        "photo_url": "https://thumbnail.image.rakuten.co.jp/@0_mall/wakuwaku7460/cabinet/wa_image2019/imgrc0075753761.jpg?_ex=128x128",
+        "affiliate_approved": true,
+        "quantity": 18,
+        "unit_price_yen": 462
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://item.rakuten.co.jp/wakuwaku7460/749483/",
+      "type": "seller_primary",
+      "checked_jst": "2027-01-02",
+      "method": "web source opened, crawled today",
+      "findings": [
+        "販売店の9品選べるお試しセット、商品番号749483。肉・魚・定番惣菜などを選ぶ。",
+        "小分けで冷凍、商品表示の賞味期限を確認。販売店の案内は冷凍90日だが到着後90日の保証とはしない。"
+      ]
+    },
+    {
+      "url": "https://item.rakuten.co.jp/wakuwaku7460/1453719/",
+      "type": "seller_primary",
+      "checked_jst": "2027-01-02",
+      "method": "web source opened, crawled today",
+      "findings": [
+        "A（13種）・B（14種）・C（12種）から各6品、同一品選択可。欠品の可能性あり。18品という表現は18種類を必ず選ぶ意味ではない。",
+        "冷凍便は置き配・宅配ボックス不可。受取後すぐ冷凍・再冷凍不可。袋は電子レンジ対応ではない。販売店の調理指示・商品表示に従う。"
+      ]
+    },
+    {
+      "url": "https://item.rakuten.co.jp/wakuwaku7460/749483_2set/",
+      "type": "seller_primary_competing_option",
+      "checked_jst": "2027-01-02",
+      "method": "web source opened, crawled today",
+      "findings": [
+        "別の商品番号749483_2setで同一配送先9品×2、18食、販売店ページに6,960円の案内あり。送料等を除く参考候補、価格・適用条件・選択内容を購入前に再検証。",
+        "現行feedでは完全一致商品IDなし。未承認の商品枠・写真・アフィリエイトリンクを捏造しない。最安断定を避ける。"
+      ]
+    },
+    {
+      "url": "https://item.rakuten.co.jp/wakuwaku7460/c/0000000102/",
+      "type": "seller_primary_shop_category",
+      "checked_jst": "2027-01-02",
+      "findings": [
+        "年末年始休業案内（12/29〜1/4）および一般送料無料の条件がある。発送日と地域別送料・対象セット条件を注文前に確認。"
+      ]
+    },
+    {
+      "url": "https://item.rakuten.co.jp/wakuwaku7460/c/0000000334/",
+      "type": "seller_primary_category",
+      "checked_jst": "2027-01-02",
+      "findings": [
+        "9/18セット送料無料の案内があるが地域別など例外を保証しない。"
+      ]
+    }
+  ],
+  "calculations": {
+    "scope": "商品代のみ・送料・値引き・ポイント別、選択1品=1個包装の前提。主食込み1食の価格ではない。",
+    "nine_unit": 498.89,
+    "eighteen_unit": 462,
+    "upfront_difference_yen": 3826,
+    "simple_two_nine_order_yen": 8980,
+    "eighteen_vs_simple_two_nine_yen": 664,
+    "limit_shipping_eighteen_extra_yen": 664,
+    "alternative_two_set_advertised_yen": 6960,
+    "alternative_unit_yen": 386.67,
+    "alternative_vs_eighteen_difference_yen": 1356,
+    "alternative_status": "販売店本文の案内のみ。注文条件・現行価格・同じ選択が可能か、feed完全一致未確認。単純2注文より安い販売店別商品を隠さない。"
+  },
+  "reviews": {
+    "checked_jst": "2027-01-02",
+    "method": "販売店の商品ページに掲載される購入者レビューを確認。下記は個別意見の要約で代表性/全件集計なし。",
+    "nine": {
+      "source": "https://item.rakuten.co.jp/wakuwaku7460/749483/",
+      "all_reviews": "https://review.rakuten.co.jp/item/1/219845_10000356/1.1/",
+      "samples": [
+        {
+          "date": "2026-12-24",
+          "rating": 5,
+          "summary": "贈答先に喜ばれたとの報告。"
+        },
+        {
+          "date": "2026-12-14",
+          "rating": 5,
+          "summary": "家族に贈り、おかずをもう一品足す用途で評価。複数人用の量にも関心があった。"
+        }
+      ]
+    },
+    "eighteen": {
+      "source": "https://item.rakuten.co.jp/wakuwaku7460/1453719/",
+      "all_reviews": "https://review.rakuten.co.jp/item/1/219845_10000460/1.1/",
+      "samples": [
+        {
+          "date": "2026-12-20",
+          "rating": 5,
+          "summary": "贈答した家族から、やや薄味と感じるがおいしいとの感想。"
+        },
+        {
+          "date": "2026-11-15",
+          "rating": 4,
+          "summary": "味や根菜を評価する一方、魚の切り身の大きさやメニュー入替には改善希望。"
+        }
+      ]
+    }
+  },
+  "decision": {
+    "nine": "初めて・冷凍庫の余裕が少ない・出費を抑えたい場合。",
+    "eighteen": "選べるグループと必要量が合い、収納余裕があるときに検討。9品×2の専用セットも必ず比較。",
+    "cautions": [
+      "一袋の実重量・選択枠・アレルゲン・原材料・到着期限は各商品表示で確認。",
+      "冷凍庫の空間、配送受取日、個数当たり価格、送料と支払総額を優先。",
+      "体験・味の断定・架空口コミ・栄養/健康効果・セール価格保証なし。"
+    ]
+  },
+  "next_publication_gate": [
+    "1/4の更新済みfeedと販売店実際の表示を照合、別の18食2セットの条件・種類・価格も調べる。",
+    "既存記事との重複を確認、同日新規公開1本まで。",
+    "商品に完全一致する許可済みAPI写真のみサイト内に使用。SNS転載は別途確認、必要ならオリジナル比較図。",
+    "既存固定ref 80359c08b19371781bd9dcb82efcefb9174ec20d の直系を使用し、本文・関連記事・単価比較・購入枠・失効非表示・PC/モバイルQAを検証。"
+  ]
+}

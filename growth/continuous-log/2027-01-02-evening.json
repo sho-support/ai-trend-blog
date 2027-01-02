@@ -1,0 +1,215 @@
+{
+  "date_jst": "2027-01-02",
+  "session": "evening",
+  "checked_at_jst": "2027-01-02T20:05:33+09:00",
+  "followed_plan_blob": "227ae3b955956b08aee232f64fc1af0b5021f6b3",
+  "morning_log_blob": "d96dfa234674d9b552fe2c1fd696631179b886a4",
+  "pinterest_plan_blob": "002cf85a9a405846c03a3c7f36d3dded3d81aa84",
+  "feed": {
+    "run": "https://github.com/sho-support/ai-trend-blog/actions/runs/53232679370",
+    "job": 164849190879,
+    "success": true,
+    "commit": "2761d48e2efe989556eb277ef70c93399059f866",
+    "blob": "dbfc8f6b1b477e767cf5a87541b5d70364bc1267",
+    "products": 1166,
+    "shelves": 98,
+    "failed_categories": 0,
+    "expired": 0,
+    "updated_at": "2027-01-02T10:58:18.378702+09:00",
+    "expires_at": "2027-01-03T09:58:18.378702+09:00",
+    "regression_passed": true,
+    "extra_refresh": false
+  },
+  "publication": {
+    "host_run": "https://github.com/sho-support/sho-support.github.io/actions/runs/53235364528",
+    "job": 164857962331,
+    "conclusion": "success",
+    "steps_passed": 35,
+    "pinned_ref": "80359c08b19371781bd9dcb82efcefb9174ec20d",
+    "host_main": "650a2a682efc9635d986bdde8d77c215e275c69b",
+    "host_workflow_blob": "46144eda7530aca29e2eb687d53d3d4c18411303",
+    "new_articles_today": 0,
+    "new_articles_evening": 0,
+    "source_ref_changed": false,
+    "live_observation": {
+      "http_status": 200,
+      "updated_at": "2027-01-02T10:58:18.378702+09:00",
+      "items": 1166,
+      "expired_items": 0
+    },
+    "live_checked_at": "2027-01-02T02:28:35.626Z",
+    "qa_sarasa": [
+      {
+        "width": 320,
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+        "exact_live_cards": 2,
+        "photos_loaded": 2,
+        "rows": 2,
+        "sources": 6,
+        "related": true,
+        "tool": true,
+        "unit_yen": [
+          1990,
+          1723.33
+        ],
+        "boundary": [
+          1600,
+          1601
+        ],
+        "reset": true,
+        "overflow": false,
+        "qa": true
+      },
+      {
+        "width": 390,
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+        "exact_live_cards": 2,
+        "photos_loaded": 2,
+        "rows": 2,
+        "sources": 6,
+        "related": true,
+        "tool": true,
+        "unit_yen": [
+          1990,
+          1723.33
+        ],
+        "boundary": [
+          1600,
+          1601
+        ],
+        "reset": true,
+        "overflow": false,
+        "qa": true
+      },
+      {
+        "width": 1440,
+        "status": 200,
+        "canonical": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+        "exact_live_cards": 2,
+        "photos_loaded": 2,
+        "rows": 2,
+        "sources": 6,
+        "related": true,
+        "tool": true,
+        "unit_yen": [
+          1990,
+          1723.33
+        ],
+        "boundary": [
+          1600,
+          1601
+        ],
+        "reset": true,
+        "overflow": false,
+        "qa": true
+      }
+    ],
+    "qa_twinings_passed": true
+  },
+  "evening_browser": {
+    "width": 1363,
+    "top": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/",
+      "canonical": true,
+      "visible_products": 3,
+      "visible_photos_loaded": 3,
+      "overflow": false
+    },
+    "stories": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/",
+      "articles": 11,
+      "img_elements_loaded": 8,
+      "no_img_cards": 3,
+      "not_claimed_broken": true
+    },
+    "sarasa": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/stories/sarasa-detergent-1490g-2-6-pack-cost",
+      "canonical": true,
+      "photos_loaded": 2,
+      "purchase_cards": 2,
+      "sources": 6,
+      "related_and_tool": true,
+      "overflow": false
+    },
+    "tool": {
+      "url": "https://sho-monoyori-review.zodiac-suu.workers.dev/products/tools/unit-price?preset=sarasa-2-6",
+      "unit_yen": [
+        1990,
+        1723.33
+      ],
+      "shipping_b_1600": "equal",
+      "shipping_b_1601": "A cheaper",
+      "zero_quantity_rejected": true,
+      "reset_verified": true,
+      "article_backlink": true
+    },
+    "qa_parameter": true,
+    "analytics_received_not_claimed": true,
+    "affiliate_links_clicked": false,
+    "limitation": "一覧の画像なし3カードは破損と断定しない。遅延画像含む全画像・全出典先は再検証していない。"
+  },
+  "buffer": {
+    "run": "https://github.com/sho-support/ai-trend-blog/actions/runs/53288001893",
+    "job": 165025764866,
+    "success": true,
+    "checked_at": "2027-01-02T20:00:50.346343+09:00",
+    "history_complete": true,
+    "receipts_reconciled": true,
+    "known_receipts": 19,
+    "last_sent": "2027-01-02T08:10:22.048+09:00",
+    "hours_since": 11.841,
+    "receipt_status": "sent",
+    "external_link": "https://x.com/monoyori_sale/status/2139137180614197504",
+    "image_assets": 1,
+    "posted_today_jst": true,
+    "dispatch_blocked": true,
+    "send_count_evening": 0,
+    "send_count_today": 1,
+    "manifest_send_enabled": false,
+    "receipt_blob_preserved": "6871b940c594a0547e5273024a297d62a1b7d4b3",
+    "reason": "1日1投稿と直近24時間制限の両方が成立。"
+  },
+  "pinterest": {
+    "organization_total_channels": 2,
+    "pinterest_channels": 0,
+    "board_verified": false,
+    "sent": false,
+    "new_registration": false,
+    "repeat_request": false
+  },
+  "research": {
+    "path": "growth/wakuwaku-frozen-side-dishes-9-18-research-20270102.json",
+    "status": "research_only",
+    "source_urls": [
+      "https://item.rakuten.co.jp/wakuwaku7460/749483/",
+      "https://item.rakuten.co.jp/wakuwaku7460/1453719/",
+      "https://item.rakuten.co.jp/wakuwaku7460/749483_2set/",
+      "https://item.rakuten.co.jp/wakuwaku7460/c/0000000102/",
+      "https://item.rakuten.co.jp/wakuwaku7460/c/0000000334/"
+    ],
+    "key_finding": "9×2専用18食セットの6,960円案内を発見。8,316円の18品セットが最安と断定せず選び方の違いと条件を再検証。"
+  },
+  "metrics": {
+    "search_clicks": null,
+    "visits": null,
+    "merchant_clicks": null,
+    "confirmed_commission_yen": null,
+    "reason": "今回未取得。0扱い禁止。QA・投稿・サイトマップを成果扱いしない。"
+  },
+  "safeguards": {
+    "new_cost": 0,
+    "paid_ads": false,
+    "gemini_api_restarted": false,
+    "secrets_retrieved_or_displayed": false,
+    "other_customers_changed": false
+  },
+  "unresolved": [
+    "日曜は検索・訪問・販売店クリック・モノより確定報酬を別々に実測。未取得は未取得として記録。",
+    "一覧で画像なしの3カードの完全一致許可済み写真と代替表示を調査。無権利写真を使わない。",
+    "Pinterest未接続。既存Bufferで接続・実在boardが確認できたときのみ配信。",
+    "候補記事は新規公開せず、1/4に最新feed/価格/別18食条件を再確認。"
+  ],
+  "next": "1/3週次集計と実質改善、1/4候補記事の一次情報/現行購入枠を再検証し条件が揃えば公開。"
+}
